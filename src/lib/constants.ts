@@ -6,6 +6,11 @@ export const SITE = {
   linkedin: "https://www.linkedin.com/in/ozne-augusto/",
 } as const;
 
+export const SITE_URL = "https://ozne.dev.br";
+export const OG_IMAGE_PATH = "/icon/OG.webp";
+export const OG_IMAGE_URL = `${SITE_URL}${OG_IMAGE_PATH}`;
+export const OG_IMAGE_ALT = "Ozne — Full-stack Developer · UX/UI Designer";
+
 export const SECTION_IDS = {
   work: "projetos",
   about: "sobre",

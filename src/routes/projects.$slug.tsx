@@ -10,6 +10,7 @@ import { ProjectPreview } from "@/features/projects/components/ProjectPreview";
 import { ProjectTelemetry } from "@/features/projects/components/ProjectTelemetry";
 import { getAllProjects, getProjectBySlug } from "@/features/projects/services/projects.service";
 import type { Project } from "@/features/projects/types";
+import { OG_IMAGE_ALT, OG_IMAGE_URL, SITE_URL } from "@/lib/constants";
 
 export const Route = createFileRoute("/projects/$slug")({
   loader: ({ params }) => {
@@ -32,10 +33,15 @@ export const Route = createFileRoute("/projects/$slug")({
         { property: "og:title", content: title },
         { property: "og:description", content: project.description },
         { property: "og:type", content: "article" },
-        { property: "og:url", content: `/projects/${params.slug}` },
+        { property: "og:url", content: `${SITE_URL}/projects/${params.slug}` },
+        { property: "og:image", content: OG_IMAGE_URL },
+        { property: "og:image:alt", content: OG_IMAGE_ALT },
+        { property: "og:image:width", content: "1200" },
+        { property: "og:image:height", content: "630" },
+        { name: "twitter:image", content: OG_IMAGE_URL },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [{ rel: "canonical", href: `/projects/${params.slug}` }],
+      links: [{ rel: "canonical", href: `${SITE_URL}/projects/${params.slug}` }],
     };
   },
   notFoundComponent: ProjectNotFound,

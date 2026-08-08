@@ -10,10 +10,11 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
-import { I18nProvider } from "@/app/providers/I18nProvider";
 import { ThemeProvider } from "@/app/providers/ThemeProvider";
+import { I18nProvider } from "@/app/providers/I18nProvider";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { OG_IMAGE_ALT, OG_IMAGE_URL } from "@/lib/constants";
 
 function NotFoundComponent() {
   return (
@@ -86,6 +87,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "author", content: "Enzo" },
       { property: "og:site_name", content: "Enzo" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: OG_IMAGE_URL },
+      { property: "og:image:alt", content: OG_IMAGE_ALT },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { name: "twitter:image", content: OG_IMAGE_URL },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
