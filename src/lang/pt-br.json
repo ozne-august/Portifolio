@@ -1,0 +1,216 @@
+{
+"brand": {
+"name": "Ozne",
+"role": "Full-stack Developer · UX/UI Designer"
+},
+"navigation": {
+"work": "Projetos",
+"about": "Sobre",
+"experience": "Experiência",
+"capabilities": "Conhecimentos",
+"contact": "Contato",
+"resume": "Currículo",
+"menu": "Menu",
+"close": "Fechar menu",
+"open": "Abrir menu",
+"skipToContent": "Pular para o conteúdo",
+"theme": "Alternar tema",
+"language": "Idioma"
+},
+"hero": {
+"eyebrow": "DESENVOLVIMENTO · UX/UI · PRODUTO",
+"status": "Disponível para novas oportunidades",
+"title": "Transformo ideias e problemas reais em produtos digitais que fazem sentido.",
+"description": "Sou desenvolvedor full-stack com foco em front-end e UX/UI. Gosto de entender o problema, pensar na experiência e colocar a solução para funcionar — do primeiro componente até a API.",
+"primaryCta": "Ver meus projetos",
+"secondaryCta": "Conhecer minha história",
+"signals": {
+"title": "NA PRÁTICA",
+"items": ["CRIAR", "DESENHAR", "RESOLVER", "ENTREGAR"]
+},
+"meta": {
+"focus": "FOCO",
+"focusValue": "Front-end · Produto · UX/UI",
+"stack": "STACK",
+"stackValue": "React · TypeScript · .NET · Laravel",
+"base": "BASE",
+"baseValue": "Brasil · Remoto"
+}
+},
+"sections": {
+"work": {
+"index": "01",
+"label": "PROJETOS SELECIONADOS",
+"title": "Projetos que mostram como eu penso e construo.",
+"description": "Mais do que listar tecnologias, gosto de mostrar o que foi feito, por que foi feito e quais decisões fizeram parte do caminho."
+},
+"about": {
+"index": "02",
+"label": "SOBRE MIM",
+"title": "Gosto de estar entre o design e o código.",
+"description": "É onde consigo juntar criatividade, lógica e vontade de resolver problemas."
+},
+"experience": {
+"index": "03",
+"label": "EXPERIÊNCIA",
+"title": "Aprendi construindo projetos reais.",
+"description": "Cada projeto trouxe um problema diferente, uma tecnologia nova ou uma forma melhor de fazer as coisas."
+},
+"capabilities": {
+"index": "04",
+"label": "CONHECIMENTOS",
+"title": "Tecnologias que uso para tirar ideias do papel.",
+"description": "Não tento conhecer tudo. Prefiro entender bem as ferramentas que uso e saber quando cada uma realmente faz sentido."
+},
+"more": {
+"index": "05",
+"label": "OUTROS PROJETOS",
+"title": "Nem tudo cabe nos destaques.",
+"description": "Alguns projetos são menores, mas ainda dizem bastante sobre o que gosto de construir e aprender."
+},
+"contact": {
+"index": "06",
+"label": "CONTATO",
+"title": "Tem uma ideia, projeto ou problema para resolver?",
+"description": "Me chama. Gosto de entender o contexto primeiro e pensar junto em uma solução que realmente faça sentido."
+}
+},
+"about": {
+"paragraphs": [
+"Sou desenvolvedor full-stack, mas tenho uma afinidade especial com front-end e UX/UI. Gosto de entender como uma pessoa vai usar aquilo que estou construindo, não apenas fazer a funcionalidade funcionar.",
+"Minha forma de trabalhar mistura código, design e curiosidade. Posso começar no Figma, transformar uma interface em componentes, conectar tudo a uma API e, se alguma coisa quebrar no caminho, ir atrás até entender onde está o problema.",
+"Ainda estou construindo minha trajetória na área, e isso faz parte de quem sou como profissional. Gosto de aprender fazendo, testar ideias, entender tecnologias novas e melhorar aquilo que já sei. No fim, quero escrever código que funcione bem, interfaces que sejam boas de usar e produtos dos quais eu possa ter orgulho."
+],
+"principlesLabel": "COMO EU GOSTO DE TRABALHAR",
+"principles": [
+{
+"title": "Entender antes de construir",
+"text": "Antes de pensar em tecnologia, quero entender o problema, quem vai usar e o que realmente precisa ser resolvido."
+},
+{
+"title": "Design que vira código de verdade",
+"text": "Gosto de pegar uma ideia no Figma e transformar aquilo em uma interface consistente, responsiva e fácil de manter."
+},
+{
+"title": "Código que dá para continuar",
+"text": "Prefiro soluções claras e organizadas, pensando não só no que funciona hoje, mas em quem vai precisar mexer nisso amanhã."
+},
+{
+"title": "Não paro na primeira camada",
+"text": "Se o problema parece estar no front, mas a causa está no back ou na API, vou até lá. Para mim, produto não tem fronteira entre as camadas."
+}
+]
+},
+"capabilities": {
+"groups": [
+{
+"label": "FRONTEND",
+"items": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+},
+{
+"label": "BACKEND",
+"items": [".NET / C#", "Laravel / PHP", "Node.js", "APIs REST"]
+},
+{
+"label": "DADOS",
+"items": ["MySQL", "SQL Server", "Modelagem relacional"]
+},
+{
+"label": "PRODUTO / UX",
+"items": ["UX/UI", "Figma", "Design Systems", "Product thinking"]
+},
+{
+"label": "FERRAMENTAS",
+"items": ["Docker", "Git", "VS Code"]
+}
+]
+},
+"experience": {
+"roleLabel": "FUNÇÃO",
+"items": [
+{
+"id": "bittech",
+"period": "Ago/2024 — Ago/2025",
+"year": "2024—25",
+"organization": "Bit Tech",
+"role": "Estagiário Dev",
+"description": "Foi onde tive contato mais próximo com desenvolvimento em um ambiente profissional, trabalhando principalmente com back-end, APIs e sistemas reais junto ao time.",
+"highlights": [
+"Desenvolvimento back-end",
+"Construção e manutenção de APIs",
+"Sistemas reais",
+"Trabalho em equipe"
+]
+},
+{
+"id": "orques",
+"period": "Projeto",
+"year": "Orques",
+"organization": "Orques",
+"role": "Front-end / UX · Integração",
+"description": "Transformei o layout do Figma em uma interface funcional, trabalhando com componentes reutilizáveis e resolvendo problemas que iam do front-end à integração com a API de Nota Fiscal.",
+"highlights": [
+"Figma → código",
+"Componentização",
+"Correção de bugs front/back",
+"Integração com API de Nota Fiscal"
+]
+},
+{
+"id": "evre",
+"period": "Projeto",
+"year": "Evre",
+"organization": "Evre Website",
+"role": "Desenvolvimento web",
+"description": "Estruturação e desenvolvimento de uma plataforma web, conectando front-end e back-end e pensando desde a organização do projeto até a experiência em diferentes dispositivos.",
+"highlights": [
+"Estruturação da plataforma",
+"Integração front/back",
+"Responsividade",
+"Experiência em diferentes dispositivos"
+]
+}
+]
+},
+"project": {
+"featured": "DESTAQUE",
+"viewCase": "Ver projeto",
+"backToHome": "Voltar para a home",
+"visitSite": "Visitar site",
+"github": "Ver no GitHub",
+"telemetry": {
+"project": "PROJETO",
+"role": "PAPEL",
+"stack": "STACK",
+"status": "STATUS",
+"year": "ANO",
+"category": "CATEGORIA"
+},
+"assetsPending": "Os materiais visuais deste projeto serão adicionados aqui.",
+"notFoundTitle": "Projeto não encontrado",
+"notFoundText": "Parece que esse projeto não existe mais aqui ou foi movido.",
+"otherProjects": "Mais projetos"
+},
+"contact": {
+"emailLabel": "E-MAIL",
+"githubLabel": "GITHUB",
+"linkedinLabel": "LINKEDIN",
+"cta": "Vamos conversar"
+},
+"footer": {
+"rights": "© {{year}} Ozne. Todos os direitos reservados.",
+"builtWith": "Feito com React, TypeScript e Tailwind CSS."
+},
+"states": {
+"loading": "Carregando…",
+"errorTitle": "Algo deu errado",
+"errorText": "Não foi possível carregar isso agora. Tente novamente em instantes.",
+"retry": "Tentar novamente",
+"emptyTitle": "Ainda não tem nada aqui",
+"emptyText": "Esse conteúdo ainda está sendo preparado."
+},
+"seo": {
+"homeTitle": "Ozne — Full-stack Developer & UX/UI Designer",
+"homeDescription": "Portfólio de Ozne, desenvolvedor full-stack com foco em front-end, UX/UI e construção de produtos digitais."
+}
+}

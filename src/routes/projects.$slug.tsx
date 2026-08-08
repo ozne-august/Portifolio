@@ -1,0 +1,171 @@
+import { Link, createFileRoute, notFound } from "@tanstack/react-router";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { useTranslation } from "react-i18next";
+
+import { Container } from "@/components/layout/Container";
+import { Section } from "@/components/layout/Section";
+import { Button } from "@/components/ui/Button";
+import { ProjectCard } from "@/features/projects/components/ProjectCard";
+import { ProjectPreview } from "@/features/projects/components/ProjectPreview";
+import { ProjectTelemetry } from "@/features/projects/components/ProjectTelemetry";
+import { getAllProjects, getProjectBySlug } from "@/features/projects/services/projects.service";
+import type { Project } from "@/features/projects/types";
+
+export const Route = createFileRoute("/projects/$slug")({
+  loader: ({ params }) => {
+    const project = getProjectBySlug(params.slug);
+    if (!project) throw notFound();
+    return { project };
+  },
+  head: ({ loaderData, params }) => {
+    if (!loaderData) {
+      return {
+        meta: [{ title: "Projeto não encontrado — Ozne" }, { name: "robots", content: "noindex" }],
+      };
+    }
+    const { project } = loaderData;
+    const title = `${project.title} — Estudo de caso · Ozne`;
+    return {
+      meta: [
+        { title },
+        { name: "description", content: project.description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: project.description },
+        { property: "og:type", content: "article" },
+        { property: "og:url", content: `/projects/${params.slug}` },
+        { name: "twitter:card", content: "summary_large_image" },
+      ],
+      links: [{ rel: "canonical", href: `/projects/${params.slug}` }],
+    };
+  },
+  notFoundComponent: ProjectNotFound,
+  component: CaseStudy,
+});
+
+function ProjectNotFound() {
+  const { t } = useTranslation();
+  return (
+    <Section>
+      <h1 className="type-h1">{t("project.notFoundTitle")}</h1>
+      <p className="type-body-lg mt-4 max-w-[650px] text-secondary-foreground">
+        {t("project.notFoundText")}
+      </p>
+      <Button variant="secondary" className="mt-8" asChild>
+        <Link to="/">
+          <ArrowLeft className="size-4" aria-hidden="true" />
+          {t("project.backToHome")}
+        </Link>
+      </Button>
+    </Section>
+  );
+}
+
+function CaseStudy() {
+  const { project } = Route.useLoaderData() as { project: Project };
+  const { t } = useTranslation();
+  const others = getAllProjects().filter((p) => p.slug !== project.slug);
+
+  return (
+    <article>
+      <Container className="pt-10">
+        <Link
+          to="/"
+          className="type-body-sm inline-flex min-h-11 items-center gap-2 text-secondary-foreground hover:text-foreground"
+        >
+          <ArrowLeft className="size-4" aria-hidden="true" />
+          {t("project.backToHome")}
+        </Link>
+      </Container>
+
+      <header className="border-b border-border">
+        <Container className="py-12 md:py-16">
+          <p className="type-label text-muted-foreground">
+            <span className="text-accent">
+              {t("project.telemetry.project")} {project.index}
+            </span>
+            <span aria-hidden="true" className="px-2">
+              —
+            </span>
+            {project.category}
+          </p>
+          <h1 className="type-display mt-6 max-w-[900px] text-balance">{project.title}</h1>
+          <p className="type-body-lg mt-6 max-w-[650px] text-secondary-foreground">
+            {project.tagline}
+          </p>
+
+          {project.links?.demo ? (
+            <Button variant="primary" className="mt-8" asChild>
+              <a href={project.links.demo} target="_blank" rel="noreferrer">
+                {t("project.visitSite")}
+                <ArrowUpRight className="size-4" aria-hidden="true" />
+              </a>
+            </Button>
+          ) : null}
+        </Container>
+      </header>
+
+      <Container className="py-12 md:py-16">
+        <ProjectPreview project={project} className="group" />
+        <ProjectTelemetry project={project} className="mt-12 lg:grid-cols-4" />
+      </Container>
+
+      <Container className="pb-8">
+        <div className="grid gap-12 lg:grid-cols-12">
+          <div className="lg:col-span-8">
+            {project.sections?.map((section, i) => (
+              <section key={section.id} className="border-t border-border py-10">
+                <p className="type-label text-muted-foreground">{String(i + 1).padStart(2, "0")}</p>
+                <h2 className="type-h2 mt-4">{section.title}</h2>
+                <div className="mt-5 max-w-[680px] space-y-4">
+                  {section.body.map((p) => (
+                    <p key={p.slice(0, 24)} className="type-body-lg text-secondary-foreground">
+                      {p}
+                    </p>
+                  ))}
+                </div>
+                {section.bullets?.length ? (
+                  <ul className="mt-6 grid max-w-[680px] gap-2 sm:grid-cols-2">
+                    {section.bullets.map((b) => (
+                      <li key={b} className="type-body-sm flex gap-2 text-secondary-foreground">
+                        <span className="text-accent" aria-hidden="true">
+                          —
+                        </span>
+                        {b}
+                      </li>
+                    ))}
+                  </ul>
+                ) : null}
+              </section>
+            ))}
+          </div>
+
+          <aside className="lg:col-span-4 lg:sticky lg:top-24 lg:self-start lg:border-l lg:border-border lg:pl-8">
+            <p className="type-label text-muted-foreground">{t("project.telemetry.role")}</p>
+            <ul className="mt-4 space-y-2">
+              {project.role.map((r) => (
+                <li key={r} className="type-body-sm">
+                  {r}
+                </li>
+              ))}
+            </ul>
+            <p className="type-label mt-10 text-muted-foreground">{t("project.telemetry.stack")}</p>
+            <p className="type-mono mt-4">{project.technologies.join(" · ")}</p>
+          </aside>
+        </div>
+      </Container>
+
+      {others.length ? (
+        <Section>
+          <h2 className="type-label border-t border-border pt-6 text-muted-foreground">
+            {t("project.otherProjects")}
+          </h2>
+          <div className="mt-10 grid gap-12 md:grid-cols-2">
+            {others.map((p) => (
+              <ProjectCard key={p.slug} project={p} />
+            ))}
+          </div>
+        </Section>
+      ) : null}
+    </article>
+  );
+}
