@@ -24,7 +24,8 @@ export function ProjectPreview({
     return (
       <div
         className={cn(
-          "overflow-hidden rounded-[var(--radius-lg)] border border-border bg-surface",
+          "relative overflow-hidden rounded-[var(--radius-lg)] border border-border bg-surface",
+          ASPECT[image.aspect],
           className,
         )}
       >
@@ -33,10 +34,7 @@ export function ProjectPreview({
           alt={image.alt}
           loading="lazy"
           decoding="async"
-          className={cn(
-            "size-full object-cover transition-transform duration-[var(--dur-slow)] ease-[var(--ease-standard)] group-hover:scale-[1.02]",
-            ASPECT[image.aspect],
-          )}
+          className="absolute inset-0 size-full object-contain"
         />
       </div>
     );

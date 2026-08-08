@@ -9,26 +9,34 @@ import { ProjectPreview } from "./ProjectPreview";
 type ProjectCardProps = {
   project: Project;
   variant?: "featured" | "compact";
+  /** Positions the text column to the right of the preview (like the featured layout). */
+  sideBySide?: boolean;
   className?: string | undefined;
 };
 
-export function ProjectCard({ project, variant = "compact", className }: ProjectCardProps) {
+export function ProjectCard({
+  project,
+  variant = "compact",
+  sideBySide = false,
+  className,
+}: ProjectCardProps) {
   const { t } = useTranslation();
   const featured = variant === "featured";
+  const withSideText = featured || sideBySide;
 
   return (
     <article
       className={cn(
         "group relative grid gap-8 border-t border-border pt-8 transition-colors duration-[var(--dur-normal)] hover:border-foreground/30",
-        featured ? "lg:grid-cols-12 lg:gap-12" : "",
+        withSideText ? "lg:grid-cols-12 lg:gap-12" : "",
         className,
       )}
     >
-      <div className={cn(featured ? "lg:col-span-7" : "")}>
+      <div className={cn(withSideText ? "lg:col-span-7" : "")}>
         <ProjectPreview project={project} />
       </div>
 
-      <div className={cn("flex flex-col", featured ? "lg:col-span-5 lg:pt-2" : "")}>
+      <div className={cn("flex flex-col", withSideText ? "lg:col-span-5 lg:pt-2" : "")}>
         <p className="type-label text-muted-foreground">
           {featured ? (
             <span className="text-accent">{t("project.featured")}</span>

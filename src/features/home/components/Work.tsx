@@ -46,9 +46,9 @@ export function AdditionalWork() {
         label={t("sections.more.label")}
         title={t("sections.more.title")}
       />
-      <div className="mt-14 grid gap-12 md:grid-cols-2">
+      <div className="mt-14 space-y-16">
         {additional.map((project) => (
-          <ProjectCard key={project.slug} project={project} />
+          <ProjectCard key={project.slug} project={project} sideBySide />
         ))}
       </div>
     </Section>
