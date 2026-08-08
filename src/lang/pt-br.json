@@ -1,7 +1,7 @@
 {
 "brand": {
 "name": "Enzo Augusto Ferreira",
-"role": "Full-stack Developer · UX/UI Designer"
+"role": "Full-stack Developer"
 },
 "navigation": {
 "work": "Projetos",
@@ -18,10 +18,10 @@
 "language": "Idioma"
 },
 "hero": {
-"eyebrow": "DESENVOLVIMENTO · UX/UI · PRODUTO",
+"eyebrow": "DESENVOLVIMENTO · PRODUTO",
 "status": "Disponível para novas oportunidades",
 "title": "Transformo ideias e problemas reais em produtos digitais que fazem sentido.",
-"description": "Sou desenvolvedor full-stack com foco em front-end e UX/UI. Gosto de entender o problema, pensar na experiência e colocar a solução para funcionar — do primeiro componente até a API.",
+"description": "Sou desenvolvedor full-stack com foco em front-end. Gosto de entender o problema, pensar na experiência e colocar a solução para funcionar — do primeiro componente até a API.",
 "primaryCta": "Ver meus projetos",
 "secondaryCta": "Conhecer minha história",
 "signals": {
@@ -30,7 +30,7 @@
 },
 "meta": {
 "focus": "FOCO",
-"focusValue": "Front-end · Produto · UX/UI",
+"focusValue": "Front-end · Back-end · Produto",
 "stack": "STACK",
 "stackValue": "React · TypeScript · .NET · Laravel",
 "base": "BASE",
@@ -77,8 +77,8 @@
 },
 "about": {
 "paragraphs": [
-"Sou desenvolvedor full-stack, mas tenho uma afinidade especial com front-end e UX/UI. Gosto de entender como uma pessoa vai usar aquilo que estou construindo, não apenas fazer a funcionalidade funcionar.",
-"Minha forma de trabalhar mistura código, design e curiosidade. Posso começar no Figma, transformar uma interface em componentes, conectar tudo a uma API e, se alguma coisa quebrar no caminho, ir atrás até entender onde está o problema.",
+"Sou desenvolvedor full-stack, mas tenho uma afinidade especial com front-end. Gosto de entender como uma pessoa vai usar aquilo que estou construindo, não apenas fazer a funcionalidade funcionar.",
+"Minha forma de trabalhar mistura código, design e curiosidade. Posso começar transformando uma interface em componentes, conectar tudo a uma API e, se alguma coisa quebrar no caminho, ir atrás até entender onde está o problema.",
 "Ainda estou construindo minha trajetória na área, e isso faz parte de quem sou como profissional. Gosto de aprender fazendo, testar ideias, entender tecnologias novas e melhorar aquilo que já sei. No fim, quero escrever código que funcione bem, interfaces que sejam boas de usar e produtos dos quais eu possa ter orgulho."
 ],
 "principlesLabel": "COMO EU GOSTO DE TRABALHAR",
@@ -117,7 +117,7 @@
 },
 {
 "label": "PRODUTO / UX",
-"items": ["UX/UI", "Figma", "Design Systems", "Product thinking"]
+"items": ["Figma", "Design Systems", "Product thinking"]
 },
 {
 "label": "FERRAMENTAS",
@@ -210,7 +210,7 @@
 "emptyText": "Esse conteúdo ainda está sendo preparado."
 },
 "seo": {
-"homeTitle": "Enzo Augusto — Full-stack Developer & UX/UI Designer",
-"homeDescription": "Portfólio de Enzo Augusto, desenvolvedor full-stack com foco em front-end, UX/UI e construção de produtos digitais."
+"homeTitle": "Enzo Augusto — Full-stack Developer",
+"homeDescription": "Portfólio de Enzo Augusto, desenvolvedor full-stack com foco em front-end, e construção de produtos digitais."
 }
 }

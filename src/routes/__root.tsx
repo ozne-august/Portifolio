@@ -78,11 +78,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Enzo — Full-stack Developer & UX/UI Designer" },
+      { title: "Enzo — Full-stack Developer" },
       {
         name: "description",
         content:
-          "Portfólio de Enzo: desenvolvedor full-stack e designer UX/UI que constrói produtos digitais claros.",
+          "Portfólio de Enzo: desenvolvedor full-stack que constrói e aprimora produtos digitais claros.",
       },
       { name: "author", content: "Enzo" },
       { property: "og:site_name", content: "Enzo" },
@@ -103,7 +103,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap",
       },
       { rel: "manifest", href: "/site.webmanifest" },
-      { rel: "icon", href: "/icon/android-chrome-512x512.png", type: "image/png", sizes: "512x512" },
+      {
+        rel: "icon",
+        href: "/icon/android-chrome-512x512.png",
+        type: "image/png",
+        sizes: "512x512",
+      },
       { rel: "apple-touch-icon", href: "/icon/android-chrome-512x512.png" },
     ],
   }),

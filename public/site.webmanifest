@@ -1,7 +1,7 @@
 {
   "name": "Enzo",
   "short_name": "Enzo",
-  "description": "Portfólio de Enzo, desenvolvedor full-stack e designer UX/UI.",
+  "description": "Portfólio de Enzo, desenvolvedor full-stack.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

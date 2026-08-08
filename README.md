@@ -1,7 +1,7 @@
 
 # Ozne — Portfólio
 
-> Full-stack Developer · UX/UI Designer
+> Full-stack Developer
 
 Este repositório contém o meu portfólio pessoal, construído como uma experiência moderna, limpa e responsiva para apresentar meus projetos, trajetória e forma de trabalho. A ideia foi criar uma página que transmitisse profissionalismo, personalidade e uma estética refinada, sem perder performance e facilidade de manutenção.
 

@@ -8,9 +8,9 @@ import { Hero } from "@/features/home/components/Hero";
 import { AdditionalWork, SelectedWork } from "@/features/home/components/Work";
 import { OG_IMAGE_ALT, OG_IMAGE_URL, SITE_URL } from "@/lib/constants";
 
-const title = "Enzo — Full-stack Developer & UX/UI Designer";
+const title = "Enzo — Full-stack Developer";
 const description =
-  "Portfólio de Enzo: desenvolvedor full-stack e designer UX/UI que transforma problemas complexos em produtos digitais simples.";
+  "Portfólio de Enzo: desenvolvedor full-stack que transforma problemas complexos em produtos digitais simples.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "Person",
           name: "Enzo",
-          jobTitle: "Full-stack Developer & UX/UI Designer",
+          jobTitle: "Full-stack Developer",
           email: "mailto:enzoaugusto1108@gmail.com",
           sameAs: ["https://github.com/ozne-august", "https://www.linkedin.com/in/ozne-augusto/"],
         }),
