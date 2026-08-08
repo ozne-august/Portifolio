@@ -26,6 +26,13 @@ export const projects: Project[] = [
     links: {
       demo: "https://orques.com.br",
     },
+    images: [
+      {
+        src: "/images/OGOrques.png",
+        alt: "Preview da landing page da Orques",
+        aspect: "16/9",
+      },
+    ],
     sections: [
       {
         id: "contexto",
@@ -123,6 +130,13 @@ export const projects: Project[] = [
     featured: false,
     role: ["Desenvolvimento web", "Integração front/back", "Responsividade"],
     technologies: ["React", "APIs", "CSS"],
+    images: [
+      {
+        src: "/images/EvrePH.png",
+        alt: "Preview da plataforma web da Evre",
+        aspect: "16/9",
+      },
+    ],
     sections: [
       {
         id: "contexto",
