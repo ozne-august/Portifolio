@@ -20,11 +20,11 @@ export const Route = createFileRoute("/projects/$slug")({
   head: ({ loaderData, params }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Projeto não encontrado — Ozne" }, { name: "robots", content: "noindex" }],
+        meta: [{ title: "Projeto não encontrado — Enzo" }, { name: "robots", content: "noindex" }],
       };
     }
     const { project } = loaderData;
-    const title = `${project.title} — Estudo de caso · Ozne`;
+    const title = `${project.title} — Estudo de caso · Enzo Augusto`;
     return {
       meta: [
         { title },

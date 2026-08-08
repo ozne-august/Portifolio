@@ -7,9 +7,9 @@ import { Capabilities } from "@/features/home/components/Capabilities";
 import { Hero } from "@/features/home/components/Hero";
 import { AdditionalWork, SelectedWork } from "@/features/home/components/Work";
 
-const title = "Ozne — Full-stack Developer & UX/UI Designer";
+const title = "Enzo — Full-stack Developer & UX/UI Designer";
 const description =
-  "Portfólio de Ozne: desenvolvedor full-stack e designer UX/UI que transforma problemas complexos em produtos digitais simples.";
+  "Portfólio de Enzo: desenvolvedor full-stack e designer UX/UI que transforma problemas complexos em produtos digitais simples.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "Person",
-          name: "Ozne",
+          name: "Enzo",
           jobTitle: "Full-stack Developer & UX/UI Designer",
           email: "mailto:enzoaugusto1108@gmail.com",
           sameAs: ["https://github.com/ozne-august", "https://www.linkedin.com/in/ozne-augusto/"],

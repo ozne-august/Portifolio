@@ -36,7 +36,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
       <Container className="flex min-h-16 items-center justify-between gap-4">
         <Link to="/" className="type-label text-foreground" onClick={() => setOpen(false)}>
-          OZNE
+          Enzo Augusto Ferreira
         </Link>
 
         <nav aria-label="Principal" className="hidden items-center gap-8 md:flex">
