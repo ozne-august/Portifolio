@@ -1,0 +1,333 @@
+{
+  "brand": {
+    "name": "Enzo Augusto Ferreira",
+    "role": "Full-stack Developer"
+  },
+  "navigation": {
+    "work": "Work",
+    "about": "About",
+    "experience": "Experience",
+    "capabilities": "Skills",
+    "contact": "Contact",
+    "resume": "Resume",
+    "menu": "Menu",
+    "close": "Close menu",
+    "open": "Open menu",
+    "primary": "Main navigation",
+    "primaryMobile": "Main navigation (mobile)",
+    "skipToContent": "Skip to content",
+    "theme": "Toggle theme",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "DEVELOPMENT · PRODUCT",
+    "status": "Open to new opportunities",
+    "title": "I turn ideas and real-world problems into digital products people actually use.",
+    "description": "I'm a full-stack developer focused on frontend. I like understanding the problem, designing the experience, and shipping a solution end-to-end, from UI components to API integration.",
+    "primaryCta": "View my work",
+    "secondaryCta": "About me",
+    "signals": {
+      "title": "IN PRACTICE",
+      "items": ["BUILD", "DESIGN", "SOLVE", "SHIP"]
+    },
+    "meta": {
+      "focus": "FOCUS",
+      "focusValue": "Front-end · Back-end · Product",
+      "stack": "STACK",
+      "stackValue": "React · TypeScript · .NET · Laravel",
+      "base": "BASED IN",
+      "baseValue": "Brazil · Remote"
+    }
+  },
+  "sections": {
+    "work": {
+      "index": "01",
+      "label": "SELECTED WORK",
+      "title": "Projects that show how I think and build.",
+      "description": "Rather than just listing technologies, I like showing what was built, why it was built, and the decisions made along the way."
+    },
+    "about": {
+      "index": "02",
+      "label": "ABOUT ME",
+      "title": "I like working at the intersection of design and code.",
+      "description": "That's where I can bring together creativity, logic, and the drive to solve problems."
+    },
+    "experience": {
+      "index": "03",
+      "label": "EXPERIENCE",
+      "title": "I learned by building real projects.",
+      "description": "Every project brought a different problem, a new technology, or a better way of doing things."
+    },
+    "capabilities": {
+      "index": "04",
+      "label": "SKILLS",
+      "title": "Tools I use to turn product ideas into working software.",
+      "description": "I don't try to know every framework. I focus on mastering the tools I use and choosing the right one for each problem."
+    },
+    "more": {
+      "index": "05",
+      "label": "MORE PROJECTS",
+      "title": "Not everything makes the highlights.",
+      "description": "Some projects are smaller, but they still say a lot about what I like to build and learn."
+    },
+    "contact": {
+      "index": "06",
+      "label": "CONTACT",
+      "title": "Have an idea, project, or problem to solve?",
+      "description": "Let's talk. I like understanding the context first and thinking through a solution that actually makes sense."
+    }
+  },
+  "about": {
+    "paragraphs": [
+      "I'm a full-stack developer with a strong frontend bias. I care about how people actually use what I build, not just whether a feature technically works.",
+      "My workflow blends code, design, and curiosity. I can take a UI from Figma to reusable components, wire it to APIs, and debug across the stack when something breaks.",
+      "I'm still early in my career, and that keeps me sharp. I learn by shipping, testing ideas, and improving continuously. My goal is simple: write reliable code, craft solid user experiences, and build products I'm proud to put my name on."
+    ],
+    "principlesLabel": "HOW I LIKE TO WORK",
+    "principles": [
+      {
+        "title": "Understand before building",
+        "text": "Before thinking about technology, I want to understand the problem, who will use it, and what actually needs to be solved."
+      },
+      {
+        "title": "Design translated into production code",
+        "text": "I like taking ideas from Figma and turning them into consistent, responsive, and maintainable interfaces."
+      },
+      {
+        "title": "Code you can scale and maintain",
+        "text": "I prefer clear and well-structured solutions, thinking not only about what works today, but also about whoever will need to work on it tomorrow."
+      },
+      {
+        "title": "I don't stop at the first layer",
+        "text": "If a problem looks like it's on the front-end but the root cause is in the back-end or API, I'll go there. To me, a product doesn't stop at the boundaries between layers."
+      }
+    ]
+  },
+  "capabilities": {
+    "groups": [
+      {
+        "label": "FRONTEND",
+        "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+      },
+      {
+        "label": "BACKEND",
+        "items": [".NET / C#", "Laravel / PHP", "Node.js", "REST APIs"]
+      },
+      {
+        "label": "DATA",
+        "items": ["MySQL", "SQL Server", "Relational modeling"]
+      },
+      {
+        "label": "PRODUCT / UX",
+        "items": ["Figma", "Design Systems", "Product thinking"]
+      },
+      {
+        "label": "TOOLS",
+        "items": ["Docker", "Git", "VS Code"]
+      }
+    ]
+  },
+  "experience": {
+    "roleLabel": "ROLE",
+    "items": [
+      {
+        "id": "bittech",
+        "period": "Aug 2024 — Aug 2025",
+        "year": "2024—25",
+        "organization": "Bit Tech",
+        "role": "Software Engineering Intern",
+        "description": "My first close experience with software development in a professional environment, focused on backend work, APIs, and production systems alongside the team.",
+        "highlights": [
+          "Back-end development",
+          "API development and maintenance",
+          "Real-world systems",
+          "Team collaboration"
+        ]
+      },
+      {
+        "id": "orques",
+        "period": "Project",
+        "year": "Orques",
+        "organization": "Orques",
+        "role": "Frontend / UX · Integration",
+        "description": "I translated the Figma design into a functional interface using reusable components, and handled issues from frontend implementation to integration with a Brazilian e-invoicing API.",
+        "highlights": [
+          "Figma → code",
+          "Component-based development",
+          "Front-end / back-end debugging",
+          "Electronic invoicing API integration"
+        ]
+      },
+      {
+        "id": "evre",
+        "period": "Project",
+        "year": "Evre",
+        "organization": "Evre Software House",
+        "role": "Web Developer",
+        "description": "I contributed to Evre's dev team, helping build and evolve digital products from initial structure to feature delivery. The work combined engineering, product thinking, and UX focus to turn ideas into scalable, well-structured solutions.",
+        "highlights": [
+          "Platform architecture",
+          "Front-end / back-end integration",
+          "Responsive development",
+          "Cross-device experience"
+        ]
+      }
+    ]
+  },
+  "project": {
+    "featured": "FEATURED",
+    "listItem": "PROJECT {{index}}",
+    "viewCase": "View project",
+    "backToHome": "Back to home",
+    "visitSite": "Visit website",
+    "github": "View on GitHub",
+    "caseStudyTitle": "{{title}} - Case Study | Enzo Augusto",
+    "notFoundPageTitle": "Project not found | Enzo Augusto",
+    "telemetry": {
+      "project": "PROJECT",
+      "role": "ROLE",
+      "stack": "STACK",
+      "status": "STATUS",
+      "year": "YEAR",
+      "category": "CATEGORY"
+    },
+    "assetsPending": "Visual assets for this project will be added here.",
+    "notFoundTitle": "Project not found",
+    "notFoundText": "Looks like this project no longer exists here or has been moved.",
+    "otherProjects": "More projects"
+  },
+  "projects": {
+    "orques": {
+      "title": "Orques",
+      "tagline": "From Figma to product: landing page, components, and integration.",
+      "description": "Implemented the Orques landing page from the Figma design, with a focus on reusable components, future maintenance, and close front-end / back-end collaboration.",
+      "category": "SaaS / Web Product",
+      "imageAlt": "Preview of the Orques landing page",
+      "role": {
+        "frontendArchitecture": "Front-end architecture",
+        "uiImplementation": "UI implementation",
+        "figmaToCode": "Figma → code",
+        "reusableComponents": "Reusable components",
+        "responsiveImplementation": "Responsive implementation",
+        "frontendBugFixes": "Front-end bug fixes",
+        "backendBugFixes": "Back-end bug fixes",
+        "apiIntegration": "API integration",
+        "invoiceApi": "E-invoicing API"
+      },
+      "sections": {
+        "context": {
+          "title": "Context",
+          "body1": "Orques is a web product (orques.com.br) with its identity and interface already defined in Figma. The available material included the full desktop and mobile design, plus the application guide.",
+          "body2": "My entry point was the interface layer: turning that material into a real, consistent, and maintainable implementation."
+        },
+        "challenge": {
+          "title": "The challenge",
+          "body1": "Translate a detailed design into code without losing fidelity, while avoiding the usual trap of rebuilding screen by screen — which creates duplication and blocks future evolution.",
+          "body2": "The real challenge was not making the page look identical; it was extracting the system behind the design."
+        },
+        "role": {
+          "title": "My role",
+          "body1": "I owned the landing page implementation and the interpretation of the Figma file, while also handling fixes on both the front-end and back-end, plus the work around the E-invoicing API.",
+          "bullet1": "Figma interpretation and pattern extraction",
+          "bullet2": "Landing page implementation",
+          "bullet3": "Reusable component creation",
+          "bullet4": "Front-end architecture and responsiveness",
+          "bullet5": "Front-end and back-end bug fixes",
+          "bullet6": "Integration and work with the E-invoicing API"
+        },
+        "interface": {
+          "title": "From interface to code",
+          "body1": "Before writing components, I mapped what repeated in the design: spacing, type scales, button variants, section blocks, and responsive behavior across desktop and mobile.",
+          "body2": "From there, the landing page was built as a composition of reusable parts, not as a single block of markup."
+        },
+        "decisions": {
+          "title": "Technical decisions",
+          "body1": "Next.js and React formed the app structure, with Tailwind CSS keeping the styling close to the component and aligned with the design.",
+          "body2": "The rule behind the decisions was simple: if something appears more than once with small variations, it becomes a component with props — not a copy.",
+          "bullet1": "Predictable component variants instead of duplication",
+          "bullet2": "Mobile-first responsiveness",
+          "bullet3": "Styling consistent with the design tokens"
+        },
+        "challenges": {
+          "title": "Challenges",
+          "body1": "The work was not limited to the front-end. Some of the issues found during implementation came from the back-end or the API contract, which meant debugging and fixing both sides.",
+          "body2": "The E-invoicing API integration was the part that demanded the most attention to data details and how the interface behaved with different responses."
+        },
+        "result": {
+          "title": "Result",
+          "body1": "The landing page was delivered faithful to the design and structured around reusable components, which makes future maintenance and changes much easier.",
+          "body2": "Working across front-end and back-end reduced the back-and-forth needed to fix integration bugs.",
+          "bullet1": "Fidelity to the original design",
+          "bullet2": "Reusable component base",
+          "bullet3": "Simpler maintenance",
+          "bullet4": "Front/back integration resolved end-to-end"
+        },
+        "learnings": {
+          "title": "Takeaways",
+          "body1": "Reading a Figma file is as much a design task as an engineering one: the value is in identifying the system, not copying pixels.",
+          "body2": "And when the front-end understands the back-end, the whole product moves faster."
+        }
+      }
+    },
+    "evre": {
+      "title": "Evre",
+      "tagline": "A web platform structured end to end.",
+      "description": "Development and structuring of the web platform, with front-end / back-end integration, responsiveness, and cross-device compatibility.",
+      "category": "Software House / Web Platform",
+      "imageAlt": "Preview of the Evre web platform",
+      "role": {
+        "webDevelopment": "Web development",
+        "frontBackIntegration": "Front/back integration",
+        "responsive": "Responsive development"
+      },
+      "sections": {
+        "context": {
+          "title": "Context",
+          "body1": "I worked with the Evre development team, helping build and evolve digital solutions from structure definition to feature implementation. The work combined engineering, product thinking, and UX attention to turn ideas into functional, scalable, and well-structured solutions."
+        },
+        "role": {
+          "title": "My role",
+          "body1": "I worked on the platform development and the connection between the visual layer and the services.",
+          "bullet1": "Web platform development and structuring",
+          "bullet2": "Front-end / back-end integration",
+          "bullet3": "Responsiveness",
+          "bullet4": "Cross-device compatibility"
+        }
+      }
+    }
+  },
+  "contact": {
+    "description": "If you're planning to launch, improve, or unblock a digital product, let's talk through the problem and shape the right solution.",
+    "emailLabel": "EMAIL",
+    "githubLabel": "GITHUB",
+    "linkedinLabel": "LINKEDIN",
+    "cta": "Let's talk"
+  },
+  "footer": {
+    "navAria": "Footer links",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "email": "Email",
+    "rights": "© {{year}} Ozne. All rights reserved.",
+    "builtWith": "Built with React, TypeScript, and Tailwind CSS."
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundDescription": "The page you are looking for does not exist or was moved.",
+    "pageLoadTitle": "This page did not load",
+    "pageLoadDescription": "Something went wrong on our side. You can try again or go back home.",
+    "goHome": "Go home"
+  },
+  "states": {
+    "loading": "Loading…",
+    "errorTitle": "Something went wrong",
+    "errorText": "We couldn't load this right now. Please try again in a moment.",
+    "retry": "Try again",
+    "emptyTitle": "Nothing here yet",
+    "emptyText": "This content is still being prepared."
+  },
+  "seo": {
+    "homeTitle": "Enzo Augusto — Full-stack Developer",
+    "homeDescription": "Portfolio of Enzo Augusto, a full-stack developer focused on front-end development and building digital products."
+  }
+}

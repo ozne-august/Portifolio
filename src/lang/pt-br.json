@@ -13,6 +13,8 @@
 "menu": "Menu",
 "close": "Fechar menu",
 "open": "Abrir menu",
+"primary": "Navegação principal",
+"primaryMobile": "Navegação principal (mobile)",
 "skipToContent": "Pular para o conteúdo",
 "theme": "Alternar tema",
 "language": "Idioma"
@@ -160,9 +162,9 @@
 "id": "evre",
 "period": "Projeto",
 "year": "Evre",
-"organization": "Evre Website",
+"organization": "Evre Software House",
 "role": "Desenvolvimento web",
-"description": "Estruturação e desenvolvimento de uma plataforma web, conectando front-end e back-end e pensando desde a organização do projeto até a experiência em diferentes dispositivos.",
+"description": "Atuação no time de desenvolvimento da Evre, contribuindo na construção e evolução de soluções digitais, desde a definição da estrutura até a implementação das funcionalidades. Uma experiência que une desenvolvimento, visão de produto e atenção à experiência do usuário para transformar ideias em soluções funcionais, escaláveis e bem estruturadas.  ",
 "highlights": [
 "Estruturação da plataforma",
 "Integração front/back",
@@ -174,10 +176,13 @@
 },
 "project": {
 "featured": "DESTAQUE",
+"listItem": "PROJETO {{index}}",
 "viewCase": "Ver projeto",
 "backToHome": "Voltar para a home",
 "visitSite": "Visitar site",
 "github": "Ver no GitHub",
+"caseStudyTitle": "{{title}} - Estudo de Caso | Enzo Augusto",
+"notFoundPageTitle": "Projeto não encontrado | Enzo Augusto",
 "telemetry": {
 "project": "PROJETO",
 "role": "PAPEL",
@@ -191,15 +196,127 @@
 "notFoundText": "Parece que esse projeto não existe mais aqui ou foi movido.",
 "otherProjects": "Mais projetos"
 },
+	"projects": {
+		"orques": {
+			"title": "Orques",
+			"tagline": "Do Figma ao produto: landing page, componentes e integração.",
+			"description": "Implementação da landing page da Orques a partir do design no Figma, com foco em componentes reutilizáveis, manutenção futura e atuação próxima entre front-end e back-end.",
+			"category": "SaaS / Produto Web",
+			"imageAlt": "Preview da landing page da Orques",
+			"role": {
+				"frontendArchitecture": "Arquitetura de front-end",
+				"uiImplementation": "Implementação de UI",
+				"figmaToCode": "Figma → código",
+				"reusableComponents": "Componentes reutilizáveis",
+				"responsiveImplementation": "Implementação responsiva",
+				"frontendBugFixes": "Correção de bugs front-end",
+				"backendBugFixes": "Correção de bugs back-end",
+				"apiIntegration": "Integração com API",
+				"invoiceApi": "API de Nota Fiscal"
+			},
+			"sections": {
+				"context": {
+					"title": "Contexto",
+					"body1": "A Orques é um produto web (orques.com.br) com identidade e interface já definidas em Figma. O material disponível incluía o design completo em desktop e mobile, além do manual da aplicação.",
+					"body2": "Meu ponto de entrada foi a camada de interface: transformar esse material em uma implementação real, consistente e sustentável."
+				},
+				"challenge": {
+					"title": "O desafio",
+					"body1": "Traduzir um design detalhado em código sem perder fidelidade, e ao mesmo tempo evitar a armadilha comum de reproduzir tela por tela — o que gera duplicação e trava qualquer evolução futura.",
+					"body2": "O desafio real não era “fazer a página ficar igual”, era extrair o sistema por trás do design."
+				},
+				"role": {
+					"title": "Meu papel",
+					"body1": "Fui responsável pela implementação da landing page e pela interpretação do Figma, além de atuar em correções tanto no front-end quanto no back-end e no trabalho com a API de Nota Fiscal.",
+					"bullet1": "Interpretação do Figma e extração de padrões",
+					"bullet2": "Implementação da landing page",
+					"bullet3": "Criação de componentes reutilizáveis",
+					"bullet4": "Arquitetura de front-end e responsividade",
+					"bullet5": "Correção de bugs de front-end e back-end",
+					"bullet6": "Integração e trabalho com a API de Nota Fiscal"
+				},
+				"interface": {
+					"title": "Da interface ao código",
+					"body1": "Antes de escrever componentes, mapeei o que se repetia no design: espaçamentos, escalas tipográficas, variações de botão, blocos de seção e comportamento responsivo entre as versões desktop e mobile.",
+					"body2": "A partir disso, a landing page foi construída como composição de peças reutilizáveis, e não como um bloco único de marcação."
+				},
+				"decisions": {
+					"title": "Decisões técnicas",
+					"body1": "Next.js e React para a estrutura da aplicação, com Tailwind CSS para manter a estilização próxima do componente e coerente com o design.",
+					"body2": "A regra que guiou as decisões foi simples: se um elemento aparece mais de uma vez com pequenas variações, ele vira componente com props — não uma cópia.",
+					"bullet1": "Componentes com variações previsíveis em vez de duplicação",
+					"bullet2": "Responsividade construída a partir do mobile",
+					"bullet3": "Estilização consistente com os tokens do design"
+				},
+				"challenges": {
+					"title": "Desafios",
+					"body1": "O trabalho não ficou restrito ao front-end. Parte dos problemas encontrados durante a implementação tinha origem no back-end ou no contrato da API, o que exigiu investigar e corrigir dos dois lados.",
+					"body2": "A integração com a API de Nota Fiscal foi o ponto que mais exigiu atenção a detalhes de dados e comportamento da interface diante de respostas diferentes."
+				},
+				"result": {
+					"title": "Resultado",
+					"body1": "A landing page foi entregue fiel ao design e estruturada sobre componentes reutilizáveis, o que simplifica manutenção e alterações futuras.",
+					"body2": "A atuação entre front-end e back-end reduziu o vai-e-vem para resolver bugs de integração.",
+					"bullet1": "Implementação fiel ao design original",
+					"bullet2": "Base de componentes reutilizável",
+					"bullet3": "Manutenção simplificada",
+					"bullet4": "Integração front/back resolvida de ponta a ponta"
+				},
+				"learnings": {
+					"title": "Aprendizados",
+					"body1": "Ler um Figma é uma atividade de design tanto quanto de engenharia: o valor está em identificar o sistema, não em copiar pixels.",
+					"body2": "E quando o front-end entende o back-end, o produto inteiro anda mais rápido."
+				}
+			}
+		},
+		"evre": {
+			"title": "Evre",
+			"tagline": "Plataforma web estruturada de ponta a ponta.",
+			"description": "Desenvolvimento e estruturação da plataforma web, com integração entre front-end e back-end, responsividade e compatibilidade entre dispositivos.",
+			"category": "Software House / Plataforma Web",
+			"imageAlt": "Preview da plataforma web da Evre",
+			"role": {
+				"webDevelopment": "Desenvolvimento web",
+				"frontBackIntegration": "Integração front/back",
+				"responsive": "Responsividade"
+			},
+			"sections": {
+				"context": {
+					"title": "Contexto",
+					"body1": "Atuação no time de desenvolvimento da Evre, contribuindo na construção e evolução de soluções digitais, desde a definição da estrutura até a implementação das funcionalidades. Uma experiência que une desenvolvimento, visão de produto e atenção à experiência do usuário para transformar ideias em soluções funcionais, escaláveis e bem estruturadas."
+				},
+				"role": {
+					"title": "Meu papel",
+					"body1": "Atuei no desenvolvimento da plataforma e na integração entre a camada visual e os serviços.",
+					"bullet1": "Desenvolvimento e estruturação da plataforma web",
+					"bullet2": "Integração front-end / back-end",
+					"bullet3": "Responsividade",
+					"bullet4": "Compatibilidade entre dispositivos"
+				}
+			}
+		}
+	},
 "contact": {
+"description": "Se você está pensando em lançar, refinar ou destravar um produto digital, podemos conversar sobre o problema e chegar na solução certa.",
 "emailLabel": "E-MAIL",
 "githubLabel": "GITHUB",
 "linkedinLabel": "LINKEDIN",
 "cta": "Vamos conversar"
 },
 "footer": {
+"navAria": "Links do rodapé",
+"github": "GitHub",
+"linkedin": "LinkedIn",
+"email": "E-mail",
 "rights": "© {{year}} Ozne. Todos os direitos reservados.",
 "builtWith": "Feito com React, TypeScript e Tailwind CSS."
+},
+"errors": {
+"notFoundTitle": "Página não encontrada",
+"notFoundDescription": "A página que você procura não existe ou foi movida.",
+"pageLoadTitle": "Esta página não carregou",
+"pageLoadDescription": "Algo deu errado do nosso lado. Você pode tentar novamente ou voltar para a home.",
+"goHome": "Ir para a home"
 },
 "states": {
 "loading": "Carregando…",

@@ -6,11 +6,11 @@ import { About } from "@/features/home/components/About";
 import { Capabilities } from "@/features/home/components/Capabilities";
 import { Hero } from "@/features/home/components/Hero";
 import { AdditionalWork, SelectedWork } from "@/features/home/components/Work";
+import i18n from "@/lib/i18n";
 import { OG_IMAGE_ALT, OG_IMAGE_URL, SITE_URL } from "@/lib/constants";
 
-const title = "Enzo — Full-stack Developer";
-const description =
-  "Portfólio de Enzo: desenvolvedor full-stack que transforma problemas complexos em produtos digitais simples.";
+const title = i18n.t("seo.homeTitle");
+const description = i18n.t("seo.homeDescription");
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
           "@context": "https://schema.org",
           "@type": "Person",
           name: "Enzo",
-          jobTitle: "Full-stack Developer",
+          jobTitle: i18n.t("brand.role"),
           email: "mailto:enzoaugusto1108@gmail.com",
           sameAs: ["https://github.com/ozne-august", "https://www.linkedin.com/in/ozne-augusto/"],
         }),

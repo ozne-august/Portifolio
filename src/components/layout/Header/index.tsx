@@ -1,10 +1,17 @@
 import { Link } from "@tanstack/react-router";
 import { Menu, Moon, Sun, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { Container } from "@/components/layout/Container";
-import { Button } from "@/components/ui/Button";
+import { Button } from "@/components/ui/button";
+import {
+  Sheet,
+  SheetContent,
+  SheetDescription,
+  SheetHeader,
+  SheetTitle,
+} from "@/components/ui/sheet";
 import { useTheme } from "@/app/providers/ThemeProvider";
 import { SECTION_IDS } from "@/lib/constants";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -21,30 +28,29 @@ export function Header() {
   const { resolved, toggle } = useTheme();
   const [open, setOpen] = useState(false);
 
-  useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
-    document.addEventListener("keydown", onKey);
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.removeEventListener("keydown", onKey);
-      document.body.style.overflow = "";
-    };
-  }, [open]);
-
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
+    <header className="sticky top-0 z-60 border-b border-border bg-background/85 backdrop-blur-md">
       <Container className="flex min-h-16 items-center justify-between gap-4">
-        <Link to="/" className="type-label text-foreground" onClick={() => setOpen(false)}>
-          Enzo Augusto Ferreira
+        <Link
+          to="/"
+          className="group relative inline-flex items-center"
+          onClick={() => setOpen(false)}
+        >
+          <span className="font-display text-[1.12rem] leading-none tracking-tight text-foreground transition-colors duration-(--dur-fast) group-hover:text-accent md:text-[1.3rem]">
+            {t("brand.name")}
+          </span>
+          <span
+            aria-hidden="true"
+            className="pointer-events-none absolute -bottom-1 left-0 h-0.5 w-full origin-left scale-x-80 bg-accent transition-transform duration-(--dur-normal) group-hover:scale-x-100 group-focus-visible:scale-x-100"
+          />
         </Link>
 
-        <nav aria-label="Principal" className="hidden items-center gap-8 md:flex">
+        <nav aria-label={t("navigation.primary")} className="hidden items-center gap-8 md:flex">
           {NAV.map((item) => (
             <a
               key={item.key}
               href={`/#${item.hash}`}
-              className="type-body-sm text-secondary-foreground transition-colors duration-[var(--dur-fast)] hover:text-foreground"
+              className="type-body-sm text-secondary-foreground transition-colors duration-(--dur-fast) hover:text-foreground"
             >
               {t(`navigation.${item.key}`)}
             </a>
@@ -68,6 +74,7 @@ export function Header() {
         </div>
 
         <div className="flex items-center gap-1 md:hidden">
+          <LanguageSwitcher />
           <Button
             variant="ghost"
             size="icon"
@@ -90,13 +97,19 @@ export function Header() {
         </div>
       </Container>
 
-      {open ? (
-        <div
+      <Sheet open={open} onOpenChange={setOpen}>
+        <SheetContent
           id="mobile-menu"
-          className="fixed inset-x-0 top-16 bottom-0 z-40 bg-background md:hidden"
+          side="right"
+          className="top-16 w-full max-w-sm p-0 md:hidden [&>button]:hidden"
         >
+          <SheetHeader className="sr-only">
+            <SheetTitle>{t("navigation.open")}</SheetTitle>
+            <SheetDescription>{t("navigation.close")}</SheetDescription>
+          </SheetHeader>
+
           <Container className="flex h-full flex-col justify-between py-10">
-            <nav aria-label="Principal (mobile)" className="flex flex-col">
+            <nav aria-label={t("navigation.primaryMobile")} className="flex flex-col">
               {NAV.map((item, i) => (
                 <a
                   key={item.key}
@@ -109,13 +122,9 @@ export function Header() {
                 </a>
               ))}
             </nav>
-            <div className="flex items-center justify-between pt-8">
-              <LanguageSwitcher />
-              <p className="type-mono text-muted-foreground">{t("brand.role")}</p>
-            </div>
           </Container>
-        </div>
-      ) : null}
+        </SheetContent>
+      </Sheet>
     </header>
   );
 }

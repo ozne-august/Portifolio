@@ -4,12 +4,13 @@ import { useTranslation } from "react-i18next";
 
 import { Container } from "@/components/layout/Container";
 import { Section } from "@/components/layout/Section";
-import { Button } from "@/components/ui/Button";
+import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/features/projects/components/ProjectCard";
 import { ProjectPreview } from "@/features/projects/components/ProjectPreview";
 import { ProjectTelemetry } from "@/features/projects/components/ProjectTelemetry";
 import { getAllProjects, getProjectBySlug } from "@/features/projects/services/projects.service";
 import type { Project } from "@/features/projects/types";
+import i18n from "@/lib/i18n";
 import { OG_IMAGE_ALT, OG_IMAGE_URL, SITE_URL } from "@/lib/constants";
 
 export const Route = createFileRoute("/projects/$slug")({
@@ -21,11 +22,14 @@ export const Route = createFileRoute("/projects/$slug")({
   head: ({ loaderData, params }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Projeto não encontrado — Enzo" }, { name: "robots", content: "noindex" }],
+        meta: [
+          { title: i18n.t("project.notFoundPageTitle") },
+          { name: "robots", content: "noindex" },
+        ],
       };
     }
     const { project } = loaderData;
-    const title = `${project.title} — Estudo de caso · Enzo Augusto`;
+    const title = i18n.t("project.caseStudyTitle", { title: project.title });
     return {
       meta: [
         { title },
@@ -53,7 +57,7 @@ function ProjectNotFound() {
   return (
     <Section>
       <h1 className="type-h1">{t("project.notFoundTitle")}</h1>
-      <p className="type-body-lg mt-4 max-w-[650px] text-secondary-foreground">
+      <p className="type-body-lg mt-4 max-w-desc text-secondary-foreground">
         {t("project.notFoundText")}
       </p>
       <Button variant="secondary" className="mt-8" asChild>
@@ -70,6 +74,8 @@ function CaseStudy() {
   const { project } = Route.useLoaderData() as { project: Project };
   const { t } = useTranslation();
   const others = getAllProjects().filter((p) => p.slug !== project.slug);
+  const sections = project.sections ?? [];
+  const role = project.role.map((item) => t(item));
 
   return (
     <article>
@@ -92,11 +98,11 @@ function CaseStudy() {
             <span aria-hidden="true" className="px-2">
               —
             </span>
-            {project.category}
+            {t(project.category)}
           </p>
-          <h1 className="type-display mt-6 max-w-[900px] text-balance">{project.title}</h1>
-          <p className="type-body-lg mt-6 max-w-[650px] text-secondary-foreground">
-            {project.tagline}
+          <h1 className="type-display mt-6 max-w-title text-balance">{t(project.title)}</h1>
+          <p className="type-body-lg mt-6 max-w-desc text-secondary-foreground">
+            {t(project.tagline)}
           </p>
 
           {project.links?.demo ? (
@@ -118,25 +124,25 @@ function CaseStudy() {
       <Container className="pb-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-8">
-            {project.sections?.map((section, i) => (
+            {sections.map((section, i) => (
               <section key={section.id} className="border-t border-border py-10">
                 <p className="type-label text-muted-foreground">{String(i + 1).padStart(2, "0")}</p>
-                <h2 className="type-h2 mt-4">{section.title}</h2>
-                <div className="mt-5 max-w-[680px] space-y-4">
+                <h2 className="type-h2 mt-4">{t(section.title)}</h2>
+                <div className="mt-5 max-w-content space-y-4">
                   {section.body.map((p) => (
                     <p key={p.slice(0, 24)} className="type-body-lg text-secondary-foreground">
-                      {p}
+                      {t(p)}
                     </p>
                   ))}
                 </div>
                 {section.bullets?.length ? (
-                  <ul className="mt-6 grid max-w-[680px] gap-2 sm:grid-cols-2">
+                  <ul className="mt-6 grid max-w-content gap-2 sm:grid-cols-2">
                     {section.bullets.map((b) => (
                       <li key={b} className="type-body-sm flex gap-2 text-secondary-foreground">
                         <span className="text-accent" aria-hidden="true">
                           —
                         </span>
-                        {b}
+                        {t(b)}
                       </li>
                     ))}
                   </ul>
@@ -148,7 +154,7 @@ function CaseStudy() {
           <aside className="lg:col-span-4 lg:sticky lg:top-24 lg:self-start lg:border-l lg:border-border lg:pl-8">
             <p className="type-label text-muted-foreground">{t("project.telemetry.role")}</p>
             <ul className="mt-4 space-y-2">
-              {project.role.map((r) => (
+              {role.map((r) => (
                 <li key={r} className="type-body-sm">
                   {r}
                 </li>
