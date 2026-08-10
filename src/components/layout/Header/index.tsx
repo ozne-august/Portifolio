@@ -50,7 +50,7 @@ export function Header() {
             <a
               key={item.key}
               href={`/#${item.hash}`}
-              className="type-body-sm text-secondary-foreground transition-colors duration-(--dur-fast) hover:text-foreground"
+              className="type-body-sm text-secondary-foreground transition-colors duration-(--dur-fast) hover:text-accent"
             >
               {t(`navigation.${item.key}`)}
             </a>
@@ -62,14 +62,12 @@ export function Header() {
           <Button
             variant="ghost"
             size="icon"
+            className="hover:bg-transparent hover:text-accent"
             onClick={toggle}
             aria-label={t("navigation.theme")}
             aria-pressed={resolved === "dark"}
           >
             {resolved === "dark" ? <Sun className="size-4" /> : <Moon className="size-4" />}
-          </Button>
-          <Button variant="secondary" size="sm" asChild>
-            <a href={`/#${SECTION_IDS.contact}`}>{t("navigation.contact")}</a>
           </Button>
         </div>
 
@@ -78,6 +76,7 @@ export function Header() {
           <Button
             variant="ghost"
             size="icon"
+            className="hover:bg-transparent hover:text-accent"
             onClick={toggle}
             aria-label={t("navigation.theme")}
             aria-pressed={resolved === "dark"}
@@ -115,7 +114,7 @@ export function Header() {
                   key={item.key}
                   href={`/#${item.hash}`}
                   onClick={() => setOpen(false)}
-                  className="type-h2 border-b border-border py-5"
+                  className="type-h2 border-b border-border py-5 hover:text-accent"
                   style={{ animation: `rise-in 420ms var(--ease-emphasized) ${i * 50}ms both` }}
                 >
                   {t(`navigation.${item.key}`)}

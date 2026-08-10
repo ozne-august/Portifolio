@@ -30,24 +30,21 @@ const SheetOverlay = React.forwardRef<
 ));
 SheetOverlay.displayName = SheetPrimitive.Overlay.displayName;
 
-const sheetVariants = cva(
-  "fixed z-50 gap-4 bg-background p-6 shadow-lg will-change-transform",
-  {
-    variants: {
-      side: {
-        top: "inset-x-0 top-0 border-b data-[state=open]:animate-[sheet-in-top_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-top_var(--dur-normal)_var(--ease-standard)_forwards]",
-        bottom:
-          "inset-x-0 bottom-0 border-t data-[state=open]:animate-[sheet-in-bottom_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-bottom_var(--dur-normal)_var(--ease-standard)_forwards]",
-        left: "inset-y-0 left-0 h-full w-3/4 border-r data-[state=open]:animate-[sheet-in-left_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-left_var(--dur-normal)_var(--ease-standard)_forwards] sm:max-w-sm",
-        right:
-          "inset-y-0 right-0 h-full w-3/4 border-l data-[state=open]:animate-[sheet-in-right_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-right_var(--dur-normal)_var(--ease-standard)_forwards] sm:max-w-sm",
-      },
-    },
-    defaultVariants: {
-      side: "right",
+const sheetVariants = cva("fixed z-50 gap-4 bg-background p-6 shadow-lg will-change-transform", {
+  variants: {
+    side: {
+      top: "inset-x-0 top-0 border-b data-[state=open]:animate-[sheet-in-top_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-top_var(--dur-normal)_var(--ease-standard)_forwards]",
+      bottom:
+        "inset-x-0 bottom-0 border-t data-[state=open]:animate-[sheet-in-bottom_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-bottom_var(--dur-normal)_var(--ease-standard)_forwards]",
+      left: "inset-y-0 left-0 h-full w-3/4 border-r data-[state=open]:animate-[sheet-in-left_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-left_var(--dur-normal)_var(--ease-standard)_forwards] sm:max-w-sm",
+      right:
+        "inset-y-0 right-0 h-full w-3/4 border-l data-[state=open]:animate-[sheet-in-right_var(--dur-slow)_var(--ease-emphasized)_forwards] data-[state=closed]:animate-[sheet-out-right_var(--dur-normal)_var(--ease-standard)_forwards] sm:max-w-sm",
     },
   },
-);
+  defaultVariants: {
+    side: "right",
+  },
+});
 
 interface SheetContentProps
   extends
