@@ -11,18 +11,20 @@ export function Footer() {
     <footer className="border-t border-border py-12">
       <Container className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
         <div className="min-w-0">
-          <p className="type-h3 font-[family-name:var(--font-display)] font-normal">{SITE.name}</p>
+          <p className="type-h3 font-(family-name:--font-display) font-normal">
+            {t("brand.name")}
+          </p>
           <p className="type-body-sm mt-2 text-secondary-foreground">{t("brand.role")}</p>
         </div>
 
-        <nav aria-label="Rodapé" className="flex flex-wrap gap-6">
+        <nav aria-label={t("footer.navAria")} className="flex flex-wrap gap-6">
           <a
             className="type-body-sm text-secondary-foreground hover:text-foreground"
             href={SITE.github}
             target="_blank"
             rel="noreferrer"
           >
-            GitHub
+            {t("footer.github")}
           </a>
           <a
             className="type-body-sm text-secondary-foreground hover:text-foreground"
@@ -30,13 +32,13 @@ export function Footer() {
             target="_blank"
             rel="noreferrer"
           >
-            LinkedIn
+            {t("footer.linkedin")}
           </a>
           <a
             className="type-body-sm text-secondary-foreground hover:text-foreground"
             href={`mailto:${SITE.email}`}
           >
-            E-mail
+            {t("footer.email")}
           </a>
         </nav>
       </Container>

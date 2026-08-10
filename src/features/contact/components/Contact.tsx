@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 
 import { Section } from "@/components/layout/Section";
-import { Button } from "@/components/ui/Button";
+import { Button } from "@/components/ui/button";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { SITE, SECTION_IDS } from "@/lib/constants";
 
@@ -19,12 +19,7 @@ export function Contact() {
 
       <div className="mt-14 grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="max-w-content lg:col-span-7">
-          <p className="type-body-lg text-secondary-foreground">
-            {t("contact.description", {
-              defaultValue:
-                "Se você está pensando em lançar, refinar ou destravar um produto digital, podemos conversar sobre o problema e chegar na solução certa.",
-            })}
-          </p>
+          <p className="type-body-lg text-secondary-foreground">{t("contact.description")}</p>
 
           <div className="mt-10 flex flex-wrap gap-3">
             <Button variant="primary" size="lg" asChild>
@@ -52,7 +47,12 @@ export function Contact() {
             <div className="border-t border-border pt-4">
               <dt className="type-label text-muted-foreground">{t("contact.githubLabel")}</dt>
               <dd className="mt-2 text-foreground">
-                <a className="transition-colors hover:text-accent" href={SITE.github} target="_blank" rel="noreferrer">
+                <a
+                  className="transition-colors hover:text-accent"
+                  href={SITE.github}
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   github.com/ozne-august
                 </a>
               </dd>
@@ -61,7 +61,12 @@ export function Contact() {
             <div className="border-t border-border pt-4">
               <dt className="type-label text-muted-foreground">{t("contact.linkedinLabel")}</dt>
               <dd className="mt-2 text-foreground">
-                <a className="transition-colors hover:text-accent" href={SITE.linkedin} target="_blank" rel="noreferrer">
+                <a
+                  className="transition-colors hover:text-accent"
+                  href={SITE.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   linkedin.com/in/ozne-augusto
                 </a>
               </dd>

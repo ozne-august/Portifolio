@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { useTheme } from "@/app/providers/ThemeProvider";
 import { Container } from "@/components/layout/Container";
 import Plasma from "@/components/Plasma";
-import { Button } from "@/components/ui/Button";
+import { Button } from "@/components/ui/button";
 import { SECTION_IDS } from "@/lib/constants";
 
 export function Hero() {
@@ -13,7 +13,7 @@ export function Hero() {
   const signals = t("hero.signals.items", { returnObjects: true }) as string[];
 
   return (
-    <section className="relative overflow-hidden border-b border-border">
+    <section className="relative flex min-h-[calc(100dvh-4rem)] items-center overflow-hidden border-b border-border">
       <div className="absolute inset-0" aria-hidden="true">
         <Plasma
           color={resolved === "dark" ? "#f5f5f0" : "#ffffff"}
@@ -28,7 +28,7 @@ export function Hero() {
           maxDpr={1.5}
         />
       </div>
-      <Container className="relative py-20 md:py-28 lg:py-36">
+      <Container className="relative w-full py-10 md:py-14 lg:py-16">
         <div className="grid gap-16 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-8">
             <p className="type-label flex items-center gap-3 text-muted-foreground">
