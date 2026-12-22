@@ -21,9 +21,9 @@
   },
   "hero": {
     "eyebrow": "DEVELOPMENT · PRODUCT",
-    "status": "Open to new opportunities",
+    "status": "Looking for a remote junior developer role",
     "title": "I turn ideas and real-world problems into digital products people actually use.",
-    "description": "I'm a full-stack developer focused on frontend. I like understanding the problem, designing the experience, and shipping a solution end-to-end, from UI components to API integration.",
+    "description": "I am a junior full-stack developer focused on front-end work. I use React, Next.js, and TypeScript, and I also work with Node.js, NestJS, and C#/.NET on the back end.",
     "primaryCta": "View my work",
     "secondaryCta": "About me",
     "signals": {
@@ -34,7 +34,7 @@
       "focus": "FOCUS",
       "focusValue": "Front-end · Back-end · Product",
       "stack": "STACK",
-      "stackValue": "React · TypeScript · .NET · Laravel",
+      "stackValue": "React · Next.js · TypeScript · Node.js · .NET",
       "base": "BASED IN",
       "baseValue": "Brazil · Remote"
     }
@@ -73,15 +73,16 @@
     "contact": {
       "index": "06",
       "label": "CONTACT",
-      "title": "Have an idea, project, or problem to solve?",
-      "description": "Let's talk. I like understanding the context first and thinking through a solution that actually makes sense."
+      "title": "I am looking for a remote junior developer role.",
+      "description": "I am interested in CLT or contractor roles with React, Next.js, TypeScript, Node.js, NestJS, or C#/.NET. If my profile fits your team, please get in touch."
     }
   },
   "about": {
     "paragraphs": [
       "I'm a full-stack developer with a strong frontend bias. I care about how people actually use what I build, not just whether a feature technically works.",
       "My workflow blends code, design, and curiosity. I can take a UI from Figma to reusable components, wire it to APIs, and debug across the stack when something breaks.",
-      "I'm still early in my career, and that keeps me sharp. I learn by shipping, testing ideas, and improving continuously. My goal is simple: write reliable code, craft solid user experiences, and build products I'm proud to put my name on."
+      "I'm still early in my career, and that keeps me sharp. I learn by shipping, testing ideas, and improving continuously. My goal is simple: write reliable code, craft solid user experiences, and build products I'm proud to put my name on.",
+      "I study Information Systems at Uniaraxá, from January 2024 to December 2027. I have advanced English and Alura certificates in .NET, C#, good practices, testing, and Docker."
     ],
     "principlesLabel": "HOW I LIKE TO WORK",
     "principles": [
@@ -111,11 +112,11 @@
       },
       {
         "label": "BACKEND",
-        "items": [".NET / C#", "Laravel / PHP", "Node.js", "REST APIs"]
+        "items": [".NET / C#", "Node.js", "NestJS", "REST APIs"]
       },
       {
-        "label": "DATA",
-        "items": ["MySQL", "SQL Server", "Relational modeling"]
+        "label": "CLOUD",
+        "items": ["Azure", "AWS", "Docker"]
       },
       {
         "label": "PRODUCT / UX",
@@ -123,7 +124,7 @@
       },
       {
         "label": "TOOLS",
-        "items": ["Docker", "Git", "VS Code"]
+        "items": ["Git", "VS Code", "SQL (supporting skill)"]
       }
     ]
   },
@@ -132,44 +133,58 @@
     "items": [
       {
         "id": "bittech",
-        "period": "Aug 2024 — Aug 2025",
-        "year": "2024—25",
+        "period": "Aug 2024 to Aug 2025",
+        "year": "2024 to 2025",
         "organization": "Bit Tech",
-        "role": "Software Engineering Intern",
-        "description": "My first close experience with software development in a professional environment, focused on backend work, APIs, and production systems alongside the team.",
+        "role": "Back-end development intern",
+        "description": "I worked mainly on back-end development and APIs for real systems. This is where I learned the basics of .NET and C# and earned Alura certificates in good practices, testing, and Docker.",
         "highlights": [
-          "Back-end development",
-          "API development and maintenance",
-          "Real-world systems",
-          "Team collaboration"
+          "Back-end work with .NET and C#",
+          "APIs for real systems",
+          "Alura certificates",
+          "Good practices and testing"
+        ]
+      },
+      {
+        "id": "clic",
+        "period": "Experience",
+        "year": "Clic",
+        "organization": "Clic",
+        "role": "Full-stack developer",
+        "description": "I helped with an implementation using .NET and AWS for stamping PDF files. I also helped at the start with the front end of a website that was later discontinued.",
+        "highlights": [
+          ".NET and AWS",
+          "PDF stamping",
+          "Front-end work",
+          "APIs"
         ]
       },
       {
         "id": "orques",
-        "period": "Project",
-        "year": "Orques",
+        "period": "Feb to Mar 2026, approximate dates",
+        "year": "2026",
         "organization": "Orques",
-        "role": "Frontend / UX · Integration",
-        "description": "I translated the Figma design into a functional interface using reusable components, and handled issues from frontend implementation to integration with a Brazilian e-invoicing API.",
+        "role": "Freelance contractor, front end and integration",
+        "description": "I built a functional and responsive landing page from the Figma design, aiming for a 1:1 match. I used reusable components and also worked on the integration with the Brazilian e-invoicing API.",
         "highlights": [
-          "Figma → code",
-          "Component-based development",
-          "Front-end / back-end debugging",
-          "Electronic invoicing API integration"
+          "Next.js and React",
+          "Figma to code",
+          "Responsive layout",
+          "E-invoicing API"
         ]
       },
       {
         "id": "evre",
-        "period": "Project",
+        "period": "Personal project",
         "year": "Evre",
-        "organization": "Evre Software House",
-        "role": "Web Developer",
-        "description": "I contributed to Evre's dev team, helping build and evolve digital products from initial structure to feature delivery. The work combined engineering, product thinking, and UX focus to turn ideas into scalable, well-structured solutions.",
+        "organization": "Evre",
+        "role": "SaaS project with a friend",
+        "description": "Evre is a SaaS project I built with a close friend, with the intention of selling it. I helped a lot with the front end at the start. The project is now finished, mostly thanks to my friend.",
         "highlights": [
-          "Platform architecture",
-          "Front-end / back-end integration",
-          "Responsive development",
-          "Cross-device experience"
+          "Front-end help at the start",
+          "Personal project",
+          "SaaS",
+          "Responsive layout"
         ]
       }
     ]
@@ -200,8 +215,8 @@
     "orques": {
       "title": "Orques",
       "tagline": "From Figma to product: landing page, components, and integration.",
-      "description": "Implemented the Orques landing page from the Figma design, with a focus on reusable components, future maintenance, and close front-end / back-end collaboration.",
-      "category": "SaaS / Web Product",
+      "description": "Freelance contractor work from February to March 2026, using approximate dates. I built the Orques landing page from Figma with reusable components, responsive layout, and integration with the Brazilian e-invoicing API.",
+      "category": "Freelance work / SaaS landing page",
       "imageAlt": "Preview of the Orques landing page",
       "role": {
         "frontendArchitecture": "Front-end architecture",
@@ -217,12 +232,12 @@
       "sections": {
         "context": {
           "title": "Context",
-          "body1": "Orques is a web product (orques.com.br) with its identity and interface already defined in Figma. The available material included the full desktop and mobile design, plus the application guide.",
-          "body2": "My entry point was the interface layer: turning that material into a real, consistent, and maintainable implementation."
+          "body1": "Orques is a web product (orques.com.br) with its identity and interface already defined in Figma. I worked on it as a freelance contractor from February to March 2026, using approximate dates.",
+          "body2": "My job was to turn the design into a functional and responsive landing page with a 1:1 match to Figma."
         },
         "challenge": {
           "title": "The challenge",
-          "body1": "Translate a detailed design into code without losing fidelity, while avoiding the usual trap of rebuilding screen by screen — which creates duplication and blocks future evolution.",
+          "body1": "Translate a detailed design into code without losing fidelity, while avoiding the usual trap of rebuilding screen by screen. That creates duplication and blocks future changes.",
           "body2": "The real challenge was not making the page look identical; it was extracting the system behind the design."
         },
         "role": {
@@ -243,7 +258,7 @@
         "decisions": {
           "title": "Technical decisions",
           "body1": "Next.js and React formed the app structure, with Tailwind CSS keeping the styling close to the component and aligned with the design.",
-          "body2": "The rule behind the decisions was simple: if something appears more than once with small variations, it becomes a component with props — not a copy.",
+          "body2": "The rule behind the decisions was simple: if something appears more than once with small variations, it becomes a component with props, not a copy.",
           "bullet1": "Predictable component variants instead of duplication",
           "bullet2": "Mobile-first responsiveness",
           "bullet3": "Styling consistent with the design tokens"
@@ -255,7 +270,7 @@
         },
         "result": {
           "title": "Result",
-          "body1": "The landing page was delivered faithful to the design and structured around reusable components, which makes future maintenance and changes much easier.",
+          "body1": "The landing page was delivered as a functional, responsive page with a 1:1 match to the design. It was structured with reusable components, which makes maintenance easier.",
           "body2": "Working across front-end and back-end reduced the back-and-forth needed to fix integration bugs.",
           "bullet1": "Fidelity to the original design",
           "bullet2": "Reusable component base",
@@ -271,37 +286,37 @@
     },
     "evre": {
       "title": "Evre",
-      "tagline": "A web platform structured end to end.",
-      "description": "Development and structuring of the web platform, with front-end / back-end integration, responsiveness, and cross-device compatibility.",
-      "category": "Software House / Web Platform",
-      "imageAlt": "Preview of the Evre web platform",
+      "tagline": "A personal SaaS project built with a close friend.",
+      "description": "Evre is a SaaS project we built with the intention of selling it. I helped a lot with the front end at the start, and the project is now finished, mostly thanks to my friend.",
+      "category": "Personal project / SaaS",
+      "imageAlt": "Preview of the Evre project",
       "role": {
-        "webDevelopment": "Web development",
-        "frontBackIntegration": "Front/back integration",
-        "responsive": "Responsive development"
+        "webDevelopment": "Front-end help at the start",
+        "frontBackIntegration": "Project built in partnership",
+        "responsive": "Responsive layout"
       },
       "sections": {
         "context": {
           "title": "Context",
-          "body1": "I worked with the Evre development team, helping build and evolve digital solutions from structure definition to feature implementation. The work combined engineering, product thinking, and UX attention to turn ideas into functional, scalable, and well-structured solutions."
+          "body1": "Evre was not a contract. It is a SaaS project I built with a close friend, with the intention of selling it. We may still pick the idea up again, but the product itself is now finished."
         },
         "role": {
           "title": "My role",
-          "body1": "I worked on the platform development and the connection between the visual layer and the services.",
-          "bullet1": "Web platform development and structuring",
-          "bullet2": "Front-end / back-end integration",
-          "bullet3": "Responsiveness",
-          "bullet4": "Cross-device compatibility"
+          "body1": "I helped a lot with the front end at the start of the website. After that, my friend did most of the work to finish the project.",
+          "bullet1": "Front-end help at the start",
+          "bullet2": "Personal project in partnership",
+          "bullet3": "Responsive layout",
+          "bullet4": "Finished product"
         }
       }
     }
   },
   "contact": {
-    "description": "If you're planning to launch, improve, or unblock a digital product, let's talk through the problem and shape the right solution.",
+    "description": "I am looking for a remote junior developer role, either CLT or contractor work. My focus is React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. You can reach me by email, LinkedIn, or GitHub.",
     "emailLabel": "EMAIL",
     "githubLabel": "GITHUB",
     "linkedinLabel": "LINKEDIN",
-    "cta": "Let's talk"
+    "cta": "Send email"
   },
   "footer": {
     "navAria": "Footer links",
@@ -327,7 +342,7 @@
     "emptyText": "This content is still being prepared."
   },
   "seo": {
-    "homeTitle": "Enzo Augusto — Full-stack Developer",
-    "homeDescription": "Portfolio of Enzo Augusto, a full-stack developer focused on front-end development and building digital products."
+    "homeTitle": "Enzo Augusto | Junior Full-Stack Developer",
+    "homeDescription": "Portfolio of Enzo Augusto, a junior full-stack developer focused on front-end work. React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. Looking for a remote CLT or contractor role."
   }
 }
