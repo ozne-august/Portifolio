@@ -1,0 +1,1 @@
+import{h as e,r as t,t as n}from"./Container-DOmxbeJq.js";var r=e();function i({id:e,className:i,children:a,bleed:o,...s}){return(0,r.jsx)(`section`,{id:e,className:t(`scroll-mt-24 py-20 md:py-28 lg:py-16`,i),...s,children:o?a:(0,r.jsx)(n,{children:a})})}export{i as t};
