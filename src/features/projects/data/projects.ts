@@ -234,14 +234,14 @@ export const projects: Project[] = [
     },
     images: [
       {
-        src: "/images/EvrePH.png",
+        src: "/images/projects/evre-site.webp",
         alt: "projects.evre.imageAlt",
         aspect: "16/9",
       },
     ],
     gallery: [
       {
-        src: "/images/EvrePH.png",
+        src: "/images/projects/evre-site.webp",
         alt: "projects.evre.imageAlt",
         caption: "projects.evre.gallery.siteCaption",
         aspect: "16/9",
