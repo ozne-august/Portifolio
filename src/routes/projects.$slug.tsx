@@ -8,6 +8,11 @@ import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/features/projects/components/ProjectCard";
 import { ProjectPreview } from "@/features/projects/components/ProjectPreview";
 import { ProjectTelemetry } from "@/features/projects/components/ProjectTelemetry";
+import {
+  ProjectAnnotations,
+  ProjectGallery,
+  ProjectProcess,
+} from "@/features/projects/components/ProjectVisuals";
 import { getAllProjects, getProjectBySlug } from "@/features/projects/services/projects.service";
 import type { Project } from "@/features/projects/types";
 import i18n from "@/lib/i18n";
@@ -120,6 +125,9 @@ function CaseStudy() {
       <Container className="py-12 md:py-16">
         <ProjectPreview project={project} className="group" />
         <ProjectTelemetry project={project} className="mt-12 lg:grid-cols-4" />
+        <ProjectAnnotations project={project} />
+        <ProjectGallery project={project} />
+        <ProjectProcess project={project} />
       </Container>
 
       <Container className="pb-8">

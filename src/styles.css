@@ -8,7 +8,13 @@
  * Single source of truth for colors, type, spacing, radius, shadows, motion.
  */
 
-:root {
+/*
+ * Contrast block (.theme-inverted): a section that inverts against the
+ * current theme on purpose. Dark tokens on the light theme, light tokens
+ * on the dark theme, reusing the same token blocks below.
+ */
+:root,
+.dark .theme-inverted {
   /* color — light */
   --background: #f7f7f5;
   --surface: #ffffff;
@@ -43,7 +49,8 @@
   --ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.dark {
+.dark,
+.theme-inverted {
   --background: #101010;
   --surface: #171717;
   --surface-elevated: #202020;
@@ -354,40 +361,5 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
-  }
-}
-
-/* ---------- GlitterWrap (hero background layer only) ---------- */
-
-.glitter-field {
-  background-image:
-    radial-gradient(1.4px 1.4px at 12% 22%, color-mix(in srgb, var(--accent) 70%, transparent), transparent 60%),
-    radial-gradient(1.2px 1.2px at 38% 68%, color-mix(in srgb, var(--text-muted) 70%, transparent), transparent 60%),
-    radial-gradient(1.6px 1.6px at 62% 18%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 60%),
-    radial-gradient(1.1px 1.1px at 82% 52%, color-mix(in srgb, var(--text-muted) 65%, transparent), transparent 60%),
-    radial-gradient(1.3px 1.3px at 26% 84%, color-mix(in srgb, var(--accent) 45%, transparent), transparent 60%),
-    radial-gradient(1px 1px at 72% 88%, color-mix(in srgb, var(--text-muted) 60%, transparent), transparent 60%);
-  background-size: 340px 340px;
-  animation: glitter-drift 26s linear infinite;
-}
-
-.glitter-field--slow {
-  background-size: 520px 520px;
-  animation-duration: 44s;
-  animation-direction: reverse;
-}
-
-@keyframes glitter-drift {
-  from {
-    background-position: 0 0;
-  }
-  to {
-    background-position: 340px -340px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .glitter-field {
-    animation: none;
   }
 }

@@ -11,7 +11,7 @@ const ASPECT: Record<string, string> = {
 
 /**
  * Renders the project's real imagery when available. Until the actual assets
- * are added, it renders an editorial telemetry plate — never a fake screenshot.
+ * are added, it renders an editorial telemetry plate: never a fake screenshot.
  */
 export function ProjectPreview({
   project,
@@ -50,10 +50,6 @@ export function ProjectPreview({
         className,
       )}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-50 bg-[linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] bg-size-[48px_48px]"
-      />
       <p className="type-label relative text-muted-foreground">
         <span className="text-accent">●</span> {t(project.title).toUpperCase()}
       </p>

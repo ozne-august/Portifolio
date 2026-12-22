@@ -8,6 +8,7 @@ export const projects: Project[] = [
     tagline: "projects.orques.tagline",
     description: "projects.orques.description",
     category: "projects.orques.category",
+    year: 2026,
     status: "completed",
     featured: true,
     role: [
@@ -27,19 +28,118 @@ export const projects: Project[] = [
     },
     images: [
       {
-        src: "/images/OGOrques.png",
+        src: "/images/projects/orques-figma-hero.webp",
         alt: "projects.orques.imageAlt",
         aspect: "16/9",
+      },
+    ],
+    gallery: [
+      {
+        src: "/images/projects/orques-figma-hero.webp",
+        alt: "projects.orques.gallery.heroAlt",
+        caption: "projects.orques.gallery.heroCaption",
+        aspect: "16/9",
+      },
+      {
+        src: "/images/projects/orques-figma-features.webp",
+        alt: "projects.orques.gallery.featuresAlt",
+        caption: "projects.orques.gallery.featuresCaption",
+        aspect: "16/9",
+      },
+      {
+        src: "/images/projects/orques-figma-future.webp",
+        alt: "projects.orques.gallery.futureAlt",
+        caption: "projects.orques.gallery.futureCaption",
+        aspect: "16/9",
+      },
+      {
+        src: "/images/projects/orques-figma-mobile.webp",
+        alt: "projects.orques.gallery.mobileAlt",
+        caption: "projects.orques.gallery.mobileCaption",
+        aspect: "4/3",
+      },
+      {
+        src: "/images/projects/orques-site-vendas.webp",
+        alt: "projects.orques.gallery.salesAlt",
+        caption: "projects.orques.gallery.salesCaption",
+        aspect: "16/9",
+      },
+      {
+        src: "/images/projects/orques-site-estoque.webp",
+        alt: "projects.orques.gallery.stockAlt",
+        caption: "projects.orques.gallery.stockCaption",
+        aspect: "16/9",
+      },
+      {
+        src: "/images/projects/orques-site-financeira.webp",
+        alt: "projects.orques.gallery.financeAlt",
+        caption: "projects.orques.gallery.financeCaption",
+        aspect: "16/9",
+      },
+    ],
+    annotations: [
+      {
+        title: "projects.orques.annotations.fidelityTitle",
+        text: "projects.orques.annotations.fidelityText",
+        x: 18,
+        y: 28,
+      },
+      {
+        title: "projects.orques.annotations.componentsTitle",
+        text: "projects.orques.annotations.componentsText",
+        x: 58,
+        y: 62,
+      },
+      {
+        title: "projects.orques.annotations.responsiveTitle",
+        text: "projects.orques.annotations.responsiveText",
+        x: 82,
+        y: 34,
+      },
+    ],
+    process: [
+      {
+        title: "projects.orques.process.designTitle",
+        text: "projects.orques.process.designText",
+        image: {
+          src: "/images/projects/orques-figma-hero.webp",
+          alt: "projects.orques.gallery.heroAlt",
+          aspect: "16/9",
+        },
+      },
+      {
+        title: "projects.orques.process.componentsTitle",
+        text: "projects.orques.process.componentsText",
+        image: {
+          src: "/images/projects/orques-figma-features.webp",
+          alt: "projects.orques.gallery.featuresAlt",
+          aspect: "16/9",
+        },
+      },
+      {
+        title: "projects.orques.process.interfaceTitle",
+        text: "projects.orques.process.interfaceText",
+        image: {
+          src: "/images/projects/orques-figma-future.webp",
+          alt: "projects.orques.gallery.futureAlt",
+          aspect: "16/9",
+        },
+      },
+      {
+        title: "projects.orques.process.integrationTitle",
+        text: "projects.orques.process.integrationText",
+        image: {
+          src: "/images/projects/orques-figma-mobile.webp",
+          alt: "projects.orques.gallery.mobileAlt",
+          aspect: "4/3",
+        },
       },
     ],
     sections: [
       {
         id: "contexto",
         title: "projects.orques.sections.context.title",
-        body: [
-          "projects.orques.sections.context.body1",
-          "projects.orques.sections.context.body2",
-        ],
+        body: ["projects.orques.sections.context.body1", "projects.orques.sections.context.body2"],
       },
       {
         id: "desafio",
@@ -94,10 +194,7 @@ export const projects: Project[] = [
       {
         id: "resultado",
         title: "projects.orques.sections.result.title",
-        body: [
-          "projects.orques.sections.result.body1",
-          "projects.orques.sections.result.body2",
-        ],
+        body: ["projects.orques.sections.result.body1", "projects.orques.sections.result.body2"],
         bullets: [
           "projects.orques.sections.result.bullet1",
           "projects.orques.sections.result.bullet2",
@@ -122,14 +219,19 @@ export const projects: Project[] = [
     tagline: "projects.evre.tagline",
     description: "projects.evre.description",
     category: "projects.evre.category",
+    yearLabel: "projects.evre.yearLabel",
     status: "completed",
     featured: false,
     role: [
       "projects.evre.role.webDevelopment",
       "projects.evre.role.frontBackIntegration",
       "projects.evre.role.responsive",
+      "projects.evre.role.positioning",
     ],
     technologies: ["React", "APIs", "CSS"],
+    links: {
+      demo: "https://evre.com.br",
+    },
     images: [
       {
         src: "/images/EvrePH.png",
@@ -137,11 +239,49 @@ export const projects: Project[] = [
         aspect: "16/9",
       },
     ],
+    gallery: [
+      {
+        src: "/images/EvrePH.png",
+        alt: "projects.evre.imageAlt",
+        caption: "projects.evre.gallery.siteCaption",
+        aspect: "16/9",
+      },
+    ],
+    annotations: [
+      {
+        title: "projects.evre.annotations.positioningTitle",
+        text: "projects.evre.annotations.positioningText",
+        x: 24,
+        y: 30,
+      },
+      {
+        title: "projects.evre.annotations.frontendTitle",
+        text: "projects.evre.annotations.frontendText",
+        x: 62,
+        y: 58,
+      },
+      {
+        title: "projects.evre.annotations.responsiveTitle",
+        text: "projects.evre.annotations.responsiveText",
+        x: 84,
+        y: 36,
+      },
+    ],
     sections: [
       {
         id: "contexto",
         title: "projects.evre.sections.context.title",
         body: ["projects.evre.sections.context.body1"],
+      },
+      {
+        id: "proposta",
+        title: "projects.evre.sections.proposal.title",
+        body: ["projects.evre.sections.proposal.body1", "projects.evre.sections.proposal.body2"],
+        bullets: [
+          "projects.evre.sections.proposal.bullet1",
+          "projects.evre.sections.proposal.bullet2",
+          "projects.evre.sections.proposal.bullet3",
+        ],
       },
       {
         id: "papel",
@@ -153,6 +293,11 @@ export const projects: Project[] = [
           "projects.evre.sections.role.bullet3",
           "projects.evre.sections.role.bullet4",
         ],
+      },
+      {
+        id: "resultado",
+        title: "projects.evre.sections.result.title",
+        body: ["projects.evre.sections.result.body1", "projects.evre.sections.result.body2"],
       },
     ],
   },

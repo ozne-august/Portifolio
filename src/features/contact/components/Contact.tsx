@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 
 import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/button";
+import { Reveal } from "@/components/shared/Reveal";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { SITE, SECTION_IDS } from "@/lib/constants";
 
@@ -10,12 +11,14 @@ export function Contact() {
 
   return (
     <Section id={SECTION_IDS.contact} className="pb-24">
-      <SectionHeader
-        index={t("sections.contact.index")}
-        label={t("sections.contact.label")}
-        title={t("sections.contact.title")}
-        description={t("sections.contact.description")}
-      />
+      <Reveal>
+        <SectionHeader
+          index={t("sections.contact.index")}
+          label={t("sections.contact.label")}
+          title={t("sections.contact.title")}
+          description={t("sections.contact.description")}
+        />
+      </Reveal>
 
       <div className="mt-14 grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="max-w-content lg:col-span-7">

@@ -12,6 +12,7 @@ export const OG_IMAGE_URL = `${SITE_URL}${OG_IMAGE_PATH}`;
 export const OG_IMAGE_ALT = "Ozne | Junior Full-Stack Developer";
 
 export const SECTION_IDS = {
+  home: "inicio",
   work: "projetos",
   about: "sobre",
   experience: "experiencia",

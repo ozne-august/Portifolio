@@ -149,11 +149,13 @@ function RootComponent() {
           </a>
           <Header />
           <HomeScrollRestoration />
-          <main id="conteudo">
-            {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-            <Outlet />
-          </main>
-          <Footer />
+          <div className="pb-16 pt-16 xl:pb-0 xl:pl-52">
+            <main id="conteudo">
+              {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+              <Outlet />
+            </main>
+            <Footer />
+          </div>
         </ThemeProvider>
       </I18nProvider>
     </QueryClientProvider>

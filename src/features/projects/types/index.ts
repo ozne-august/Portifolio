@@ -11,7 +11,21 @@ export type ProjectStatus = "completed" | "ongoing";
 export type ProjectImage = {
   src: string;
   alt: string;
+  caption?: string;
   aspect: "16/10" | "16/9" | "4/3";
+};
+
+export type ProjectAnnotation = {
+  title: string;
+  text: string;
+  x: number;
+  y: number;
+};
+
+export type ProjectProcessStep = {
+  title: string;
+  text: string;
+  image: ProjectImage;
 };
 
 export interface Project {
@@ -22,6 +36,7 @@ export interface Project {
   description: string;
   category: string;
   year?: number;
+  yearLabel?: string;
   status: ProjectStatus;
   role: string[];
   technologies: string[];
@@ -33,4 +48,7 @@ export interface Project {
     github?: string;
   };
   sections?: ProjectSection[];
+  gallery?: ProjectImage[];
+  annotations?: ProjectAnnotation[];
+  process?: ProjectProcessStep[];
 }
