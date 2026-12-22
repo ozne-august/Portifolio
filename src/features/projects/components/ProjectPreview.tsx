@@ -27,7 +27,7 @@ export function ProjectPreview({
     return (
       <div
         className={cn(
-          "relative overflow-hidden rounded-lg border border-border bg-surface",
+          "relative overflow-hidden rounded-lg border border-border",
           ASPECT[image.aspect],
           className,
         )}
@@ -37,7 +37,7 @@ export function ProjectPreview({
           alt={t(image.alt)}
           loading="lazy"
           decoding="async"
-          className="absolute inset-0 size-full object-contain"
+          className="absolute inset-0 size-full object-cover object-top"
         />
       </div>
     );
@@ -46,7 +46,7 @@ export function ProjectPreview({
   return (
     <div
       className={cn(
-        "relative flex aspect-16/10 flex-col justify-between overflow-hidden rounded-lg border border-border bg-surface p-6 sm:p-8",
+        "relative flex aspect-16/10 flex-col justify-between overflow-hidden rounded-lg border border-border p-6 sm:p-8",
         className,
       )}
     >

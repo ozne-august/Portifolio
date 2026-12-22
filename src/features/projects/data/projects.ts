@@ -30,7 +30,7 @@ export const projects: Project[] = [
       {
         src: "/images/projects/orques-figma-hero.webp",
         alt: "projects.orques.imageAlt",
-        aspect: "16/9",
+        aspect: "16/10",
       },
     ],
     gallery: [
@@ -38,7 +38,7 @@ export const projects: Project[] = [
         src: "/images/projects/orques-figma-hero.webp",
         alt: "projects.orques.gallery.heroAlt",
         caption: "projects.orques.gallery.heroCaption",
-        aspect: "16/9",
+        aspect: "16/10",
       },
       {
         src: "/images/projects/orques-figma-features.webp",

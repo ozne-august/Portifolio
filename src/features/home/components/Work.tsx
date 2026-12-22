@@ -67,7 +67,7 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute right-24 top-1/2 hidden -translate-y-1/2 lg:block"
+        className="pointer-events-none absolute right-16 top-1/2 z-10 hidden -translate-y-1/2 lg:block"
       >
         {projects.map((project) => {
           const image = project.images?.[0];
@@ -79,7 +79,7 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
               alt=""
               loading="lazy"
               className={cn(
-                "absolute right-0 top-1/2 aspect-video w-80 -translate-y-1/2 rounded-md border border-border bg-surface object-cover transition duration-(--dur-normal) motion-reduce:transition-none",
+                "absolute right-0 top-1/2 aspect-[16/10] w-72 shadow-lg -translate-y-1/2 rounded-md border border-border object-cover object-top transition duration-(--dur-normal) motion-reduce:transition-none",
                 preview === project.slug ? "translate-x-0 opacity-100" : "translate-x-4 opacity-0",
               )}
             />

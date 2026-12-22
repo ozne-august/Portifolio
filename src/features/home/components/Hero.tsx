@@ -14,17 +14,9 @@ export function Hero() {
       id={SECTION_IDS.home}
       className="relative flex min-h-[calc(100dvh-4rem)] scroll-mt-16 items-center overflow-hidden border-b border-border"
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 right-[12%] hidden w-px bg-border lg:block"
-      />
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute right-[12%] top-10 hidden size-2 translate-x-1/2 rounded-full bg-accent lg:block"
-      />
       <Container className="relative w-full py-10 md:py-14 lg:py-16">
-        <div className="grid gap-16 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-8">
+        <div className="grid min-w-0 gap-14 lg:grid-cols-12 lg:gap-12">
+          <div className="min-w-0 lg:col-span-8">
             <p className="type-label flex items-center gap-3 text-muted-foreground">
               <span className="text-accent" aria-hidden="true">
                 ●
@@ -54,7 +46,7 @@ export function Hero() {
             </div>
           </div>
 
-          <aside className="lg:col-span-4 lg:border-l lg:border-border lg:pl-8">
+          <aside className="min-w-0 lg:col-span-4 lg:border-l lg:border-border lg:pl-8">
             <p className="type-label text-muted-foreground">{t("hero.signals.title")}</p>
             <ul className="mt-4 space-y-1">
               {signals.map((signal) => (
@@ -71,7 +63,7 @@ export function Hero() {
               </div>
               <div>
                 <dt className="type-label text-muted-foreground">{t("hero.meta.stack")}</dt>
-                <dd className="type-mono mt-2">{t("hero.meta.stackValue")}</dd>
+                <dd className="type-mono mt-2 break-words">{t("hero.meta.stackValue")}</dd>
               </div>
               <div>
                 <dt className="type-label text-muted-foreground">{t("hero.meta.base")}</dt>
@@ -79,8 +71,10 @@ export function Hero() {
               </div>
             </dl>
 
-            <p className="type-caption mt-8 flex items-center gap-2 text-success">
-              <span aria-hidden="true">●</span>
+            <p className="type-caption mt-8 flex items-start gap-2 text-success">
+              <span aria-hidden="true" className="mt-0.5 shrink-0">
+                ●
+              </span>
               {t("hero.status")}
             </p>
           </aside>

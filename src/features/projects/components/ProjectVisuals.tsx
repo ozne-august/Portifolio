@@ -10,8 +10,12 @@ export function ProjectAnnotations({ project }: { project: Project }) {
 
   return (
     <Reveal className="mt-12">
-      <div className="relative overflow-hidden rounded-lg border border-border bg-surface">
-        <img src={image.src} alt={t(image.alt)} className="aspect-video w-full object-cover" />
+      <div className="relative overflow-hidden rounded-lg border border-border">
+        <img
+          src={image.src}
+          alt={t(image.alt)}
+          className="aspect-[16/10] w-full object-cover object-top"
+        />
         {project.annotations.map((annotation, index) => (
           <span
             key={annotation.title}
@@ -51,12 +55,12 @@ export function ProjectGallery({ project }: { project: Project }) {
       <div className="mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 [scrollbar-width:thin]">
         {project.gallery.map((image) => (
           <figure key={image.src} className="w-[86%] shrink-0 snap-start sm:w-[68%] lg:w-[52%]">
-            <div className="overflow-hidden rounded-lg border border-border bg-surface">
+            <div className="overflow-hidden rounded-lg border border-border">
               <img
                 src={image.src}
                 alt={t(image.alt)}
                 loading="lazy"
-                className="aspect-video w-full object-cover object-top"
+                className="aspect-[16/10] w-full object-cover object-top"
               />
             </div>
             {image.caption ? (
@@ -84,12 +88,12 @@ export function ProjectProcess({ project }: { project: Project }) {
       <ol className="mt-8 grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
         {project.process.map((step, index) => (
           <Reveal as="li" key={step.title} delay={index * 70}>
-            <div className="overflow-hidden rounded-lg border border-border bg-surface">
+            <div className="overflow-hidden rounded-lg border border-border">
               <img
                 src={step.image.src}
                 alt={t(step.image.alt)}
                 loading="lazy"
-                className="aspect-video w-full object-cover object-top"
+                className="aspect-[4/3] w-full object-cover object-top"
               />
             </div>
             <p className="type-label mt-5 text-accent">{String(index + 1).padStart(2, "0")}</p>

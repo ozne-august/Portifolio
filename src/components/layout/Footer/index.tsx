@@ -59,7 +59,7 @@ export function Footer() {
         </nav>
       </Container>
       <Container className="mt-16">
-        <p className="font-display text-[clamp(3.4rem,11vw,10rem)] leading-[0.9] tracking-tight">
+        <p className="font-display whitespace-nowrap text-[clamp(2.35rem,9.5vw,7rem)] leading-[0.9] tracking-tight">
           {t("brand.name")}
         </p>
       </Container>

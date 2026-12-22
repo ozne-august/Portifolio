@@ -52,8 +52,8 @@ export function Header() {
 
   return (
     <>
-      <header className="fixed inset-x-0 top-0 z-60 border-b border-border bg-background">
-        <div className="flex min-h-16 items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+      <header className="site-header fixed inset-x-0 top-0 z-60 border-b border-border bg-background">
+        <div className="mx-auto flex min-h-16 w-full max-w-[1200px] items-center justify-between gap-4 px-5 sm:px-8 lg:px-10 2xl:max-w-[1320px]">
           <Link
             to="/"
             hash={SECTION_IDS.home}
@@ -84,13 +84,15 @@ export function Header() {
         </div>
       </header>
 
-      <aside className="fixed bottom-0 left-0 top-16 z-50 hidden w-52 border-r border-border bg-background xl:block">
+      <aside className="line-sidebar group fixed bottom-0 left-0 top-16 z-50 hidden w-14 overflow-hidden border-r border-transparent transition-[width,background-color,border-color] duration-(--dur-normal) hover:w-52 hover:border-border hover:bg-background focus-within:w-52 focus-within:border-border focus-within:bg-background motion-reduce:transition-none xl:block">
         <nav
           aria-label={t("navigation.primary")}
-          className="flex h-full flex-col justify-center px-8"
+          className="flex h-full w-52 flex-col justify-center px-5"
           onMouseLeave={() => setHovered(null)}
         >
-          <p className="type-label mb-8 text-muted-foreground">{t("navigation.index")}</p>
+          <p className="type-label mb-8 whitespace-nowrap text-muted-foreground opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none">
+            {t("navigation.index")}
+          </p>
           <ol className="space-y-1">
             {NAV.map((item, index) => {
               const current = active === item.hash;
@@ -104,13 +106,20 @@ export function Header() {
                     onMouseEnter={() => setHovered(index)}
                     onFocus={() => setHovered(index)}
                     onBlur={() => setHovered(null)}
+                    aria-label={t(`navigation.${item.key}`)}
                     className={cn(
-                      "group flex min-h-11 items-center gap-3 py-2 transition-[transform,color] duration-(--dur-normal) motion-reduce:transform-none motion-reduce:transition-none",
+                      "group/item flex min-h-11 items-center gap-3 py-2 transition-[transform,color] duration-(--dur-normal) motion-reduce:transform-none motion-reduce:transition-none",
                       current ? "text-foreground" : "text-muted-foreground hover:text-foreground",
                     )}
                     style={{ transform: `translateX(${shift}px)` }}
                   >
-                    <span className={cn("type-label w-6", current && "text-accent")}>
+                    <span
+                      aria-hidden="true"
+                      className={cn(
+                        "type-label w-0 shrink-0 overflow-hidden opacity-0 transition-all duration-(--dur-normal) group-hover:w-6 group-hover:opacity-100 group-focus-within:w-6 group-focus-within:opacity-100 motion-reduce:transition-none",
+                        current && "text-accent",
+                      )}
+                    >
                       {String(index + 1).padStart(2, "0")}
                     </span>
                     <span
@@ -118,17 +127,24 @@ export function Header() {
                       className={cn(
                         "h-px shrink-0 transition-all duration-(--dur-normal) motion-reduce:transition-none",
                         current
-                          ? "w-10 bg-accent"
-                          : "w-5 bg-border group-hover:w-8 group-hover:bg-foreground",
+                          ? "w-6 bg-accent group-hover:w-10 group-focus-within:w-10"
+                          : "w-4 bg-muted-foreground/50 group-hover:w-5 group-hover:bg-border group-focus-within:w-5 group-focus-within:bg-border group-hover/item:w-8 group-hover/item:bg-foreground",
                       )}
                     />
-                    <span className="type-body-sm font-medium">{t(`navigation.${item.key}`)}</span>
+                    <span
+                      aria-hidden="true"
+                      className="type-body-sm whitespace-nowrap font-medium opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none"
+                    >
+                      {t(`navigation.${item.key}`)}
+                    </span>
                   </a>
                 </li>
               );
             })}
           </ol>
-          <p className="type-caption mt-10 max-w-32 text-muted-foreground">{t("brand.role")}</p>
+          <p className="type-caption mt-10 max-w-32 whitespace-nowrap text-muted-foreground opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none">
+            {t("brand.role")}
+          </p>
         </nav>
       </aside>
 

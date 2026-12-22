@@ -127,6 +127,7 @@
   }
 
   body {
+    overflow-x: clip;
     background-color: var(--background);
     color: var(--text-primary);
     font-family: var(--font-sans);
@@ -361,5 +362,20 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* Expanded line sidebar pushes the page guide instead of covering content. */
+@media (min-width: 1280px) {
+  .page-content,
+  .site-header {
+    transition: padding-left var(--dur-normal) var(--ease-standard);
+  }
+
+  body:has(.line-sidebar:hover) .page-content,
+  body:has(.line-sidebar:focus-within) .page-content,
+  body:has(.line-sidebar:hover) .site-header,
+  body:has(.line-sidebar:focus-within) .site-header {
+    padding-left: 11rem;
   }
 }
