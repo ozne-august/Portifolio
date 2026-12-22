@@ -29,13 +29,14 @@ export const Route = createFileRoute("/projects/$slug")({
       };
     }
     const { project } = loaderData;
-    const title = i18n.t("project.caseStudyTitle", { title: project.title });
+    const title = i18n.t("project.caseStudyTitle", { title: i18n.t(project.title) });
+    const description = i18n.t(project.description);
     return {
       meta: [
         { title },
-        { name: "description", content: project.description },
+        { name: "description", content: description },
         { property: "og:title", content: title },
-        { property: "og:description", content: project.description },
+        { property: "og:description", content: description },
         { property: "og:type", content: "article" },
         { property: "og:url", content: `${SITE_URL}/projects/${params.slug}` },
         { property: "og:image", content: OG_IMAGE_URL },
@@ -96,7 +97,7 @@ function CaseStudy() {
               {t("project.telemetry.project")} {project.index}
             </span>
             <span aria-hidden="true" className="px-2">
-              —
+              ·
             </span>
             {t(project.category)}
           </p>
@@ -140,7 +141,7 @@ function CaseStudy() {
                     {section.bullets.map((b) => (
                       <li key={b} className="type-body-sm flex gap-2 text-secondary-foreground">
                         <span className="text-accent" aria-hidden="true">
-                          —
+                          ·
                         </span>
                         {t(b)}
                       </li>

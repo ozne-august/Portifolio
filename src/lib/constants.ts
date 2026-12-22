@@ -9,7 +9,7 @@ export const SITE = {
 export const SITE_URL = "https://www.ozne.dev.br/";
 export const OG_IMAGE_PATH = "/images/OG.webp";
 export const OG_IMAGE_URL = `${SITE_URL}${OG_IMAGE_PATH}`;
-export const OG_IMAGE_ALT = "Ozne — Full-stack Developer";
+export const OG_IMAGE_ALT = "Ozne | Junior Full-Stack Developer";
 
 export const SECTION_IDS = {
   work: "projetos",

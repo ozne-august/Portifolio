@@ -21,9 +21,9 @@
 },
 "hero": {
 "eyebrow": "DESENVOLVIMENTO · PRODUTO",
-"status": "Disponível para novas oportunidades",
+"status": "Buscando oportunidade remota como desenvolvedor júnior",
 "title": "Transformo ideias e problemas reais em produtos digitais que fazem sentido.",
-"description": "Sou desenvolvedor full-stack com foco em front-end. Gosto de entender o problema, pensar na experiência e colocar a solução para funcionar — do primeiro componente até a API.",
+"description": "Sou desenvolvedor full-stack júnior, com foco em front-end. Trabalho com React, Next.js e TypeScript e também com Node.js, NestJS e C#/.NET no back-end.",
 "primaryCta": "Ver meus projetos",
 "secondaryCta": "Conhecer minha história",
 "signals": {
@@ -34,7 +34,7 @@
 "focus": "FOCO",
 "focusValue": "Front-end · Back-end · Produto",
 "stack": "STACK",
-"stackValue": "React · TypeScript · .NET · Laravel",
+"stackValue": "React · Next.js · TypeScript · Node.js · .NET",
 "base": "BASE",
 "baseValue": "Brasil · Remoto"
 }
@@ -73,15 +73,16 @@
 "contact": {
 "index": "06",
 "label": "CONTATO",
-"title": "Tem uma ideia, projeto ou problema para resolver?",
-"description": "Me chama. Gosto de entender o contexto primeiro e pensar junto em uma solução que realmente faça sentido."
+"title": "Procuro uma oportunidade remota como desenvolvedor júnior.",
+"description": "Tenho interesse em vagas CLT ou PJ com React, Next.js, TypeScript, Node.js, NestJS ou C#/.NET. Se meu perfil fizer sentido para o seu time, me chama para conversar."
 }
 },
 "about": {
 "paragraphs": [
 "Sou desenvolvedor full-stack, mas tenho uma afinidade especial com front-end. Gosto de entender como uma pessoa vai usar aquilo que estou construindo, não apenas fazer a funcionalidade funcionar.",
 "Minha forma de trabalhar mistura código, design e curiosidade. Posso começar transformando uma interface em componentes, conectar tudo a uma API e, se alguma coisa quebrar no caminho, ir atrás até entender onde está o problema.",
-"Ainda estou construindo minha trajetória na área, e isso faz parte de quem sou como profissional. Gosto de aprender fazendo, testar ideias, entender tecnologias novas e melhorar aquilo que já sei. No fim, quero escrever código que funcione bem, interfaces que sejam boas de usar e produtos dos quais eu possa ter orgulho."
+"Ainda estou construindo minha trajetória na área, e isso faz parte de quem sou como profissional. Gosto de aprender fazendo, testar ideias, entender tecnologias novas e melhorar aquilo que já sei. No fim, quero escrever código que funcione bem, interfaces que sejam boas de usar e produtos dos quais eu possa ter orgulho.",
+"Curso Sistemas de Informação na Uniaraxá, de janeiro de 2024 a dezembro de 2027. Tenho inglês avançado e certificados da Alura em .NET, C#, boas práticas, testes e Docker."
 ],
 "principlesLabel": "COMO EU GOSTO DE TRABALHAR",
 "principles": [
@@ -111,11 +112,11 @@
 },
 {
 "label": "BACKEND",
-"items": [".NET / C#", "Laravel / PHP", "Node.js", "APIs REST"]
+"items": [".NET / C#", "Node.js", "NestJS", "APIs REST"]
 },
 {
-"label": "DADOS",
-"items": ["MySQL", "SQL Server", "Modelagem relacional"]
+"label": "NUVEM",
+"items": ["Azure", "AWS", "Docker"]
 },
 {
 "label": "PRODUTO / UX",
@@ -123,7 +124,7 @@
 },
 {
 "label": "FERRAMENTAS",
-"items": ["Docker", "Git", "VS Code"]
+"items": ["Git", "VS Code", "SQL (apoio)"]
 }
 ]
 },
@@ -132,44 +133,58 @@
 "items": [
 {
 "id": "bittech",
-"period": "Ago/2024 — Ago/2025",
-"year": "2024—25",
+"period": "Ago/2024 a ago/2025",
+"year": "2024 a 2025",
 "organization": "Bit Tech",
-"role": "Estagiário Dev",
-"description": "Foi onde tive contato mais próximo com desenvolvimento em um ambiente profissional, trabalhando principalmente com back-end, APIs e sistemas reais junto ao time.",
+"role": "Estagiário de desenvolvimento back-end",
+"description": "Trabalhei principalmente com back-end e APIs em sistemas reais. Foi onde aprendi a base de .NET e C# e tirei certificados da Alura em boas práticas, testes e Docker.",
 "highlights": [
-"Desenvolvimento back-end",
-"Construção e manutenção de APIs",
-"Sistemas reais",
-"Trabalho em equipe"
+"Back-end com .NET e C#",
+"APIs em sistemas reais",
+"Certificados Alura",
+"Boas práticas e testes"
+]
+},
+{
+"id": "clic",
+"period": "Experiência",
+"year": "Clic",
+"organization": "Clic",
+"role": "Desenvolvedor full-stack",
+"description": "Ajudei na implementação com .NET e AWS para carimbação em arquivos PDF. Também ajudei no começo no front-end de um site que depois foi descontinuado.",
+"highlights": [
+".NET e AWS",
+"Carimbação em PDF",
+"Front-end",
+"APIs"
 ]
 },
 {
 "id": "orques",
-"period": "Projeto",
-"year": "Orques",
+"period": "Fev a mar/2026, datas aproximadas",
+"year": "2026",
 "organization": "Orques",
-"role": "Front-end / UX · Integração",
-"description": "Transformei o layout do Figma em uma interface funcional, trabalhando com componentes reutilizáveis e resolvendo problemas que iam do front-end à integração com a API de Nota Fiscal.",
+"role": "Freela PJ, front-end e integração",
+"description": "Implementei uma landing page funcional e responsiva a partir do design no Figma, buscando fidelidade 1:1. Usei componentes reutilizáveis e trabalhei também na integração com a API de Nota Fiscal.",
 "highlights": [
-"Figma → código",
-"Componentização",
-"Correção de bugs front/back",
-"Integração com API de Nota Fiscal"
+"Next.js e React",
+"Figma para código",
+"Responsividade",
+"API de Nota Fiscal"
 ]
 },
 {
 "id": "evre",
-"period": "Projeto",
+"period": "Projeto pessoal",
 "year": "Evre",
-"organization": "Evre Software House",
-"role": "Desenvolvimento web",
-"description": "Atuação no time de desenvolvimento da Evre, contribuindo na construção e evolução de soluções digitais, desde a definição da estrutura até a implementação das funcionalidades. Uma experiência que une desenvolvimento, visão de produto e atenção à experiência do usuário para transformar ideias em soluções funcionais, escaláveis e bem estruturadas.  ",
+"organization": "Evre",
+"role": "Projeto de SaaS com um amigo",
+"description": "A Evre é um projeto nosso de SaaS, feito com intenção de vender. Eu ajudei bastante no front-end no começo. Hoje o projeto está concluído, principalmente pelo meu amigo.",
 "highlights": [
-"Estruturação da plataforma",
-"Integração front/back",
-"Responsividade",
-"Experiência em diferentes dispositivos"
+"Front-end no início",
+"Projeto pessoal",
+"SaaS",
+"Responsividade"
 ]
 }
 ]
@@ -200,8 +215,8 @@
 		"orques": {
 			"title": "Orques",
 			"tagline": "Do Figma ao produto: landing page, componentes e integração.",
-			"description": "Implementação da landing page da Orques a partir do design no Figma, com foco em componentes reutilizáveis, manutenção futura e atuação próxima entre front-end e back-end.",
-			"category": "SaaS / Produto Web",
+			"description": "Freela PJ entre fevereiro e março de 2026, em datas aproximadas. Implementei a landing page da Orques a partir do Figma, com componentes reutilizáveis, responsividade e integração com a API de Nota Fiscal.",
+			"category": "Freela PJ / Landing page SaaS",
 			"imageAlt": "Preview da landing page da Orques",
 			"role": {
 				"frontendArchitecture": "Arquitetura de front-end",
@@ -217,12 +232,12 @@
 			"sections": {
 				"context": {
 					"title": "Contexto",
-					"body1": "A Orques é um produto web (orques.com.br) com identidade e interface já definidas em Figma. O material disponível incluía o design completo em desktop e mobile, além do manual da aplicação.",
-					"body2": "Meu ponto de entrada foi a camada de interface: transformar esse material em uma implementação real, consistente e sustentável."
+					"body1": "A Orques é um produto web (orques.com.br) com identidade e interface já definidas em Figma. Trabalhei como freela PJ entre fevereiro e março de 2026, em datas aproximadas.",
+					"body2": "Minha tarefa foi transformar o design em uma landing page funcional e responsiva, fiel 1:1 ao Figma."
 				},
 				"challenge": {
 					"title": "O desafio",
-					"body1": "Traduzir um design detalhado em código sem perder fidelidade, e ao mesmo tempo evitar a armadilha comum de reproduzir tela por tela — o que gera duplicação e trava qualquer evolução futura.",
+					"body1": "Traduzir um design detalhado em código sem perder fidelidade, sem cair na armadilha de reproduzir tela por tela. Isso gera duplicação e trava a evolução futura.",
 					"body2": "O desafio real não era “fazer a página ficar igual”, era extrair o sistema por trás do design."
 				},
 				"role": {
@@ -243,7 +258,7 @@
 				"decisions": {
 					"title": "Decisões técnicas",
 					"body1": "Next.js e React para a estrutura da aplicação, com Tailwind CSS para manter a estilização próxima do componente e coerente com o design.",
-					"body2": "A regra que guiou as decisões foi simples: se um elemento aparece mais de uma vez com pequenas variações, ele vira componente com props — não uma cópia.",
+					"body2": "A regra que guiou as decisões foi simples: se um elemento aparece mais de uma vez com pequenas variações, ele vira componente com props, não uma cópia.",
 					"bullet1": "Componentes com variações previsíveis em vez de duplicação",
 					"bullet2": "Responsividade construída a partir do mobile",
 					"bullet3": "Estilização consistente com os tokens do design"
@@ -255,7 +270,7 @@
 				},
 				"result": {
 					"title": "Resultado",
-					"body1": "A landing page foi entregue fiel ao design e estruturada sobre componentes reutilizáveis, o que simplifica manutenção e alterações futuras.",
+					"body1": "A landing page foi entregue funcional, responsiva e fiel 1:1 ao design. Ela foi estruturada com componentes reutilizáveis, o que simplifica a manutenção.",
 					"body2": "A atuação entre front-end e back-end reduziu o vai-e-vem para resolver bugs de integração.",
 					"bullet1": "Implementação fiel ao design original",
 					"bullet2": "Base de componentes reutilizável",
@@ -271,37 +286,37 @@
 		},
 		"evre": {
 			"title": "Evre",
-			"tagline": "Plataforma web estruturada de ponta a ponta.",
-			"description": "Desenvolvimento e estruturação da plataforma web, com integração entre front-end e back-end, responsividade e compatibilidade entre dispositivos.",
-			"category": "Software House / Plataforma Web",
-			"imageAlt": "Preview da plataforma web da Evre",
+			"tagline": "Projeto pessoal de SaaS feito com um amigo próximo.",
+			"description": "A Evre é um projeto nosso de SaaS, com intenção de vender. Eu ajudei bastante no front-end no começo e hoje o projeto está concluído, principalmente pelo meu amigo.",
+			"category": "Projeto pessoal / SaaS",
+			"imageAlt": "Preview do projeto Evre",
 			"role": {
-				"webDevelopment": "Desenvolvimento web",
-				"frontBackIntegration": "Integração front/back",
+				"webDevelopment": "Front-end no início do projeto",
+				"frontBackIntegration": "Projeto em parceria",
 				"responsive": "Responsividade"
 			},
 			"sections": {
 				"context": {
 					"title": "Contexto",
-					"body1": "Atuação no time de desenvolvimento da Evre, contribuindo na construção e evolução de soluções digitais, desde a definição da estrutura até a implementação das funcionalidades. Uma experiência que une desenvolvimento, visão de produto e atenção à experiência do usuário para transformar ideias em soluções funcionais, escaláveis e bem estruturadas."
+					"body1": "A Evre não foi um contrato. É um projeto de SaaS meu com um amigo próximo, pensado para vender. A gente ainda pode retomar essa ideia, mas o produto em si hoje está concluído."
 				},
 				"role": {
 					"title": "Meu papel",
-					"body1": "Atuei no desenvolvimento da plataforma e na integração entre a camada visual e os serviços.",
-					"bullet1": "Desenvolvimento e estruturação da plataforma web",
-					"bullet2": "Integração front-end / back-end",
+					"body1": "Eu ajudei bastante no front-end no início do site. Depois, meu amigo tocou a maior parte do trabalho até concluir o projeto.",
+					"bullet1": "Ajuda no front-end no início",
+					"bullet2": "Projeto pessoal em parceria",
 					"bullet3": "Responsividade",
-					"bullet4": "Compatibilidade entre dispositivos"
+					"bullet4": "Produto concluído"
 				}
 			}
 		}
 	},
 "contact": {
-"description": "Se você está pensando em lançar, refinar ou destravar um produto digital, podemos conversar sobre o problema e chegar na solução certa.",
+"description": "Busco uma oportunidade remota como desenvolvedor júnior, CLT ou PJ. Meu foco é React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Pode me chamar por e-mail, LinkedIn ou GitHub.",
 "emailLabel": "E-MAIL",
 "githubLabel": "GITHUB",
 "linkedinLabel": "LINKEDIN",
-"cta": "Vamos conversar"
+"cta": "Enviar e-mail"
 },
 "footer": {
 "navAria": "Links do rodapé",
@@ -327,7 +342,7 @@
 "emptyText": "Esse conteúdo ainda está sendo preparado."
 },
 "seo": {
-"homeTitle": "Enzo Augusto — Full-stack Developer",
-"homeDescription": "Portfólio de Enzo Augusto, desenvolvedor full-stack com foco em front-end, e construção de produtos digitais."
+"homeTitle": "Enzo Augusto | Desenvolvedor Full-Stack Júnior",
+"homeDescription": "Portfólio de Enzo Augusto, desenvolvedor full-stack júnior com foco em front-end. React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Busca oportunidade remota CLT ou PJ."
 }
 }

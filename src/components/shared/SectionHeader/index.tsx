@@ -14,7 +14,7 @@ export function SectionHeader({ index, label, title, description, className }: S
       <p className="type-label text-muted-foreground">
         <span className="text-accent">{index}</span>
         <span aria-hidden="true" className="px-2">
-          —
+          ·
         </span>
         {label}
       </p>
