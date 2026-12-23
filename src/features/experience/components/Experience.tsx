@@ -1,11 +1,12 @@
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp } from "lucide-react";
-import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { Section } from "@/components/layout/Section";
 import { Reveal } from "@/components/shared/Reveal";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { Button } from "@/components/ui/button";
+import { useCircularCarousel } from "@/hooks/useCircularCarousel";
 import { SECTION_IDS } from "@/lib/constants";
 import { cn } from "@/lib/utils";
 import type { ExperienceItem } from "../types";
@@ -13,10 +14,12 @@ import type { ExperienceItem } from "../types";
 export function Experience() {
   const { t } = useTranslation();
   const items = t("experience.items", { returnObjects: true }) as ExperienceItem[];
-  const [activeIndex, setActiveIndex] = useState(0);
   const [isVertical, setIsVertical] = useState(true);
-  const touchStart = useRef<{ x: number; y: number } | null>(null);
-  const cardRefs = useRef<Array<HTMLLIElement | null>>([]); const previousOffsetsRef = useRef<number[]>([]);
+  const { activeIndex, goTo, offsets, jumped, onKeyDown, swipeHandlers } = useCircularCarousel(
+    items.length,
+    !isVertical,
+  );
+  const cardRefs = useRef<Array<HTMLLIElement | null>>([]);
   const [mobileHeight, setMobileHeight] = useState<number>();
   const activeItem = items[activeIndex];
 
@@ -40,40 +43,6 @@ export function Experience() {
     return () => observer.disconnect();
   }, [activeIndex, isVertical]);
 
-  const goTo = (index: number) => {
-    setActiveIndex(((index % items.length) + items.length) % items.length);
-  };
-
-  const offsets = items.map((_, index) => { const rawOffset = index - activeIndex; return rawOffset > items.length / 2 ? rawOffset - items.length : rawOffset < -items.length / 2 ? rawOffset + items.length : rawOffset; }); const previousOffsets = previousOffsetsRef.current; useEffect(() => { previousOffsetsRef.current = offsets; }); const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
-    if (event.key === "ArrowDown" || event.key === "ArrowRight") {
-      event.preventDefault();
-      goTo(activeIndex + 1);
-    } else if (event.key === "ArrowUp" || event.key === "ArrowLeft") {
-      event.preventDefault();
-      goTo(activeIndex - 1);
-    } else if (event.key === "Home") {
-      event.preventDefault();
-      goTo(0);
-    } else if (event.key === "End") {
-      event.preventDefault();
-      goTo(items.length - 1);
-    }
-  };
-
-  const onPointerDown = (event: PointerEvent<HTMLDivElement>) => {
-    if (isVertical || event.pointerType === "mouse") return;
-    touchStart.current = { x: event.clientX, y: event.clientY };
-  };
-
-  const onPointerUp = (event: PointerEvent<HTMLDivElement>) => {
-    if (isVertical || !touchStart.current) return;
-    const deltaX = event.clientX - touchStart.current.x;
-    const deltaY = event.clientY - touchStart.current.y;
-    touchStart.current = null;
-    if (Math.abs(deltaX) < 48 || Math.abs(deltaX) <= Math.abs(deltaY)) return;
-    goTo(activeIndex + (deltaX < 0 ? 1 : -1));
-  };
-
   const PreviousIcon = isVertical ? ArrowUp : ArrowLeft;
   const NextIcon = isVertical ? ArrowDown : ArrowRight;
 
@@ -96,11 +65,7 @@ export function Experience() {
         className="mt-8 flex flex-col gap-4 outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background lg:grid lg:grid-cols-[minmax(0,1fr)_3.5rem] lg:items-center lg:gap-5"
       >
         <div
-          onPointerDown={onPointerDown}
-          onPointerUp={onPointerUp}
-          onPointerCancel={() => {
-            touchStart.current = null;
-          }}
+          {...swipeHandlers}
           className={cn(
             "relative overflow-hidden touch-pan-y transition-[height] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none",
             isVertical
@@ -111,7 +76,7 @@ export function Experience() {
         >
           <ol className="absolute inset-0">
             {items.map((item, index) => {
-              const offset = offsets[index]; const jumped = previousOffsets[index] !== undefined && Math.abs(offset - previousOffsets[index]) > 1;
+              const offset = offsets[index] ?? 0;
               const isActive = offset === 0;
               const isNeighbor = Math.abs(offset) === 1;
               const transform = isVertical
@@ -131,7 +96,8 @@ export function Experience() {
                       ? "inset-x-0 top-1/2 h-[var(--experience-card-height)]"
                       : "left-1/2 top-0 w-[78%] max-w-xl",
                     isActive ? "z-10 border-border opacity-100" : "border-border/70 opacity-35",
-                    !isActive && !isNeighbor && "pointer-events-none opacity-0", jumped && "transition-none",
+                    !isActive && !isNeighbor && "pointer-events-none opacity-0",
+                    jumped[index] && "transition-none",
                   )}
                   style={{ transform }}
                 >
@@ -182,7 +148,7 @@ export function Experience() {
             size="icon"
             className="size-11 shrink-0 rounded-full bg-background hover:bg-surface hover:text-accent"
             onClick={() => goTo(activeIndex - 1)}
-             
+
             aria-label={t("experience.carousel.previous")}
           >
             <PreviousIcon aria-hidden="true" />
@@ -218,7 +184,7 @@ export function Experience() {
             size="icon"
             className="size-11 shrink-0 rounded-full bg-background hover:bg-surface hover:text-accent"
             onClick={() => goTo(activeIndex + 1)}
-             
+
             aria-label={t("experience.carousel.next")}
           >
             <NextIcon aria-hidden="true" />

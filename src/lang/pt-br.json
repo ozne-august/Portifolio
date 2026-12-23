@@ -112,6 +112,14 @@
     ]
   },
   "capabilities": {
+    "carousel": {
+      "roleDescription": "carrossel",
+      "label": "Conhecimentos",
+      "previous": "Grupo anterior",
+      "next": "Próximo grupo",
+      "show": "Mostrar grupo {{group}}",
+      "status": "Grupo {{current}} de {{total}}: {{group}}"
+    },
     "groups": [
       {
         "label": "FRONTEND",
