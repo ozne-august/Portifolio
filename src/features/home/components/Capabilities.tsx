@@ -17,8 +17,8 @@ function GroupCard({ group, index, total }: { group: Group; index: number; total
       <p className="type-label text-accent">
         {String(index + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
       </p>
-      <h3 className="type-label mt-4 text-muted-foreground">{group.label}</h3>
-      <ul className="mt-5 space-y-3 lg:flex lg:flex-1 lg:flex-col lg:justify-between lg:space-y-0">
+      <h3 className="type-label mt-3 text-muted-foreground">{group.label}</h3>
+      <ul className="mt-4 space-y-2">
         {group.items.map((item) => (
           <li key={item} className="type-body">
             {item}
@@ -45,11 +45,11 @@ export function Capabilities() {
       />
 
       {/* Desktop: cards um ao lado do outro */}
-      <div className="mt-10 hidden gap-5 lg:grid lg:grid-cols-5">
+      <div className="mt-10 hidden items-start gap-5 lg:grid lg:grid-cols-4">
         {groups.map((group, index) => (
           <div
             key={group.label}
-            className="flex h-full flex-col rounded-lg border border-border bg-surface p-6 shadow-sm"
+            className="flex h-full flex-col rounded-lg border border-border bg-surface p-5 shadow-sm"
           >
             <GroupCard group={group} index={index} total={groups.length} />
           </div>
@@ -67,7 +67,7 @@ export function Capabilities() {
       >
         <div
           {...swipeHandlers}
-          className="relative h-[min(20rem,58svh)] touch-pan-y overflow-hidden"
+          className="relative h-[min(15rem,52svh)] touch-pan-y overflow-hidden"
         >
           <ol className="absolute inset-0">
             {groups.map((group, index) => {
@@ -79,7 +79,7 @@ export function Capabilities() {
                   key={group.label}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
-                    "absolute left-1/2 top-0 h-full w-[78%] max-w-xl rounded-lg border bg-surface p-6 shadow-sm transition-[transform,opacity,border-color] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none",
+                    "absolute left-1/2 top-0 h-full w-[78%] max-w-xl rounded-lg border bg-surface p-5 shadow-sm transition-[transform,opacity,border-color] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none",
                     isActive ? "z-10 border-border opacity-100" : "border-border/70 opacity-35",
                     !isActive && !isNeighbor && "pointer-events-none opacity-0",
                     jumped[index] && "transition-none",
@@ -93,7 +93,7 @@ export function Capabilities() {
                     hint={t("carousel.scrollHint")}
                     label={t("carousel.scrollLabel")}
                   >
-                    <div className="pb-10">
+                    <div className="pb-1">
                       <GroupCard group={group} index={index} total={groups.length} />
                     </div>
                   </ScrollableCardContent>
