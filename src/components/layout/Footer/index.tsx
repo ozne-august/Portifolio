@@ -17,7 +17,6 @@ export function Footer() {
     <footer className="border-t border-border py-8">
       <Container className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
         <p className="type-caption text-muted-foreground">{t("footer.rights", { year })}</p>
-        <p className="type-caption text-muted-foreground">{t("footer.builtWith")}</p>
         <nav aria-label={t("footer.navAria")} className="flex flex-wrap items-center gap-2">
           <WhatsAppLink iconOnly className={iconLinkClass} />
           <Button

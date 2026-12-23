@@ -28,10 +28,10 @@
   "hero": {
     "eyebrow": "DESENVOLVIMENTO · PRODUTO",
     "status": "Buscando oportunidade remota como desenvolvedor júnior",
-    "title": "Transformo ideias e problemas reais em produtos digitais que fazem sentido.",
-    "description": "Sou desenvolvedor full-stack júnior, com foco em front-end. Trabalho com React, Next.js e TypeScript e também com Node.js, NestJS e C#/.NET no back-end.",
+    "title": "Construo produtos digitais com design e código.",
+    "description": "Desenvolvedor full-stack júnior, com foco em front-end. React, Next.js e TypeScript no front; Node.js, NestJS e C#/.NET no back.",
     "primaryCta": "Ver meus projetos",
-    "secondaryCta": "Conhecer minha história",
+    "secondaryCta": "Sobre mim",
     "signals": {
       "title": "NA PRÁTICA",
       "items": [
@@ -54,64 +54,63 @@
     "work": {
       "index": "01",
       "label": "PROJETOS SELECIONADOS",
-      "title": "Projetos que mostram como eu penso e construo.",
-      "description": "Mais do que listar tecnologias, gosto de mostrar o que foi feito, por que foi feito e quais decisões fizeram parte do caminho."
+      "title": "Projetos que mostram como eu trabalho.",
+      "description": "O que foi feito, por quê e as decisões tomadas no caminho."
     },
     "about": {
       "index": "02",
       "label": "SOBRE MIM",
       "title": "Gosto de estar entre o design e o código.",
-      "description": "É onde consigo juntar criatividade, lógica e vontade de resolver problemas."
+      "description": "É onde o design vira interface e a interface vira produto."
     },
     "experience": {
       "index": "03",
       "label": "EXPERIÊNCIA",
       "title": "Aprendi construindo projetos reais.",
-      "description": "Cada projeto trouxe um problema diferente, uma tecnologia nova ou uma forma melhor de fazer as coisas."
+      "description": "Back-end, front-end e produto. Aprendi fazendo, em cada entrega."
     },
     "capabilities": {
       "index": "04",
       "label": "CONHECIMENTOS",
-      "title": "Tecnologias que uso para tirar ideias do papel.",
-      "description": "Não tento conhecer tudo. Prefiro entender bem as ferramentas que uso e saber quando cada uma realmente faz sentido."
+      "title": "O que uso no dia a dia.",
+      "description": "Prefiro dominar bem as ferramentas que uso a conhecer tudo pela metade."
     },
     "more": {
       "index": "05",
       "label": "OUTROS PROJETOS",
       "title": "Nem tudo cabe nos destaques.",
-      "description": "Alguns projetos são menores, mas ainda dizem bastante sobre o que gosto de construir e aprender."
+      "description": "Projetos menores, mas que também mostram o que gosto de construir."
     },
     "contact": {
       "index": "06",
       "label": "CONTATO",
       "title": "Procuro uma oportunidade remota como desenvolvedor júnior.",
-      "description": "Tenho interesse em vagas CLT ou PJ com React, Next.js, TypeScript, Node.js, NestJS ou C#/.NET. Se meu perfil fizer sentido para o seu time, me chama para conversar."
+      "description": "CLT ou PJ, remoto. Se meu perfil fizer sentido para o seu time, me chama."
     }
   },
   "about": {
     "paragraphs": [
-      "Sou desenvolvedor full-stack, mas tenho uma afinidade especial com front-end. Gosto de entender como uma pessoa vai usar aquilo que estou construindo, não apenas fazer a funcionalidade funcionar.",
-      "Minha forma de trabalhar mistura código, design e curiosidade. Posso começar transformando uma interface em componentes, conectar tudo a uma API e, se alguma coisa quebrar no caminho, ir atrás até entender onde está o problema.",
-      "Ainda estou construindo minha trajetória na área, e isso faz parte de quem sou como profissional. Gosto de aprender fazendo, testar ideias, entender tecnologias novas e melhorar aquilo que já sei. No fim, quero escrever código que funcione bem, interfaces que sejam boas de usar e produtos dos quais eu possa ter orgulho.",
+      "Comecei pelo back-end e fui pegando gosto por front-end trabalhando em projeto real. Hoje gosto de pensar em quem vai usar o que estou construindo, não só em fazer a funcionalidade funcionar.",
+      "No dia a dia, transformo design em componentes, conecto com APIs e, quando algo quebra, vou atrás da causa, esteja ela no front ou no back. Ainda estou no começo da trajetória e aprendo melhor fazendo.",
       "Curso Sistemas de Informação na Uniaraxá, de janeiro de 2024 a dezembro de 2027. Tenho inglês avançado e certificados da Alura em .NET, C#, boas práticas, testes e Docker."
     ],
     "principlesLabel": "COMO EU GOSTO DE TRABALHAR",
     "principles": [
       {
         "title": "Entender antes de construir",
-        "text": "Antes de pensar em tecnologia, quero entender o problema, quem vai usar e o que realmente precisa ser resolvido."
+        "text": "Primeiro o problema e quem vai usar. A tecnologia vem depois."
       },
       {
-        "title": "Design que vira código de verdade",
-        "text": "Gosto de pegar uma ideia no Figma e transformar aquilo em uma interface consistente, responsiva e fácil de manter."
+        "title": "Design que vira código",
+        "text": "Pego o Figma e entrego interface fiel, responsiva e fácil de manter."
       },
       {
         "title": "Código que dá para continuar",
-        "text": "Prefiro soluções claras e organizadas, pensando não só no que funciona hoje, mas em quem vai precisar mexer nisso amanhã."
+        "text": "Soluções claras, pensando em quem vai mexer nisso depois de mim."
       },
       {
         "title": "Não paro na primeira camada",
-        "text": "Se o problema parece estar no front, mas a causa está no back ou na API, vou até lá. Para mim, produto não tem fronteira entre as camadas."
+        "text": "Se a causa está no back ou na API, vou até lá. Produto não tem fronteira entre camadas."
       }
     ]
   },
@@ -152,18 +151,11 @@
         ]
       },
       {
-        "label": "PRODUTO / UX",
+        "label": "PRODUTO E FERRAMENTAS",
         "items": [
           "Figma",
           "Design Systems",
-          "Product thinking"
-        ]
-      },
-      {
-        "label": "FERRAMENTAS",
-        "items": [
           "Git",
-          "VS Code",
           "SQL (apoio)"
         ]
       }
@@ -178,12 +170,11 @@
         "year": "2024 a 2025",
         "organization": "Bit Tech",
         "role": "Estagiário de desenvolvimento back-end",
-        "description": "Trabalhei principalmente com back-end e APIs em sistemas reais. Foi onde aprendi a base de .NET e C# e tirei certificados da Alura em boas práticas, testes e Docker.",
+        "description": "Back-end e APIs em sistemas reais. Foi onde aprendi a base de .NET e C# e tirei os certificados da Alura.",
         "highlights": [
           "Back-end com .NET e C#",
           "APIs em sistemas reais",
-          "Certificados Alura",
-          "Boas práticas e testes"
+          "Certificados Alura"
         ]
       },
       {
@@ -192,12 +183,11 @@
         "year": "Clic",
         "organization": "Clic",
         "role": "Desenvolvedor full-stack",
-        "description": "Ajudei na implementação com .NET e AWS para carimbação em arquivos PDF. Também ajudei no começo no front-end de um site que depois foi descontinuado.",
+        "description": "Ajudei na implementação com .NET e AWS para carimbação de PDF e, no início, no front-end de um site depois descontinuado.",
         "highlights": [
           ".NET e AWS",
           "Carimbação em PDF",
-          "Front-end",
-          "APIs"
+          "Front-end"
         ]
       },
       {
@@ -206,12 +196,11 @@
         "year": "2026",
         "organization": "Orques",
         "role": "Freela PJ, front-end e integração",
-        "description": "Implementei uma landing page funcional e responsiva a partir do design no Figma, buscando fidelidade 1:1. Usei componentes reutilizáveis e trabalhei também na integração com a API de Nota Fiscal. Além da landing page, corrigi vários bugs dentro do site.",
+        "description": "Landing page responsiva a partir do Figma, fiel 1:1, com componentes reutilizáveis. Também integrei a API de Nota Fiscal e corrigi vários bugs no site.",
         "highlights": [
           "Next.js e React",
           "Figma para código",
-          "Responsividade",
-          "API de Nota Fiscal"
+          "Responsividade"
         ]
       },
       {
@@ -220,12 +209,11 @@
         "year": "Evre",
         "organization": "Evre",
         "role": "Software house em parceria",
-        "description": "A Evre é uma software house criada por mim e por um amigo próximo. Ajudei bastante no front-end no início do site, que hoje apresenta desenvolvimento sob medida em evre.com.br.",
+        "description": "Software house criada por mim e por um amigo próximo. Ajudei bastante no front-end no início do site, em evre.com.br.",
         "highlights": [
           "Front-end no início",
           "Software house",
-          "Projeto em parceria",
-          "Responsividade"
+          "Projeto em parceria"
         ]
       }
     ],
@@ -265,8 +253,8 @@
   "projects": {
     "orques": {
       "title": "Orques",
-      "tagline": "Do Figma ao produto: landing page, componentes e integração.",
-      "description": "Freela PJ entre fevereiro e março de 2026, em datas aproximadas. Implementei a landing page da Orques a partir do Figma, com componentes reutilizáveis, responsividade e integração com a API de Nota Fiscal. Além da landing page, corrigi vários bugs dentro do site.",
+      "tagline": "Landing page fiel ao Figma, com integração e correções no site.",
+      "description": "Freela PJ em 2026. Implementei a landing page a partir do Figma, integrei a API de Nota Fiscal e corrigi vários bugs dentro do site.",
       "category": "Freela PJ / Landing page SaaS",
       "imageAlt": "Identidade visual da Orques, sistema de gestão",
       "role": {
@@ -275,7 +263,7 @@
         "figmaToCode": "Figma → código",
         "reusableComponents": "Componentes reutilizáveis",
         "responsiveImplementation": "Implementação responsiva",
-        "frontendBugFixes": "Correção de bugs front-end",
+        "frontendBugFixes": "Correção de bugs",
         "backendBugFixes": "Correção de bugs back-end",
         "apiIntegration": "Integração com API",
         "invoiceApi": "API de Nota Fiscal"
@@ -283,72 +271,42 @@
       "sections": {
         "context": {
           "title": "Contexto",
-          "body1": "A Orques é um produto web (orques.com.br) com identidade e interface já definidas em Figma. Trabalhei como freela PJ entre fevereiro e março de 2026, em datas aproximadas.",
-          "body2": "Minha tarefa foi transformar o design em uma landing page funcional e responsiva, fiel 1:1 ao Figma."
-        },
-        "challenge": {
-          "title": "O desafio",
-          "body1": "Traduzir um design detalhado em código sem perder fidelidade, sem cair na armadilha de reproduzir tela por tela. Isso gera duplicação e trava a evolução futura.",
-          "body2": "O desafio real não era “fazer a página ficar igual”, era extrair o sistema por trás do design."
+          "body1": "A Orques é um sistema de gestão web, em orques.com.br. Entrei como freela PJ entre fevereiro e março de 2026, datas aproximadas, para transformar o design do Figma em uma landing page funcional, responsiva e fiel 1:1."
         },
         "role": {
           "title": "Meu papel",
-          "body1": "Fui responsável pela implementação da landing page e pela interpretação do Figma. Além da landing page, corrigi vários bugs dentro do site, tanto no front-end quanto no back-end, e trabalhei com a API de Nota Fiscal.",
-          "bullet1": "Interpretação do Figma e extração de padrões",
-          "bullet2": "Implementação da landing page",
-          "bullet3": "Criação de componentes reutilizáveis",
-          "bullet4": "Arquitetura de front-end e responsividade",
-          "bullet5": "Correção de bugs de front-end e back-end",
-          "bullet6": "Integração e trabalho com a API de Nota Fiscal"
-        },
-        "interface": {
-          "title": "Da interface ao código",
-          "body1": "Antes de escrever componentes, mapeei o que se repetia no design: espaçamentos, escalas tipográficas, variações de botão, blocos de seção e comportamento responsivo entre as versões desktop e mobile.",
-          "body2": "A partir disso, a landing page foi construída como composição de peças reutilizáveis, e não como um bloco único de marcação."
+          "body1": "Cuidei da landing page de ponta a ponta e também corrigi bugs no front e no back, além de trabalhar com a API de Nota Fiscal.",
+          "bullet1": "Leitura do Figma e padrões reutilizáveis",
+          "bullet2": "Landing page responsiva em Next.js e React",
+          "bullet3": "Integração com a API de Nota Fiscal",
+          "bullet4": "Correção de bugs no front e no back"
         },
         "decisions": {
           "title": "Decisões técnicas",
-          "body1": "Next.js e React para a estrutura da aplicação, com Tailwind CSS para manter a estilização próxima do componente e coerente com o design.",
-          "body2": "A regra que guiou as decisões foi simples: se um elemento aparece mais de uma vez com pequenas variações, ele vira componente com props, não uma cópia.",
-          "bullet1": "Componentes com variações previsíveis em vez de duplicação",
-          "bullet2": "Responsividade construída a partir do mobile",
-          "bullet3": "Estilização consistente com os tokens do design"
-        },
-        "challenges": {
-          "title": "Desafios",
-          "body1": "O trabalho não ficou restrito ao front-end. Parte dos problemas encontrados durante a implementação tinha origem no back-end ou no contrato da API, o que exigiu investigar e corrigir dos dois lados.",
-          "body2": "A integração com a API de Nota Fiscal foi o ponto que mais exigiu atenção a detalhes de dados e comportamento da interface diante de respostas diferentes."
+          "body1": "Next.js e React na estrutura, Tailwind CSS no estilo, perto do componente e dos tokens do design. A regra era simples: elemento que se repete com pequenas variações vira componente com props, não cópia.",
+          "bullet1": "Componentes reutilizáveis em vez de duplicação",
+          "bullet2": "Responsividade pensada desde o mobile"
         },
         "result": {
           "title": "Resultado",
-          "body1": "A landing page foi entregue funcional, responsiva e fiel 1:1 ao design. Ela foi estruturada com componentes reutilizáveis, o que simplifica a manutenção.",
-          "body2": "A atuação entre front-end e back-end reduziu o vai-e-vem para resolver bugs de integração.",
-          "bullet1": "Implementação fiel ao design original",
-          "bullet2": "Base de componentes reutilizável",
-          "bullet3": "Manutenção simplificada",
-          "bullet4": "Integração front/back resolvida de ponta a ponta"
-        },
-        "learnings": {
-          "title": "Aprendizados",
-          "body1": "Ler um Figma é uma atividade de design tanto quanto de engenharia: o valor está em identificar o sistema, não em copiar pixels.",
-          "body2": "E quando o front-end entende o back-end, o produto inteiro anda mais rápido."
+          "body1": "Landing page entregue, funcional e fiel ao design, com base de componentes fácil de manter. Trabalhar dos dois lados também cortou o vai e vem na hora de resolver bug de integração."
         }
       },
       "process": {
         "designTitle": "Design",
-        "designText": "Leitura das telas desktop e mobile antes de escrever código.",
+        "designText": "Comparei as telas desktop e mobile do Figma antes de escrever código.",
         "componentsTitle": "Componentes",
-        "componentsText": "Padrões repetidos separados em componentes reutilizáveis.",
+        "componentsText": "Botões, blocos e espaçamentos repetidos viraram componentes com props.",
         "interfaceTitle": "Interface pronta",
-        "interfaceText": "Landing page funcional, responsiva e fiel ao design.",
+        "interfaceText": "Landing page montada com essas peças, fiel ao design nos dois tamanhos de tela.",
         "integrationTitle": "Integração e correções",
-        "integrationText": "API de Nota Fiscal e correções de bugs no front-end e no back-end."
+        "integrationText": "API de Nota Fiscal integrada e bugs corrigidos no front e no back."
       }
     },
     "evre": {
       "title": "Evre",
-      "tagline": "Software house criada em parceria, com presença profissional na web.",
-      "description": "A Evre é uma software house criada por mim e por um amigo próximo. Ajudei bastante no front-end no início do site, que apresenta desenvolvimento sob medida de forma clara e profissional.",
+      "tagline": "Software house em parceria, com site próprio.",
+      "description": "Software house criada por mim e por um amigo próximo. Ajudei bastante no front-end no início do site, que apresenta o trabalho da Evre em evre.com.br.",
       "category": "Software house / Projeto próprio",
       "imageAlt": "Preview do site da Evre, software house",
       "role": {
@@ -360,38 +318,33 @@
       "sections": {
         "context": {
           "title": "Contexto",
-          "body1": "A Evre não foi um contrato. É um projeto meu com um amigo próximo, apresentado hoje como software house em evre.com.br."
+          "body1": "A Evre não foi um contrato. É um projeto meu com um amigo próximo, hoje apresentado como software house em evre.com.br."
         },
         "role": {
           "title": "Meu papel",
-          "body1": "Eu ajudei bastante no front-end no início do site. Depois, meu amigo tocou a maior parte do trabalho até concluir o projeto.",
-          "bullet1": "Ajuda no front-end no início",
-          "bullet2": "Projeto pessoal em parceria",
-          "bullet3": "Responsividade",
-          "bullet4": "Presença profissional na web"
+          "body1": "Ajudei bastante no front-end no início. Depois, meu amigo tocou a maior parte até concluir o site."
         },
         "proposal": {
           "title": "A proposta",
-          "body1": "O site apresenta a Evre como parceira de desenvolvimento sob medida, com sites, landing pages, sistemas para empresas e apoio a equipes que precisam de mais capacidade de produção.",
-          "body2": "O foco é parecer profissional sem inventar tamanho, cliente ou resultado. A página vende clareza: o que a Evre faz, para quem faz e como começar uma conversa.",
+          "body1": "O site apresenta a Evre como parceira de desenvolvimento sob medida, sem inventar tamanho, cliente ou resultado. Direto ao ponto: o que faz, para quem e como começar uma conversa.",
           "bullet1": "Sites e landing pages",
           "bullet2": "Sistemas para empresas",
           "bullet3": "Parceria em desenvolvimento"
         },
         "result": {
           "title": "Resultado",
-          "body1": "A Evre tem um site público que apresenta a software house de forma direta, com serviços, proposta e canal de contato.",
-          "body2": "Para o meu portfólio, ela mostra outra camada do trabalho: não só implementar uma tela, mas ajudar a transformar uma ideia em presença profissional."
+          "body1": "O site está no ar apresentando a Evre de forma direta. Para mim, foi a experiência de transformar uma ideia em presença profissional, não só de implementar tela."
         }
       },
       "yearLabel": "Atual"
     }
   },
   "contact": {
-    "description": "Busco uma oportunidade remota como desenvolvedor júnior, CLT ou PJ. Meu foco é React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Pode me chamar por e-mail, WhatsApp, LinkedIn ou GitHub.",
+    "description": "Me chama por e-mail, WhatsApp, LinkedIn ou GitHub.",
     "emailLabel": "E-MAIL",
     "whatsappLabel": "WHATSAPP",
-    "whatsappAction": "Chamar no WhatsApp", "whatsappAria": "Conversar no WhatsApp",
+    "whatsappAction": "Chamar no WhatsApp",
+    "whatsappAria": "Conversar no WhatsApp",
     "githubLabel": "GITHUB",
     "linkedinLabel": "LINKEDIN",
     "cta": "Enviar e-mail"
@@ -401,8 +354,7 @@
     "github": "GitHub",
     "linkedin": "LinkedIn",
     "email": "E-mail",
-    "rights": "© {{year}} Ozne. Todos os direitos reservados.",
-    "builtWith": "Feito com React, TypeScript e Tailwind CSS."
+    "rights": "© {{year}} Ozne. Todos os direitos reservados."
   },
   "errors": {
     "notFoundTitle": "Página não encontrada",
@@ -421,6 +373,6 @@
   },
   "seo": {
     "homeTitle": "Enzo Augusto | Desenvolvedor Full-Stack Júnior",
-    "homeDescription": "Portfólio de Enzo Augusto, desenvolvedor full-stack júnior com foco em front-end. React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Busca oportunidade remota CLT ou PJ."
+    "homeDescription": "Enzo Augusto, desenvolvedor full-stack júnior com foco em front-end. React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Busca vaga remota CLT ou PJ."
   }
 }
