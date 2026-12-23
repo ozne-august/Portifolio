@@ -1,9 +1,10 @@
 import { ArrowDown, ArrowLeft, ArrowRight, ArrowUp } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { Section } from "@/components/layout/Section";
 import { Reveal } from "@/components/shared/Reveal";
+import { ScrollableCardContent } from "@/components/shared/ScrollableCardContent";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { Button } from "@/components/ui/button";
 import { useCircularCarousel } from "@/hooks/useCircularCarousel";
@@ -19,8 +20,6 @@ export function Experience() {
     items.length,
     !isVertical,
   );
-  const cardRefs = useRef<Array<HTMLLIElement | null>>([]);
-  const [mobileHeight, setMobileHeight] = useState<number>();
   const activeItem = items[activeIndex];
 
   useEffect(() => {
@@ -30,18 +29,6 @@ export function Experience() {
     media.addEventListener("change", update);
     return () => media.removeEventListener("change", update);
   }, []);
-
-  // No mobile a altura acompanha o card atual, sem forçar o maior card.
-  useEffect(() => {
-    if (isVertical) return;
-    const card = cardRefs.current[activeIndex];
-    if (!card) return;
-    const measure = () => setMobileHeight(card.offsetHeight);
-    measure();
-    const observer = new ResizeObserver(measure);
-    observer.observe(card);
-    return () => observer.disconnect();
-  }, [activeIndex, isVertical]);
 
   const PreviousIcon = isVertical ? ArrowUp : ArrowLeft;
   const NextIcon = isVertical ? ArrowDown : ArrowRight;
@@ -70,9 +57,8 @@ export function Experience() {
             "relative overflow-hidden touch-pan-y transition-[height] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none",
             isVertical
               ? "h-[calc(var(--experience-card-height)*1.52)] [--experience-card-height:16.5rem]"
-              : "h-[22rem]",
+              : "h-[min(30rem,68svh)]",
           )}
-          style={isVertical ? undefined : { height: mobileHeight }}
         >
           <ol className="absolute inset-0">
             {items.map((item, index) => {
@@ -86,44 +72,47 @@ export function Experience() {
               return (
                 <li
                   key={item.id}
-                  ref={(el) => {
-                    cardRefs.current[index] = el;
-                  }}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
                     "absolute rounded-lg border bg-surface p-6 shadow-sm transition-[transform,opacity,border-color] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none lg:p-8",
                     isVertical
                       ? "inset-x-0 top-1/2 h-[var(--experience-card-height)]"
-                      : "left-1/2 top-0 w-[78%] max-w-xl",
+                      : "left-1/2 top-0 h-full w-[78%] max-w-xl",
                     isActive ? "z-10 border-border opacity-100" : "border-border/70 opacity-35",
                     !isActive && !isNeighbor && "pointer-events-none opacity-0",
                     jumped[index] && "transition-none",
                   )}
                   style={{ transform }}
                 >
-                  <article className="grid gap-4 lg:h-full lg:grid-cols-12 lg:gap-8">
-                    <div className="lg:col-span-3">
-                      <p className="type-label text-accent">
-                        {String(index + 1).padStart(2, "0")} /{" "}
-                        {String(items.length).padStart(2, "0")}
-                      </p>
-                      <p className="type-mono mt-3 text-muted-foreground">{item.period}</p>
-                    </div>
-                    <div className="lg:col-span-4">
-                      <h3 className="type-h3">{item.organization}</h3>
-                      <p className="type-body-sm mt-1 text-accent">{item.role}</p>
-                    </div>
-                    <div className="lg:col-span-5">
-                      <p className="type-body text-secondary-foreground">{item.description}</p>
-                      <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-                        {item.highlights.map((highlight) => (
-                          <li key={highlight} className="type-caption text-muted-foreground">
-                            {highlight}
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </article>
+                  <ScrollableCardContent
+                    active={isActive}
+                    hint={t("carousel.scrollHint")}
+                    label={t("carousel.scrollLabel")}
+                  >
+                    <article className="grid gap-4 pb-10 lg:h-full lg:grid-cols-12 lg:gap-8 lg:pb-0">
+                      <div className="lg:col-span-3">
+                        <p className="type-label text-accent">
+                          {String(index + 1).padStart(2, "0")} /{" "}
+                          {String(items.length).padStart(2, "0")}
+                        </p>
+                        <p className="type-mono mt-3 text-muted-foreground">{item.period}</p>
+                      </div>
+                      <div className="lg:col-span-4">
+                        <h3 className="type-h3">{item.organization}</h3>
+                        <p className="type-body-sm mt-1 text-accent">{item.role}</p>
+                      </div>
+                      <div className="lg:col-span-5">
+                        <p className="type-body text-secondary-foreground">{item.description}</p>
+                        <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+                          {item.highlights.map((highlight) => (
+                            <li key={highlight} className="type-caption text-muted-foreground">
+                              {highlight}
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    </article>
+                  </ScrollableCardContent>
 
                   {isNeighbor ? (
                     <button

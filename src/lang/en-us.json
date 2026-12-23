@@ -1,4 +1,8 @@
 {
+  "carousel": {
+    "scrollHint": "Scroll the card",
+    "scrollLabel": "Card content, scrollable"
+  },
   "brand": {
     "name": "Enzo Augusto Ferreira",
     "role": "Full-stack Developer"
