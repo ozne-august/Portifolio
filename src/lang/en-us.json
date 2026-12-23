@@ -17,7 +17,9 @@
     "primaryMobile": "Main navigation (mobile)",
     "skipToContent": "Skip to content",
     "theme": "Toggle theme",
-    "language": "Language"
+    "language": "Language",
+    "home": "Home",
+    "index": "Index"
   },
   "hero": {
     "eyebrow": "DEVELOPMENT · PRODUCT",
@@ -28,7 +30,12 @@
     "secondaryCta": "About me",
     "signals": {
       "title": "IN PRACTICE",
-      "items": ["BUILD", "DESIGN", "SOLVE", "SHIP"]
+      "items": [
+        "BUILD",
+        "DESIGN",
+        "SOLVE",
+        "SHIP"
+      ]
     },
     "meta": {
       "focus": "FOCUS",
@@ -108,23 +115,45 @@
     "groups": [
       {
         "label": "FRONTEND",
-        "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
+        "items": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ]
       },
       {
         "label": "BACKEND",
-        "items": [".NET / C#", "Node.js", "NestJS", "REST APIs"]
+        "items": [
+          ".NET / C#",
+          "Node.js",
+          "NestJS",
+          "REST APIs"
+        ]
       },
       {
         "label": "CLOUD",
-        "items": ["Azure", "AWS", "Docker"]
+        "items": [
+          "Azure",
+          "AWS",
+          "Docker"
+        ]
       },
       {
         "label": "PRODUCT / UX",
-        "items": ["Figma", "Design Systems", "Product thinking"]
+        "items": [
+          "Figma",
+          "Design Systems",
+          "Product thinking"
+        ]
       },
       {
         "label": "TOOLS",
-        "items": ["Git", "VS Code", "SQL (supporting skill)"]
+        "items": [
+          "Git",
+          "VS Code",
+          "SQL (supporting skill)"
+        ]
       }
     ]
   },
@@ -178,16 +207,24 @@
         "period": "Personal project",
         "year": "Evre",
         "organization": "Evre",
-        "role": "SaaS project with a friend",
-        "description": "Evre is a SaaS project I built with a close friend, with the intention of selling it. I helped a lot with the front end at the start. The project is now finished, mostly thanks to my friend.",
+        "role": "Software house in partnership",
+        "description": "Evre is a software house created by me and a close friend. I helped a lot with the front end at the start of the website, which now presents custom development at evre.com.br.",
         "highlights": [
           "Front-end help at the start",
-          "Personal project",
-          "SaaS",
+          "Software house",
+          "Project in partnership",
           "Responsive layout"
         ]
       }
-    ]
+    ],
+    "carousel": {
+      "roleDescription": "carousel",
+      "label": "Experience",
+      "previous": "Previous experience",
+      "next": "Next experience",
+      "show": "Show {{organization}} experience",
+      "status": "Experience {{current}} of {{total}}: {{organization}}"
+    }
   },
   "project": {
     "featured": "FEATURED",
@@ -209,15 +246,17 @@
     "assetsPending": "Visual assets for this project will be added here.",
     "notFoundTitle": "Project not found",
     "notFoundText": "Looks like this project no longer exists here or has been moved.",
-    "otherProjects": "More projects"
+    "otherProjects": "More projects",
+    "processLabel": "PROCESS",
+    "processTitle": "From design to code"
   },
   "projects": {
     "orques": {
       "title": "Orques",
       "tagline": "From Figma to product: landing page, components, and integration.",
-      "description": "Freelance contractor work from February to March 2026, using approximate dates. I built the Orques landing page from Figma with reusable components, responsive layout, and integration with the Brazilian e-invoicing API.",
+      "description": "Freelance work between February and March 2026, approximate dates. I built the Orques landing page from Figma with reusable components, responsive layout and invoice API integration. Beyond the landing page, I fixed several bugs inside the website.",
       "category": "Freelance work / SaaS landing page",
-      "imageAlt": "Preview of the Orques landing page",
+      "imageAlt": "Orques visual identity, management system",
       "role": {
         "frontendArchitecture": "Front-end architecture",
         "uiImplementation": "UI implementation",
@@ -242,7 +281,7 @@
         },
         "role": {
           "title": "My role",
-          "body1": "I owned the landing page implementation and the interpretation of the Figma file, while also handling fixes on both the front-end and back-end, plus the work around the E-invoicing API.",
+          "body1": "I was responsible for building the landing page and interpreting the Figma design. Beyond the landing page, I fixed several bugs inside the website, across front end and back end, and worked with the invoice API.",
           "bullet1": "Figma interpretation and pattern extraction",
           "bullet2": "Landing page implementation",
           "bullet3": "Reusable component creation",
@@ -282,23 +321,34 @@
           "body1": "Reading a Figma file is as much a design task as an engineering one: the value is in identifying the system, not copying pixels.",
           "body2": "And when the front-end understands the back-end, the whole product moves faster."
         }
+      },
+      "process": {
+        "designTitle": "Design",
+        "designText": "Reading desktop and mobile screens before writing code.",
+        "componentsTitle": "Components",
+        "componentsText": "Repeated patterns separated into reusable components.",
+        "interfaceTitle": "Finished interface",
+        "interfaceText": "Functional, responsive landing page faithful to the design.",
+        "integrationTitle": "Integration and fixes",
+        "integrationText": "Invoice API work and bug fixes across front end and back end."
       }
     },
     "evre": {
       "title": "Evre",
-      "tagline": "A personal SaaS project built with a close friend.",
-      "description": "Evre is a SaaS project we built with the intention of selling it. I helped a lot with the front end at the start, and the project is now finished, mostly thanks to my friend.",
-      "category": "Personal project / SaaS",
-      "imageAlt": "Preview of the Evre project",
+      "tagline": "A software house built in partnership, with a professional web presence.",
+      "description": "Evre is a software house created by me and a close friend. I helped a lot with the front end at the start of the website, which presents custom development in a clear and professional way.",
+      "category": "Software house / Personal project",
+      "imageAlt": "Preview of the Evre software house website",
       "role": {
         "webDevelopment": "Front-end help at the start",
         "frontBackIntegration": "Project built in partnership",
-        "responsive": "Responsive layout"
+        "responsive": "Responsive layout",
+        "positioning": "Professional positioning"
       },
       "sections": {
         "context": {
           "title": "Context",
-          "body1": "Evre was not a contract. It is a SaaS project I built with a close friend, with the intention of selling it. We may still pick the idea up again, but the product itself is now finished."
+          "body1": "Evre was not a contract. It is a project I built with a close friend, presented today as a software house at evre.com.br."
         },
         "role": {
           "title": "My role",
@@ -306,14 +356,30 @@
           "bullet1": "Front-end help at the start",
           "bullet2": "Personal project in partnership",
           "bullet3": "Responsive layout",
-          "bullet4": "Finished product"
+          "bullet4": "Professional web presence"
+        },
+        "proposal": {
+          "title": "The offer",
+          "body1": "The website presents Evre as a custom development partner, with websites, landing pages, business systems and support for teams that need more delivery capacity.",
+          "body2": "The goal is to look professional without inventing size, clients or results. The page sells clarity: what Evre does, who it helps and how to start a conversation.",
+          "bullet1": "Websites and landing pages",
+          "bullet2": "Business systems",
+          "bullet3": "Development partnership"
+        },
+        "result": {
+          "title": "Result",
+          "body1": "Evre has a public website that presents the software house directly, with services, offer and contact channel.",
+          "body2": "In my portfolio, it shows another layer of the work: not only building a screen, but helping turn an idea into a professional presence."
         }
-      }
+      },
+      "yearLabel": "Current"
     }
   },
   "contact": {
-    "description": "I am looking for a remote junior developer role, either CLT or contractor work. My focus is React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. You can reach me by email, LinkedIn, or GitHub.",
+    "description": "I am looking for a remote junior developer role, either CLT or contractor work. My focus is React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. You can reach me by email, WhatsApp, LinkedIn, or GitHub.",
     "emailLabel": "EMAIL",
+    "whatsappLabel": "WHATSAPP",
+    "whatsappAria": "Chat on WhatsApp at {{phone}}",
     "githubLabel": "GITHUB",
     "linkedinLabel": "LINKEDIN",
     "cta": "Send email"

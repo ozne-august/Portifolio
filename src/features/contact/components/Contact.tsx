@@ -2,22 +2,26 @@ import { useTranslation } from "react-i18next";
 
 import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/button";
+import { Reveal } from "@/components/shared/Reveal";
 import { SectionHeader } from "@/components/shared/SectionHeader";
+import { WhatsAppLink } from "@/components/shared/WhatsAppLink";
 import { SITE, SECTION_IDS } from "@/lib/constants";
 
 export function Contact() {
   const { t } = useTranslation();
 
   return (
-    <Section id={SECTION_IDS.contact} className="pb-24">
-      <SectionHeader
-        index={t("sections.contact.index")}
-        label={t("sections.contact.label")}
-        title={t("sections.contact.title")}
-        description={t("sections.contact.description")}
-      />
+    <Section id={SECTION_IDS.contact} className="pb-16">
+      <Reveal>
+        <SectionHeader
+          index={t("sections.contact.index")}
+          label={t("sections.contact.label")}
+          title={t("sections.contact.title")}
+          description={t("sections.contact.description")}
+        />
+      </Reveal>
 
-      <div className="mt-14 grid gap-10 lg:grid-cols-12 lg:gap-12">
+      <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="max-w-content lg:col-span-7">
           <p className="type-body-lg text-secondary-foreground">{t("contact.description")}</p>
 
@@ -41,6 +45,13 @@ export function Contact() {
                 <a className="transition-colors hover:text-accent" href={`mailto:${SITE.email}`}>
                   {SITE.email}
                 </a>
+              </dd>
+            </div>
+
+            <div className="border-t border-border pt-4">
+              <dt className="type-label text-muted-foreground">{t("contact.whatsappLabel")}</dt>
+              <dd className="mt-1 text-foreground">
+                <WhatsAppLink />
               </dd>
             </div>
 

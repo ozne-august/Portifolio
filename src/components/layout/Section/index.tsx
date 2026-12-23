@@ -11,7 +11,11 @@ type SectionProps = HTMLAttributes<HTMLElement> & {
 
 export function Section({ id, className, children, bleed, ...props }: SectionProps) {
   return (
-    <section id={id} className={cn("scroll-mt-24 py-20 md:py-28 lg:py-16", className)} {...props}>
+    <section
+      id={id}
+      className={cn("scroll-mt-14 py-14 md:py-16 lg:scroll-mt-10", className)}
+      {...props}
+    >
       {bleed ? children : <Container>{children}</Container>}
     </section>
   );

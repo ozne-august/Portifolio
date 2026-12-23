@@ -19,7 +19,7 @@ export function About() {
         title={t("sections.about.title")}
       />
 
-      <div className="mt-14 grid gap-14 lg:grid-cols-12 lg:gap-12">
+      <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="max-w-[680px] space-y-6 lg:col-span-7">
           {paragraphs.map((p) => (
             <p key={p.slice(0, 24)} className="type-body-lg text-secondary-foreground">

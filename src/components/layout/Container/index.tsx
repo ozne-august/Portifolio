@@ -8,7 +8,7 @@ export function Container({ as: Tag = "div", className, ...props }: ContainerPro
   return (
     <Tag
       className={cn(
-        "mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8 2xl:max-w-[1400px]",
+        "mx-auto w-full max-w-[1200px] px-5 sm:px-8 lg:px-10 2xl:max-w-[1320px]",
         className,
       )}
       {...props}

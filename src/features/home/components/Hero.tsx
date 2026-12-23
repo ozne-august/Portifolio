@@ -13,7 +13,10 @@ export function Hero() {
   const signals = t("hero.signals.items", { returnObjects: true }) as string[];
 
   return (
-    <section className="relative flex min-h-[calc(100dvh-4rem)] items-center overflow-hidden border-b border-border">
+    <section
+      id={SECTION_IDS.home}
+      className="relative flex items-center overflow-hidden border-b border-border xl:min-h-dvh"
+    >
       <div className="absolute inset-0" aria-hidden="true">
         <Plasma
           color={resolved === "dark" ? "#f5f5f0" : "#ffffff"}
@@ -28,9 +31,9 @@ export function Hero() {
           maxDpr={1.5}
         />
       </div>
-      <Container className="relative w-full py-10 md:py-14 lg:py-16">
-        <div className="grid gap-16 lg:grid-cols-12 lg:gap-12">
-          <div className="lg:col-span-8">
+      <Container className="relative w-full py-12 sm:py-14 lg:py-16">
+        <div className="grid min-w-0 gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="min-w-0 lg:col-span-8">
             <p className="type-label flex items-center gap-3 text-muted-foreground">
               <span className="text-accent" aria-hidden="true">
                 ●
@@ -60,7 +63,7 @@ export function Hero() {
             </div>
           </div>
 
-          <aside className="lg:col-span-4 lg:border-l lg:border-border lg:pl-8">
+          <aside className="min-w-0 lg:col-span-4 lg:border-l lg:border-border lg:pl-8">
             <p className="type-label text-muted-foreground">{t("hero.signals.title")}</p>
             <ul className="mt-4 space-y-1">
               {signals.map((signal) => (
@@ -77,7 +80,7 @@ export function Hero() {
               </div>
               <div>
                 <dt className="type-label text-muted-foreground">{t("hero.meta.stack")}</dt>
-                <dd className="type-mono mt-2">{t("hero.meta.stackValue")}</dd>
+                <dd className="type-mono mt-2 break-words">{t("hero.meta.stackValue")}</dd>
               </div>
               <div>
                 <dt className="type-label text-muted-foreground">{t("hero.meta.base")}</dt>
@@ -85,8 +88,10 @@ export function Hero() {
               </div>
             </dl>
 
-            <p className="type-caption mt-8 flex items-center gap-2 text-success">
-              <span aria-hidden="true">●</span>
+            <p className="type-caption mt-8 flex items-start gap-2 text-success">
+              <span aria-hidden="true" className="mt-0.5 shrink-0">
+                ●
+              </span>
               {t("hero.status")}
             </p>
           </aside>

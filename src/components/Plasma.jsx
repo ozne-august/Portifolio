@@ -190,13 +190,16 @@ export const Plasma = ({
     };
 
     const ro = new ResizeObserver(() => {
-      // Batch rapid resize events (ex. during a window drag) into one setSize per frame.
-      if (resizePending) return;
-      resizePending = true;
-      requestAnimationFrame(() => {
+      // Wait for the resize to settle before touching the drawing buffer.
+      // Resizing a WebGL canvas clears it, so doing it on every frame of an
+      // animated layout change (ex. the line sidebar pushing the page)
+      // makes the hero background flicker. Until then the canvas simply
+      // stretches via CSS, which is invisible for this soft animation.
+      if (resizePending) window.clearTimeout(resizePending);
+      resizePending = window.setTimeout(() => {
         resizePending = false;
         setSize();
-      });
+      }, 180);
     });
     ro.observe(containerEl);
     setSize();
@@ -294,6 +297,7 @@ export const Plasma = ({
 
     return () => {
       cancelAnimationFrame(raf);
+      if (resizePending) window.clearTimeout(resizePending);
       ro.disconnect();
       io.disconnect();
       document.removeEventListener('visibilitychange', handleVisibilityChange);

@@ -119,7 +119,18 @@
     -webkit-text-size-adjust: 100%;
   }
 
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+
+  @media (min-width: 1280px) {
+    section[id] {
+      scroll-margin-top: 0;
+    }
+  }
+
   body {
+    overflow-x: clip;
     background-color: var(--background);
     color: var(--text-primary);
     font-family: var(--font-sans);
@@ -357,37 +368,14 @@
   }
 }
 
-/* ---------- GlitterWrap (hero background layer only) ---------- */
-
-.glitter-field {
-  background-image:
-    radial-gradient(1.4px 1.4px at 12% 22%, color-mix(in srgb, var(--accent) 70%, transparent), transparent 60%),
-    radial-gradient(1.2px 1.2px at 38% 68%, color-mix(in srgb, var(--text-muted) 70%, transparent), transparent 60%),
-    radial-gradient(1.6px 1.6px at 62% 18%, color-mix(in srgb, var(--accent) 55%, transparent), transparent 60%),
-    radial-gradient(1.1px 1.1px at 82% 52%, color-mix(in srgb, var(--text-muted) 65%, transparent), transparent 60%),
-    radial-gradient(1.3px 1.3px at 26% 84%, color-mix(in srgb, var(--accent) 45%, transparent), transparent 60%),
-    radial-gradient(1px 1px at 72% 88%, color-mix(in srgb, var(--text-muted) 60%, transparent), transparent 60%);
-  background-size: 340px 340px;
-  animation: glitter-drift 26s linear infinite;
-}
-
-.glitter-field--slow {
-  background-size: 520px 520px;
-  animation-duration: 44s;
-  animation-direction: reverse;
-}
-
-@keyframes glitter-drift {
-  from {
-    background-position: 0 0;
+/* Expanded line sidebar pushes the page guide instead of covering content. */
+@media (min-width: 1280px) {
+  .page-content {
+    transition: padding-left var(--dur-normal) var(--ease-standard);
   }
-  to {
-    background-position: 340px -340px;
-  }
-}
 
-@media (prefers-reduced-motion: reduce) {
-  .glitter-field {
-    animation: none;
+  body:has(.line-sidebar:hover) .page-content,
+  body:has(.line-sidebar:focus-within) .page-content {
+    padding-left: 11rem;
   }
 }

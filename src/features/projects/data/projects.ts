@@ -8,6 +8,7 @@ export const projects: Project[] = [
     tagline: "projects.orques.tagline",
     description: "projects.orques.description",
     category: "projects.orques.category",
+    year: 2026,
     status: "completed",
     featured: true,
     role: [
@@ -27,19 +28,34 @@ export const projects: Project[] = [
     },
     images: [
       {
-        src: "/images/OGOrques.png",
+        src: "/images/projects/orques-og.webp",
         alt: "projects.orques.imageAlt",
         aspect: "16/9",
+      },
+    ],
+    process: [
+      {
+        title: "projects.orques.process.designTitle",
+        text: "projects.orques.process.designText",
+      },
+      {
+        title: "projects.orques.process.componentsTitle",
+        text: "projects.orques.process.componentsText",
+      },
+      {
+        title: "projects.orques.process.interfaceTitle",
+        text: "projects.orques.process.interfaceText",
+      },
+      {
+        title: "projects.orques.process.integrationTitle",
+        text: "projects.orques.process.integrationText",
       },
     ],
     sections: [
       {
         id: "contexto",
         title: "projects.orques.sections.context.title",
-        body: [
-          "projects.orques.sections.context.body1",
-          "projects.orques.sections.context.body2",
-        ],
+        body: ["projects.orques.sections.context.body1", "projects.orques.sections.context.body2"],
       },
       {
         id: "desafio",
@@ -94,10 +110,7 @@ export const projects: Project[] = [
       {
         id: "resultado",
         title: "projects.orques.sections.result.title",
-        body: [
-          "projects.orques.sections.result.body1",
-          "projects.orques.sections.result.body2",
-        ],
+        body: ["projects.orques.sections.result.body1", "projects.orques.sections.result.body2"],
         bullets: [
           "projects.orques.sections.result.bullet1",
           "projects.orques.sections.result.bullet2",
@@ -122,17 +135,22 @@ export const projects: Project[] = [
     tagline: "projects.evre.tagline",
     description: "projects.evre.description",
     category: "projects.evre.category",
+    yearLabel: "projects.evre.yearLabel",
     status: "completed",
     featured: false,
     role: [
       "projects.evre.role.webDevelopment",
       "projects.evre.role.frontBackIntegration",
       "projects.evre.role.responsive",
+      "projects.evre.role.positioning",
     ],
     technologies: ["React", "APIs", "CSS"],
+    links: {
+      demo: "https://evre.com.br",
+    },
     images: [
       {
-        src: "/images/EvrePH.png",
+        src: "/images/projects/evre-site.webp",
         alt: "projects.evre.imageAlt",
         aspect: "16/9",
       },
@@ -144,6 +162,16 @@ export const projects: Project[] = [
         body: ["projects.evre.sections.context.body1"],
       },
       {
+        id: "proposta",
+        title: "projects.evre.sections.proposal.title",
+        body: ["projects.evre.sections.proposal.body1", "projects.evre.sections.proposal.body2"],
+        bullets: [
+          "projects.evre.sections.proposal.bullet1",
+          "projects.evre.sections.proposal.bullet2",
+          "projects.evre.sections.proposal.bullet3",
+        ],
+      },
+      {
         id: "papel",
         title: "projects.evre.sections.role.title",
         body: ["projects.evre.sections.role.body1"],
@@ -153,6 +181,11 @@ export const projects: Project[] = [
           "projects.evre.sections.role.bullet3",
           "projects.evre.sections.role.bullet4",
         ],
+      },
+      {
+        id: "resultado",
+        title: "projects.evre.sections.result.title",
+        body: ["projects.evre.sections.result.body1", "projects.evre.sections.result.body2"],
       },
     ],
   },

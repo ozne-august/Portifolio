@@ -14,6 +14,11 @@ export type ProjectImage = {
   aspect: "16/10" | "16/9" | "4/3";
 };
 
+export type ProjectProcessStep = {
+  title: string;
+  text: string;
+};
+
 export interface Project {
   slug: string;
   index: string;
@@ -22,6 +27,7 @@ export interface Project {
   description: string;
   category: string;
   year?: number;
+  yearLabel?: string;
   status: ProjectStatus;
   role: string[];
   technologies: string[];
@@ -33,4 +39,5 @@ export interface Project {
     github?: string;
   };
   sections?: ProjectSection[];
+  process?: ProjectProcessStep[];
 }

@@ -11,7 +11,7 @@ const ASPECT: Record<string, string> = {
 
 /**
  * Renders the project's real imagery when available. Until the actual assets
- * are added, it renders an editorial telemetry plate — never a fake screenshot.
+ * are added, it renders an editorial telemetry plate: never a fake screenshot.
  */
 export function ProjectPreview({
   project,
@@ -27,7 +27,7 @@ export function ProjectPreview({
     return (
       <div
         className={cn(
-          "relative overflow-hidden rounded-lg border border-border bg-surface",
+          "relative overflow-hidden rounded-lg border border-border",
           ASPECT[image.aspect],
           className,
         )}
@@ -37,7 +37,7 @@ export function ProjectPreview({
           alt={t(image.alt)}
           loading="lazy"
           decoding="async"
-          className="absolute inset-0 size-full object-contain"
+          className="absolute inset-0 size-full object-cover object-top"
         />
       </div>
     );
@@ -46,14 +46,10 @@ export function ProjectPreview({
   return (
     <div
       className={cn(
-        "relative flex aspect-16/10 flex-col justify-between overflow-hidden rounded-lg border border-border bg-surface p-6 sm:p-8",
+        "relative flex aspect-16/10 flex-col justify-between overflow-hidden rounded-lg border border-border p-6 sm:p-8",
         className,
       )}
     >
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-50 bg-[linear-gradient(to_right,var(--border)_1px,transparent_1px),linear-gradient(to_bottom,var(--border)_1px,transparent_1px)] bg-size-[48px_48px]"
-      />
       <p className="type-label relative text-muted-foreground">
         <span className="text-accent">●</span> {t(project.title).toUpperCase()}
       </p>
