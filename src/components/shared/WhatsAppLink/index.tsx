@@ -11,7 +11,7 @@ function WhatsAppIcon() {
   );
 }
 
-export function WhatsAppLink({ className }: { className?: string }) {
+export function WhatsAppLink({ className, iconOnly = false }: { className?: string; iconOnly?: boolean }) {
   const { t } = useTranslation();
 
   return (
@@ -19,14 +19,14 @@ export function WhatsAppLink({ className }: { className?: string }) {
       href={SITE.whatsapp}
       target="_blank"
       rel="noreferrer"
-      aria-label={t("contact.whatsappAria", { phone: SITE.phone })}
+      aria-label={t("contact.whatsappAria")}
       className={cn(
         "inline-flex min-h-10 items-center gap-2 whitespace-nowrap rounded-md transition-colors hover:text-accent focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring",
         className,
       )}
     >
-      <WhatsAppIcon />
-      {SITE.phone}
+      {iconOnly ? <WhatsAppIcon /> : null}
+      {iconOnly ? null : t("contact.whatsappAction")}
     </a>
   );
 }
