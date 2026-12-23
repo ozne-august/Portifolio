@@ -16,7 +16,7 @@ export function Footer() {
         <p className="type-caption text-muted-foreground">{t("footer.rights", { year })}</p>
         <p className="type-caption text-muted-foreground">{t("footer.builtWith")}</p>
         <nav aria-label={t("footer.navAria")} className="flex flex-wrap items-center gap-2">
-          <WhatsAppLink className="type-caption px-2 text-muted-foreground" />
+          <WhatsAppLink iconOnly className="size-9 min-h-9 justify-center rounded-md text-muted-foreground hover:bg-transparent" />
           <Button
             variant="ghost"
             size="icon"
