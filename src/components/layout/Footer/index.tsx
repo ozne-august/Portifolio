@@ -6,6 +6,9 @@ import { Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WhatsAppLink } from "@/components/shared/WhatsAppLink";
 
+const iconLinkClass =
+  "size-10 min-h-10 justify-center rounded-md text-foreground transition-colors hover:bg-transparent hover:text-accent focus-visible:text-accent [&_svg]:size-5 [&_svg]:transition-[fill,color] hover:[&_svg]:fill-accent focus-visible:[&_svg]:fill-accent";
+
 export function Footer() {
   const { t } = useTranslation();
   const year = new Date().getFullYear();
@@ -16,13 +19,13 @@ export function Footer() {
         <p className="type-caption text-muted-foreground">{t("footer.rights", { year })}</p>
         <p className="type-caption text-muted-foreground">{t("footer.builtWith")}</p>
         <nav aria-label={t("footer.navAria")} className="flex flex-wrap items-center gap-2">
-          <WhatsAppLink iconOnly className="size-9 min-h-9 justify-center rounded-md text-muted-foreground hover:bg-transparent" />
+          <WhatsAppLink iconOnly className={iconLinkClass} />
           <Button
             variant="ghost"
             size="icon"
             asChild
             aria-label={t("footer.github")}
-            className="hover:bg-transparent hover:text-accent"
+            className={iconLinkClass}
           >
             <a href={SITE.github} target="_blank" rel="noreferrer">
               <Github />
@@ -34,7 +37,7 @@ export function Footer() {
             size="icon"
             asChild
             aria-label={t("footer.linkedin")}
-            className="hover:bg-transparent hover:text-accent"
+            className={iconLinkClass}
           >
             <a href={SITE.linkedin} target="_blank" rel="noreferrer">
               <Linkedin />
@@ -46,7 +49,7 @@ export function Footer() {
             size="icon"
             asChild
             aria-label={t("footer.email")}
-            className="hover:bg-transparent hover:text-accent"
+            className={iconLinkClass}
           >
             <a href={`mailto:${SITE.email}`}>
               <Mail />

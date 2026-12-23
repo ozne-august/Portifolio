@@ -1,8 +1,8 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 
 import { Section } from "@/components/layout/Section";
+import { ScrollableCardContent } from "@/components/shared/ScrollableCardContent";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import { Button } from "@/components/ui/button";
 import { useCircularCarousel } from "@/hooks/useCircularCarousel";
@@ -35,20 +35,6 @@ export function Capabilities() {
   const { activeIndex, goTo, offsets, jumped, onKeyDown, swipeHandlers } = useCircularCarousel(
     groups.length,
   );
-  const cardRefs = useRef<Array<HTMLLIElement | null>>([]);
-  const [mobileHeight, setMobileHeight] = useState<number>();
-
-  // A altura acompanha o card atual, sem forçar o maior card.
-  useEffect(() => {
-    const card = cardRefs.current[activeIndex];
-    if (!card) return;
-    const measure = () => setMobileHeight(card.offsetHeight);
-    measure();
-    const observer = new ResizeObserver(measure);
-    observer.observe(card);
-    return () => observer.disconnect();
-  }, [activeIndex]);
-
   return (
     <Section id={SECTION_IDS.capabilities}>
       <SectionHeader
@@ -81,8 +67,7 @@ export function Capabilities() {
       >
         <div
           {...swipeHandlers}
-          className="relative h-72 touch-pan-y overflow-hidden transition-[height] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none"
-          style={{ height: mobileHeight }}
+          className="relative h-[min(20rem,58svh)] touch-pan-y overflow-hidden"
         >
           <ol className="absolute inset-0">
             {groups.map((group, index) => {
@@ -92,12 +77,9 @@ export function Capabilities() {
               return (
                 <li
                   key={group.label}
-                  ref={(el) => {
-                    cardRefs.current[index] = el;
-                  }}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
-                    "absolute left-1/2 top-0 w-[78%] max-w-xl rounded-lg border bg-surface p-6 shadow-sm transition-[transform,opacity,border-color] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none",
+                    "absolute left-1/2 top-0 h-full w-[78%] max-w-xl rounded-lg border bg-surface p-6 shadow-sm transition-[transform,opacity,border-color] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none",
                     isActive ? "z-10 border-border opacity-100" : "border-border/70 opacity-35",
                     !isActive && !isNeighbor && "pointer-events-none opacity-0",
                     jumped[index] && "transition-none",
@@ -106,7 +88,15 @@ export function Capabilities() {
                     transform: `translateX(calc(-50% + ${offset} * (100% + 1rem))) scale(${isActive ? 1 : 0.985})`,
                   }}
                 >
-                  <GroupCard group={group} index={index} total={groups.length} />
+                  <ScrollableCardContent
+                    active={isActive}
+                    hint={t("carousel.scrollHint")}
+                    label={t("carousel.scrollLabel")}
+                  >
+                    <div className="pb-10">
+                      <GroupCard group={group} index={index} total={groups.length} />
+                    </div>
+                  </ScrollableCardContent>
                   {isNeighbor ? (
                     <button
                       type="button"

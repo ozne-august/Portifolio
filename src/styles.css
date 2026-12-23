@@ -379,3 +379,23 @@
     padding-left: 11rem;
   }
 }
+
+/* Rolagem interna dos cards mobile: discreta e encadeada com a página. */
+.card-scroll {
+  overscroll-behavior-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+  scroll-behavior: smooth;
+}
+.card-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.card-scroll::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-scroll {
+    scroll-behavior: auto;
+  }
+}
