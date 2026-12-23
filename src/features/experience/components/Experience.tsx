@@ -16,7 +16,7 @@ export function Experience() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isVertical, setIsVertical] = useState(true);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
-  const cardRefs = useRef<Array<HTMLLIElement | null>>([]);
+  const cardRefs = useRef<Array<HTMLLIElement | null>>([]); const previousOffsetsRef = useRef<number[]>([]);
   const [mobileHeight, setMobileHeight] = useState<number>();
   const activeItem = items[activeIndex];
 
@@ -41,10 +41,10 @@ export function Experience() {
   }, [activeIndex, isVertical]);
 
   const goTo = (index: number) => {
-    setActiveIndex(Math.min(Math.max(index, 0), items.length - 1));
+    setActiveIndex(((index % items.length) + items.length) % items.length);
   };
 
-  const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+  const offsets = items.map((_, index) => { const rawOffset = index - activeIndex; return rawOffset > items.length / 2 ? rawOffset - items.length : rawOffset < -items.length / 2 ? rawOffset + items.length : rawOffset; }); const previousOffsets = previousOffsetsRef.current; useEffect(() => { previousOffsetsRef.current = offsets; }); const onKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
     if (event.key === "ArrowDown" || event.key === "ArrowRight") {
       event.preventDefault();
       goTo(activeIndex + 1);
@@ -111,7 +111,7 @@ export function Experience() {
         >
           <ol className="absolute inset-0">
             {items.map((item, index) => {
-              const offset = index - activeIndex;
+              const offset = offsets[index]; const jumped = previousOffsets[index] !== undefined && Math.abs(offset - previousOffsets[index]) > 1;
               const isActive = offset === 0;
               const isNeighbor = Math.abs(offset) === 1;
               const transform = isVertical
@@ -131,7 +131,7 @@ export function Experience() {
                       ? "inset-x-0 top-1/2 h-[var(--experience-card-height)]"
                       : "left-1/2 top-0 w-[78%] max-w-xl",
                     isActive ? "z-10 border-border opacity-100" : "border-border/70 opacity-35",
-                    !isActive && !isNeighbor && "pointer-events-none opacity-0",
+                    !isActive && !isNeighbor && "pointer-events-none opacity-0", jumped && "transition-none",
                   )}
                   style={{ transform }}
                 >
@@ -182,7 +182,7 @@ export function Experience() {
             size="icon"
             className="size-11 shrink-0 rounded-full bg-background hover:bg-surface hover:text-accent"
             onClick={() => goTo(activeIndex - 1)}
-            disabled={activeIndex === 0}
+             
             aria-label={t("experience.carousel.previous")}
           >
             <PreviousIcon aria-hidden="true" />
@@ -218,7 +218,7 @@ export function Experience() {
             size="icon"
             className="size-11 shrink-0 rounded-full bg-background hover:bg-surface hover:text-accent"
             onClick={() => goTo(activeIndex + 1)}
-            disabled={activeIndex === items.length - 1}
+             
             aria-label={t("experience.carousel.next")}
           >
             <NextIcon aria-hidden="true" />
