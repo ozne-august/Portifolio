@@ -196,9 +196,6 @@ export function Header() {
                 );
               })}
             </ol>
-            <p className="type-caption mt-10 max-w-32 whitespace-nowrap text-muted-foreground opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none">
-              {t("brand.role")}
-            </p>
           </nav>
           <div className="pointer-events-none flex items-center gap-1 opacity-0 transition-opacity duration-(--dur-normal) group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:opacity-100 motion-reduce:transition-none">
             <LanguageSwitcher />

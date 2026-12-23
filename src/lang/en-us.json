@@ -13,10 +13,6 @@
     "experience": "Experience",
     "capabilities": "Skills",
     "contact": "Contact",
-    "resume": "Resume",
-    "menu": "Menu",
-    "close": "Close menu",
-    "open": "Open menu",
     "primary": "Main navigation",
     "primaryMobile": "Main navigation (mobile)",
     "skipToContent": "Skip to content",
@@ -26,92 +22,44 @@
     "index": "Index"
   },
   "hero": {
-    "eyebrow": "DEVELOPMENT · PRODUCT",
-    "status": "Open to remote junior developer roles",
-    "title": "I build digital products, from design to code.",
-    "description": "Junior full-stack developer with a front-end focus. React, Next.js, and TypeScript up front; Node.js, NestJS, and C#/.NET on the back end.",
-    "primaryCta": "View my work",
-    "secondaryCta": "About me",
-    "signals": {
-      "title": "IN PRACTICE",
-      "items": [
-        "BUILD",
-        "DESIGN",
-        "SOLVE",
-        "SHIP"
-      ]
-    },
-    "meta": {
-      "focus": "FOCUS",
-      "focusValue": "Front-end · Back-end · Product",
-      "stack": "STACK",
-      "stackValue": "React · Next.js · TypeScript · Node.js · .NET",
-      "base": "BASED IN",
-      "baseValue": "Brazil · Remote"
-    }
+    "status": "Open to junior remote roles",
+    "title": "I'm a junior full-stack developer, focused on front-end work.",
+    "description": "I work with React, Next.js, and TypeScript on the front end, and Node.js, NestJS, and C#/.NET on the back end.",
+    "primaryCta": "View projects",
+    "secondaryCta": "About me"
   },
   "sections": {
     "work": {
       "index": "01",
-      "label": "SELECTED WORK",
-      "title": "Work that shows how I build.",
-      "description": "What was built, why, and the calls I made along the way."
+      "label": "PROJECTS",
+      "title": "Recent work."
     },
     "about": {
       "index": "02",
-      "label": "ABOUT ME",
-      "title": "I work where design meets code.",
-      "description": "That is where a design becomes an interface, and an interface becomes a product."
+      "label": "ABOUT",
+      "title": "From back end to front end."
     },
     "experience": {
       "index": "03",
       "label": "EXPERIENCE",
-      "title": "I learned by building real projects.",
-      "description": "Back end, front end, and product. I learned by shipping."
+      "title": "Where I've worked."
     },
     "capabilities": {
       "index": "04",
       "label": "SKILLS",
-      "title": "What I reach for day to day.",
-      "description": "I would rather know my tools well than skim everything."
-    },
-    "more": {
-      "index": "05",
-      "label": "MORE PROJECTS",
-      "title": "Not everything makes the highlights.",
-      "description": "Smaller projects that still show what I like to build."
+      "title": "Tools I use."
     },
     "contact": {
-      "index": "06",
+      "index": "05",
       "label": "CONTACT",
-      "title": "Looking for a remote junior developer role.",
-      "description": "CLT or contract, fully remote. If I look like a fit for your team, let's talk."
+      "title": "I'm looking for a junior remote role.",
+      "description": "CLT or contract. If my profile looks like a fit for your team, get in touch."
     }
   },
   "about": {
     "paragraphs": [
-      "I started on the back end and got hooked on front end while working on real projects. These days I care about the person using what I build, not just whether the feature works.",
-      "Day to day, I turn designs into components, wire them up to APIs, and chase bugs to their source, front end or back end. I'm early in my career, and I learn best by building.",
-      "I'm studying Information Systems at Uniaraxá, January 2024 to December 2027. My English is advanced, and I hold Alura certificates in .NET, C#, clean code, testing, and Docker."
-    ],
-    "principlesLabel": "HOW I WORK",
-    "principles": [
-      {
-        "title": "Understand first",
-        "text": "The problem and the user come before the tech choice."
-      },
-      {
-        "title": "Design, faithfully coded",
-        "text": "I take Figma files and ship interfaces that match, respond, and stay easy to maintain."
-      },
-      {
-        "title": "Code the next person can pick up",
-        "text": "Clear, organized solutions, written for whoever touches them next."
-      },
-      {
-        "title": "Past the first layer",
-        "text": "If the bug lives in the back end or the API, I go there. Products don't stop at layer boundaries."
-      }
+      "I started on the back end as an intern at Bit Tech. Later I moved into front-end work, and that's what I ended up liking most.",
+      "I've been studying Information Systems at Uniaraxá since 2024 and should graduate in December 2027. My English is advanced, and I have Alura certificates in .NET, C#, testing, and Docker."
     ]
   },
   "capabilities": {
@@ -125,96 +73,52 @@
     },
     "groups": [
       {
-        "label": "FRONTEND",
-        "items": [
-          "React",
-          "Next.js",
-          "TypeScript",
-          "Tailwind CSS"
-        ]
+        "label": "FRONT END",
+        "items": ["React", "Next.js", "TypeScript", "Tailwind CSS"]
       },
       {
-        "label": "BACKEND",
-        "items": [
-          ".NET / C#",
-          "Node.js",
-          "NestJS",
-          "REST APIs"
-        ]
+        "label": "BACK END",
+        "items": [".NET / C#", "Node.js", "NestJS", "REST APIs"]
       },
       {
         "label": "CLOUD",
-        "items": [
-          "Azure",
-          "AWS",
-          "Docker"
-        ]
+        "items": ["Azure", "AWS", "Docker"]
       },
       {
         "label": "PRODUCT AND TOOLS",
-        "items": [
-          "Figma",
-          "Design Systems",
-          "Git",
-          "SQL (supporting skill)"
-        ]
+        "items": ["Figma", "Design Systems", "Git", "SQL (supporting skill)"]
       }
     ]
   },
   "experience": {
-    "roleLabel": "ROLE",
     "items": [
       {
         "id": "bittech",
         "period": "Aug 2024 to Aug 2025",
-        "year": "2024 to 2025",
         "organization": "Bit Tech",
-        "role": "Back-end development intern",
-        "description": "Back end and APIs on real systems. This is where I picked up .NET and C# and earned my Alura certificates.",
-        "highlights": [
-          "Back-end work with .NET and C#",
-          "APIs for real systems",
-          "Alura certificates"
-        ]
+        "role": "Back-end intern",
+        "description": "APIs and back-end work on real systems, using .NET and C#."
       },
       {
         "id": "clic",
-        "period": "Experience",
-        "year": "Clic",
+        "period": "",
         "organization": "Clic",
         "role": "Full-stack developer",
-        "description": "I helped build a .NET and AWS setup for stamping PDF files, and pitched in early on the front end of a site that was later shut down.",
-        "highlights": [
-          ".NET and AWS",
-          "PDF stamping",
-          "Front-end work"
-        ]
+        "description": "I helped implement PDF stamping with .NET and AWS. Early on, I also helped with the front end of a site that was later shut down."
       },
       {
         "id": "orques",
         "period": "Feb to Mar 2026, approximate dates",
-        "year": "2026",
         "organization": "Orques",
-        "role": "Freelance contractor, front end and integration",
-        "description": "A responsive landing page from Figma, matched 1:1, built from reusable components. I also integrated the e-invoicing API and fixed plenty of bugs across the site.",
-        "highlights": [
-          "Next.js and React",
-          "Figma to code",
-          "Responsive layout"
-        ]
+        "role": "Freelance contractor",
+        "description": "I built the landing page from Figma, integrated the e-invoicing API, and fixed bugs across the site."
       },
       {
         "id": "evre",
-        "period": "Personal project",
-        "year": "Evre",
+        "period": "",
         "organization": "Evre",
-        "role": "Software house in partnership",
-        "description": "A software studio I started with a close friend. I helped heavily with the front end early on; the site lives at evre.com.br.",
-        "highlights": [
-          "Front-end help at the start",
-          "Software house",
-          "Project in partnership"
-        ]
+        "role": "Project in partnership",
+        "description": "I helped with the front end early on for the software studio I started with a friend."
       }
     ],
     "carousel": {
@@ -227,126 +131,66 @@
     }
   },
   "project": {
-    "featured": "FEATURED",
     "listItem": "PROJECT {{index}}",
     "viewCase": "View project",
     "backToHome": "Back to home",
     "visitSite": "Visit website",
-    "github": "View on GitHub",
     "caseStudyTitle": "{{title}} - Case Study | Enzo Augusto",
     "notFoundPageTitle": "Project not found | Enzo Augusto",
-    "telemetry": {
-      "project": "PROJECT",
-      "role": "ROLE",
-      "stack": "STACK",
-      "status": "STATUS",
-      "year": "YEAR",
-      "category": "CATEGORY"
-    },
-    "assetsPending": "Visual assets for this project will be added here.",
     "notFoundTitle": "Project not found",
-    "notFoundText": "Looks like this project no longer exists here or has been moved.",
-    "otherProjects": "More projects",
-    "processLabel": "PROCESS",
-    "processTitle": "From design to code"
+    "notFoundText": "That project is no longer here.",
+    "otherProjects": "More projects"
   },
   "projects": {
     "orques": {
       "title": "Orques",
-      "tagline": "A landing page built faithfully from Figma, plus integration work and bug fixes.",
-      "description": "Contract work in 2026. I built the landing page from Figma, integrated the e-invoicing API, and fixed a good number of bugs across the site.",
-      "category": "Freelance work / SaaS landing page",
+      "tagline": "A Next.js landing page built from Figma.",
+      "description": "Orques landing page built from Figma, with e-invoicing API integration and bug fixes.",
+      "category": "Freelance contract",
       "imageAlt": "Orques visual identity, management system",
-      "role": {
-        "frontendArchitecture": "Front-end architecture",
-        "uiImplementation": "UI implementation",
-        "figmaToCode": "Figma → code",
-        "reusableComponents": "Reusable components",
-        "responsiveImplementation": "Responsive implementation",
-        "frontendBugFixes": "Bug fixes",
-        "backendBugFixes": "Back-end bug fixes",
-        "apiIntegration": "API integration",
-        "invoiceApi": "E-invoicing API"
-      },
       "sections": {
         "context": {
           "title": "Context",
-          "body1": "Orques is a web-based management system at orques.com.br. I came on as a contractor from February to March 2026, approximate dates, to turn the Figma design into a working, responsive landing page that matched it 1:1."
+          "body1": "Orques is a web-based management system. I worked on it as a contractor from February to March 2026; those dates are approximate."
         },
         "role": {
-          "title": "My role",
-          "body1": "I owned the landing page end to end, fixed bugs on both the front and back end, and worked on the e-invoicing API integration.",
-          "bullet1": "Read the Figma file and pulled out reusable patterns",
-          "bullet2": "Responsive landing page in Next.js and React",
-          "bullet3": "E-invoicing API integration",
-          "bullet4": "Bug fixes across front and back end"
+          "title": "What I did",
+          "bullet1": "Responsive Next.js and React landing page, matched to the Figma design",
+          "bullet2": "E-invoicing API integration",
+          "bullet3": "Bug fixes on the front end and back end"
         },
         "decisions": {
-          "title": "Technical decisions",
-          "body1": "Next.js and React for structure, Tailwind CSS for styling kept close to the component and the design tokens. The rule was simple: anything that repeats with small variations becomes a component with props, not a copy.",
-          "bullet1": "Reusable components over duplication",
-          "bullet2": "Responsive from mobile up"
-        },
-        "result": {
-          "title": "Result",
-          "body1": "The landing page shipped working and true to the design, on a component base that is easy to maintain. Working on both sides also cut the back-and-forth when integration bugs showed up."
+          "title": "Technical decision",
+          "body1": "I organized the interface into reusable components with Tailwind CSS. When a block repeated, I reused the structure and changed only what needed changing."
         }
-      },
-      "process": {
-        "designTitle": "Design",
-        "designText": "Compared the desktop and mobile Figma screens before writing code.",
-        "componentsTitle": "Components",
-        "componentsText": "Repeated buttons, blocks, and spacing became components with props.",
-        "interfaceTitle": "Finished interface",
-        "interfaceText": "Landing page assembled from those pieces, true to the design at both sizes.",
-        "integrationTitle": "Integration and fixes",
-        "integrationText": "E-invoicing API wired up, bugs fixed front and back."
       }
     },
     "evre": {
       "title": "Evre",
-      "tagline": "A software studio built with a partner, with its own website.",
-      "description": "A software studio I started with a close friend. I helped heavily with the front end early on; the site presents Evre's work at evre.com.br.",
-      "category": "Software house / Personal project",
+      "tagline": "Website for the software studio I started with a friend.",
+      "description": "Website for Evre, a software studio built in partnership. I helped with the front end early in the project.",
+      "category": "Personal project",
       "imageAlt": "Preview of the Evre software house website",
-      "role": {
-        "webDevelopment": "Front-end help at the start",
-        "frontBackIntegration": "Project built in partnership",
-        "responsive": "Responsive layout",
-        "positioning": "Professional positioning"
-      },
       "sections": {
         "context": {
           "title": "Context",
-          "body1": "Evre was never a client contract. It is a project I started with a close friend, now presented as a software studio at evre.com.br."
+          "body1": "Evre is a software studio I started with a close friend. It was not a client contract."
         },
         "role": {
           "title": "My role",
-          "body1": "I helped a lot with the front end early on. After that, my friend carried most of the work through to launch."
-        },
-        "proposal": {
-          "title": "The offer",
-          "body1": "The site pitches Evre as a custom development partner, without inventing size, clients, or results. It keeps it plain: what Evre does, who it is for, and how to start a conversation.",
-          "bullet1": "Websites and landing pages",
-          "bullet2": "Business systems",
-          "bullet3": "Development partnership"
+          "body1": "I helped a lot with the front end at the start of the site. After that, my friend handled most of the work through to completion."
         },
         "result": {
           "title": "Result",
-          "body1": "The site is live and presents Evre plainly. For me, it was less about building screens and more about turning an idea into a professional presence."
+          "body1": "The site is live at evre.com.br and presents Evre's services."
         }
-      },
-      "yearLabel": "Current"
+      }
     }
   },
   "contact": {
-    "description": "Reach me by email, WhatsApp, LinkedIn, or GitHub.",
-    "emailLabel": "EMAIL",
-    "whatsappLabel": "WHATSAPP",
     "whatsappAction": "Message on WhatsApp",
     "whatsappAria": "Chat on WhatsApp",
     "githubLabel": "GITHUB",
-    "linkedinLabel": "LINKEDIN",
     "cta": "Send email"
   },
   "footer": {
@@ -358,21 +202,21 @@
   },
   "errors": {
     "notFoundTitle": "Page not found",
-    "notFoundDescription": "The page you are looking for does not exist or was moved.",
-    "pageLoadTitle": "This page did not load",
-    "pageLoadDescription": "Something broke on our end. Try again, or head back home.",
+    "notFoundDescription": "That page doesn't exist or has moved.",
+    "pageLoadTitle": "This page didn't load",
+    "pageLoadDescription": "Try again, or head back home.",
     "goHome": "Go home"
   },
   "states": {
     "loading": "Loading…",
     "errorTitle": "Something went wrong",
-    "errorText": "We couldn't load this right now. Please try again in a moment.",
+    "errorText": "Try again in a moment.",
     "retry": "Try again",
     "emptyTitle": "Nothing here yet",
     "emptyText": "This content is still being prepared."
   },
   "seo": {
     "homeTitle": "Enzo Augusto | Junior Full-Stack Developer",
-    "homeDescription": "Enzo Augusto, junior full-stack developer with a front-end focus. React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. Open to remote CLT or contract roles."
+    "homeDescription": "Junior full-stack developer focused on front-end work: React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. Open to remote CLT or contract roles."
   }
 }

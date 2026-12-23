@@ -7,8 +7,6 @@ import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/features/projects/components/ProjectCard";
 import { ProjectPreview } from "@/features/projects/components/ProjectPreview";
-import { ProjectTelemetry } from "@/features/projects/components/ProjectTelemetry";
-import { ProjectProcess } from "@/features/projects/components/ProjectVisuals";
 import { getAllProjects, getProjectBySlug } from "@/features/projects/services/projects.service";
 import type { Project } from "@/features/projects/types";
 import i18n from "@/lib/i18n";
@@ -77,7 +75,6 @@ function CaseStudy() {
   const { t } = useTranslation();
   const others = getAllProjects().filter((p) => p.slug !== project.slug);
   const sections = project.sections ?? [];
-  const role = project.role.map((item) => t(item));
 
   return (
     <article>
@@ -93,15 +90,7 @@ function CaseStudy() {
 
       <header className="border-b border-border">
         <Container className="py-10 md:py-12">
-          <p className="type-label text-muted-foreground">
-            <span className="text-accent">
-              {t("project.telemetry.project")} {project.index}
-            </span>
-            <span aria-hidden="true" className="px-2">
-              ·
-            </span>
-            {t(project.category)}
-          </p>
+          <p className="type-label text-muted-foreground">{t(project.category)}</p>
           <h1 className="type-display mt-6 max-w-title text-balance">{t(project.title)}</h1>
           <p className="type-body-lg mt-6 max-w-desc text-secondary-foreground">
             {t(project.tagline)}
@@ -120,52 +109,35 @@ function CaseStudy() {
 
       <Container className="py-10 md:py-12">
         <ProjectPreview project={project} className="group" />
-        <ProjectTelemetry project={project} className="mt-10 lg:grid-cols-4" />
-        <ProjectProcess project={project} />
       </Container>
 
       <Container className="pb-8">
-        <div className="grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-8">
-            {sections.map((section, i) => (
-              <section key={section.id} className="border-t border-border py-8">
-                <p className="type-label text-muted-foreground">{String(i + 1).padStart(2, "0")}</p>
-                <h2 className="type-h2 mt-4">{t(section.title)}</h2>
-                <div className="mt-5 max-w-content space-y-4">
-                  {section.body.map((p) => (
-                    <p key={p.slice(0, 24)} className="type-body-lg text-secondary-foreground">
-                      {t(p)}
-                    </p>
+        <div className="max-w-content">
+          {sections.map((section, i) => (
+            <section key={section.id} className="border-t border-border py-8">
+              <p className="type-label text-muted-foreground">{t(project.category)}</p>
+              <h2 className="type-h2 mt-4">{t(section.title)}</h2>
+              <div className="mt-5 max-w-content space-y-4">
+                {section.body.map((p) => (
+                  <p key={p.slice(0, 24)} className="type-body-lg text-secondary-foreground">
+                    {t(p)}
+                  </p>
+                ))}
+              </div>
+              {section.bullets?.length ? (
+                <ul className="mt-6 grid max-w-content gap-2 sm:grid-cols-2">
+                  {section.bullets.map((b) => (
+                    <li key={b} className="type-body-sm flex gap-2 text-secondary-foreground">
+                      <span className="text-accent" aria-hidden="true">
+                        ·
+                      </span>
+                      {t(b)}
+                    </li>
                   ))}
-                </div>
-                {section.bullets?.length ? (
-                  <ul className="mt-6 grid max-w-content gap-2 sm:grid-cols-2">
-                    {section.bullets.map((b) => (
-                      <li key={b} className="type-body-sm flex gap-2 text-secondary-foreground">
-                        <span className="text-accent" aria-hidden="true">
-                          ·
-                        </span>
-                        {t(b)}
-                      </li>
-                    ))}
-                  </ul>
-                ) : null}
-              </section>
-            ))}
-          </div>
-
-          <aside className="lg:col-span-4 lg:sticky lg:top-24 lg:self-start lg:border-l lg:border-border lg:pl-8">
-            <p className="type-label text-muted-foreground">{t("project.telemetry.role")}</p>
-            <ul className="mt-4 space-y-2">
-              {role.map((r) => (
-                <li key={r} className="type-body-sm">
-                  {r}
-                </li>
-              ))}
-            </ul>
-            <p className="type-label mt-10 text-muted-foreground">{t("project.telemetry.stack")}</p>
-            <p className="type-mono mt-4">{project.technologies.join(" · ")}</p>
-          </aside>
+                </ul>
+              ) : null}
+            </section>
+          ))}
         </div>
       </Container>
 

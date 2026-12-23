@@ -7,7 +7,6 @@ import { Section } from "@/components/layout/Section";
 import { EmptyState } from "@/components/shared/EmptyState";
 import { Reveal } from "@/components/shared/Reveal";
 import { SectionHeader } from "@/components/shared/SectionHeader";
-import { ProjectCard } from "@/features/projects/components/ProjectCard";
 import { useProjects } from "@/features/projects/hooks/useProjects";
 import type { Project } from "@/features/projects/types";
 import { SECTION_IDS } from "@/lib/constants";
@@ -22,7 +21,7 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
       <ol className="border-b border-border">
         {projects.map((project) => {
           const image = project.images?.[0];
-          const year = project.year ? String(project.year) : t(project.yearLabel ?? "");
+          const year = project.year ? String(project.year) : "";
           return (
             <li key={project.slug} className="border-t border-border">
               <Link
@@ -38,7 +37,8 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
                 <span className="min-w-0">
                   <span className="type-h2 block truncate">{t(project.title)}</span>
                   <span className="type-body-sm mt-1 block text-muted-foreground lg:hidden">
-                    {t(project.category)} · {year}
+                    {t(project.category)}
+                    {year ? ` · ${year}` : ""}
                   </span>
                 </span>
                 <span className="type-body-sm hidden text-secondary-foreground lg:block">
@@ -92,7 +92,7 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
 
 export function SelectedWork() {
   const { t } = useTranslation();
-  const { all, featured } = useProjects();
+  const { all } = useProjects();
 
   return (
     <Section id={SECTION_IDS.work}>
@@ -101,19 +101,10 @@ export function SelectedWork() {
           index={t("sections.work.index")}
           label={t("sections.work.label")}
           title={t("sections.work.title")}
-          description={t("sections.work.description")}
         />
       </Reveal>
 
       {all.length === 0 ? <EmptyState /> : <ProjectIndex projects={all} />}
-
-      <div className="mt-14 space-y-12">
-        {featured.map((project) => (
-          <Reveal key={project.slug}>
-            <ProjectCard project={project} variant="featured" />
-          </Reveal>
-        ))}
-      </div>
     </Section>
   );
 }

@@ -103,13 +103,6 @@ export function Experience() {
                       </div>
                       <div className="lg:col-span-5">
                         <p className="type-body text-secondary-foreground">{item.description}</p>
-                        <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
-                          {item.highlights.map((highlight) => (
-                            <li key={highlight} className="type-caption text-muted-foreground">
-                              {highlight}
-                            </li>
-                          ))}
-                        </ul>
                       </div>
                     </article>
                   </ScrollableCardContent>

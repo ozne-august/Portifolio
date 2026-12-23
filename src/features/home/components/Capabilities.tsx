@@ -41,7 +41,6 @@ export function Capabilities() {
         index={t("sections.capabilities.index")}
         label={t("sections.capabilities.label")}
         title={t("sections.capabilities.title")}
-        description={t("sections.capabilities.description")}
       />
 
       {/* Desktop: cards um ao lado do outro */}
