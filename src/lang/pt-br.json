@@ -379,7 +379,7 @@
     "description": "Busco uma oportunidade remota como desenvolvedor júnior, CLT ou PJ. Meu foco é React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Pode me chamar por e-mail, WhatsApp, LinkedIn ou GitHub.",
     "emailLabel": "E-MAIL",
     "whatsappLabel": "WHATSAPP",
-    "whatsappAria": "Conversar no WhatsApp pelo número {{phone}}",
+    "whatsappAction": "Chamar no WhatsApp", "whatsappAria": "Conversar no WhatsApp",
     "githubLabel": "GITHUB",
     "linkedinLabel": "LINKEDIN",
     "cta": "Enviar e-mail"
