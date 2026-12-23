@@ -212,7 +212,7 @@ export function Header() {
         className="fixed inset-x-0 bottom-0 z-60 border-t border-border bg-background pb-[env(safe-area-inset-bottom)] xl:hidden"
       >
         <ol className="mx-auto grid max-w-3xl grid-cols-5">
-          {NAV.filter((item) => item.key !== "capabilities").map((item, index) => {
+          {NAV.filter((item) => item.key !== "capabilities").map((item) => {
             const Icon = item.icon;
             const current = active === item.hash;
             return (
@@ -222,7 +222,7 @@ export function Header() {
                   onClick={goToSection(item.hash)}
                   aria-current={current ? "true" : undefined}
                   className={cn(
-                    "relative flex min-h-16 flex-col items-center justify-center gap-1 px-1 text-center transition-colors",
+                    "relative flex min-h-16 flex-col items-center justify-center gap-1.5 px-1 text-center transition-colors",
                     current ? "text-foreground" : "text-muted-foreground",
                   )}
                 >
@@ -233,12 +233,7 @@ export function Header() {
                       current ? "bg-accent" : "bg-transparent",
                     )}
                   />
-                  <span className="flex items-center gap-1">
-                    <span className={cn("type-label text-[9px]", current && "text-accent")}>
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <Icon className="size-4" aria-hidden="true" />
-                  </span>
+                  <Icon className={cn("size-5", current && "text-accent")} aria-hidden="true" />
                   <span className="text-[11px] font-medium leading-none">
                     {t(`navigation.${item.key}`)}
                   </span>

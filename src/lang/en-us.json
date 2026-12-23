@@ -112,6 +112,14 @@
     ]
   },
   "capabilities": {
+    "carousel": {
+      "roleDescription": "carousel",
+      "label": "Skills",
+      "previous": "Previous group",
+      "next": "Next group",
+      "show": "Show {{group}} group",
+      "status": "Group {{current}} of {{total}}: {{group}}"
+    },
     "groups": [
       {
         "label": "FRONTEND",
