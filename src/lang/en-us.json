@@ -376,8 +376,10 @@
     }
   },
   "contact": {
-    "description": "I am looking for a remote junior developer role, either CLT or contractor work. My focus is React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. You can reach me by email, LinkedIn, or GitHub.",
+    "description": "I am looking for a remote junior developer role, either CLT or contractor work. My focus is React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. You can reach me by email, WhatsApp, LinkedIn, or GitHub.",
     "emailLabel": "EMAIL",
+    "whatsappLabel": "WHATSAPP",
+    "whatsappAria": "Chat on WhatsApp at {{phone}}",
     "githubLabel": "GITHUB",
     "linkedinLabel": "LINKEDIN",
     "cta": "Send email"

@@ -4,6 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { SITE } from "@/lib/constants";
 import { Github, Linkedin, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { WhatsAppLink } from "@/components/shared/WhatsAppLink";
 
 export function Footer() {
   const { t } = useTranslation();
@@ -14,7 +15,8 @@ export function Footer() {
       <Container className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
         <p className="type-caption text-muted-foreground">{t("footer.rights", { year })}</p>
         <p className="type-caption text-muted-foreground">{t("footer.builtWith")}</p>
-        <nav aria-label={t("footer.navAria")} className="flex items-center gap-2">
+        <nav aria-label={t("footer.navAria")} className="flex flex-wrap items-center gap-2">
+          <WhatsAppLink className="type-caption px-2 text-muted-foreground" />
           <Button
             variant="ghost"
             size="icon"

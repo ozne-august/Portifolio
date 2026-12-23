@@ -2,6 +2,8 @@ export const SITE = {
   name: "Ozne",
   role: "Full-stack Developer",
   email: "enzoaugusto1108@gmail.com",
+  phone: "(34) 99191-4197",
+  whatsapp: "https://wa.me/5534991914197",
   github: "https://github.com/ozne-august",
   linkedin: "https://www.linkedin.com/in/ozne-augusto/",
 } as const;

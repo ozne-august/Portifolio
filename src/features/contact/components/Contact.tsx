@@ -4,6 +4,7 @@ import { Section } from "@/components/layout/Section";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/shared/Reveal";
 import { SectionHeader } from "@/components/shared/SectionHeader";
+import { WhatsAppLink } from "@/components/shared/WhatsAppLink";
 import { SITE, SECTION_IDS } from "@/lib/constants";
 
 export function Contact() {
@@ -44,6 +45,13 @@ export function Contact() {
                 <a className="transition-colors hover:text-accent" href={`mailto:${SITE.email}`}>
                   {SITE.email}
                 </a>
+              </dd>
+            </div>
+
+            <div className="border-t border-border pt-4">
+              <dt className="type-label text-muted-foreground">{t("contact.whatsappLabel")}</dt>
+              <dd className="mt-1 text-foreground">
+                <WhatsAppLink />
               </dd>
             </div>
 
