@@ -27,9 +27,9 @@
   },
   "hero": {
     "eyebrow": "DESENVOLVIMENTO · PRODUTO",
-    "status": "Disponível para vaga remota júnior",
+    "status": "Aberto a vaga remota · CLT ou PJ",
     "title": "Construo produtos digitais com design e código.",
-    "description": "Desenvolvedor full-stack júnior, com foco em front-end. React, Next.js e TypeScript no front; Node.js, NestJS e C#/.NET no back.",
+    "description": "Desenvolvedor full-stack com foco em front-end. Interface com React, Next.js e TypeScript. API e integração com Node.js, NestJS e C#/.NET. Do Figma ao site no ar, sem perder o back-end de vista.",
     "primaryCta": "Ver meus projetos",
     "secondaryCta": "Sobre mim",
     "signals": {
@@ -55,7 +55,7 @@
       "index": "01",
       "label": "PROJETOS SELECIONADOS",
       "title": "Projetos que mostram como eu trabalho.",
-      "description": "O que foi feito, por quê e as decisões tomadas no caminho."
+      "description": "Landing page entregue para cliente, software house própria no ar e decisões técnicas explicadas sem enrolação. É assim que eu trabalho: design fiel, código limpo e entrega completa."
     },
     "about": {
       "index": "02",
@@ -66,32 +66,32 @@
     "experience": {
       "index": "03",
       "label": "EXPERIÊNCIA",
-      "title": "Aprendi construindo projetos reais.",
-      "description": "Estágio, freela e projeto próprio. Cada experiência me ensinou uma parte do trabalho."
+      "title": "Experiência em produto real.",
+      "description": "Sistema em produção, freela com entrega no ar e software house própria."
     },
     "capabilities": {
       "index": "04",
       "label": "CONHECIMENTOS",
       "title": "O que uso no dia a dia.",
-      "description": "Prefiro dominar bem as ferramentas que uso a conhecer tudo pela metade."
+      "description": "Stack moderna, escolhida pelo que entrega: interface rápida, API bem feita e deploy sem drama. Prefiro dominar bem as ferramentas que uso a conhecer tudo pela metade."
     },
     "more": {
       "index": "05",
       "label": "OUTROS PROJETOS",
       "title": "Nem tudo cabe nos destaques.",
-      "description": "Projetos menores, mas que também mostram o que gosto de construir."
+      "description": "Projetos menores, com o mesmo cuidado de entrega."
     },
     "contact": {
       "index": "06",
       "label": "CONTATO",
-      "title": "Procuro uma oportunidade remota como desenvolvedor júnior.",
-      "description": "CLT ou PJ, remoto. Se meu perfil fizer sentido para o seu time, me chama."
+      "title": "Vamos tirar seu produto do papel?",
+      "description": "Busco vaga remota, CLT ou PJ, para construir produto de verdade: interface, integração e API. Você já viu o trabalho. Agora chama no e-mail ou no WhatsApp e a gente conversa direto."
     }
   },
   "about": {
     "paragraphs": [
-      "Sou desenvolvedor full-stack júnior. Comecei trabalhando com back-end na Bit Tech e, com o tempo, passei a atuar também com front-end, que virou o meu foco. Hoje trabalho nos dois lados: interface, integração e API.",
-      "No dia a dia, pego o design, transformo em interface e conecto com o back-end. Gosto de pensar em quem vai usar o que estou construindo, não só em fazer a funcionalidade funcionar. Ainda estou no começo da carreira e aprendo melhor construindo projeto de verdade.",
+      "Sou desenvolvedor full-stack. Comecei trabalhando com back-end na Bit Tech e, com o tempo, passei a atuar também com front-end, que virou o meu foco. Hoje trabalho nos dois lados: interface, integração e API.",
+      "No dia a dia, pego o design, transformo em interface e conecto com o back-end. Penso em quem vai usar, na responsividade e em quem vai manter o código depois. Projeto real, código limpo e problema resolvido até o fim, esteja ele na tela, na API ou no servidor.",
       "Curso Sistemas de Informação na Uniaraxá desde janeiro de 2024, com conclusão prevista para dezembro de 2027. Tenho inglês avançado e certificados da Alura em .NET, C#, boas práticas, testes e Docker."
     ],
     "principlesLabel": "COMO TRABALHO",
@@ -170,7 +170,7 @@
         "year": "2024 a 2025",
         "organization": "Bit Tech",
         "role": "Estagiário de desenvolvimento back-end",
-        "description": "Trabalhei com back-end e APIs em sistemas reais, corrigindo bugs e ajustando retornos. Foi onde construí minha base em .NET e C#.",
+        "description": "Um ano de back-end em sistemas reais, com .NET e C#: APIs, correção de bugs e ajuste de retornos em produção. Também criei uma API própria de análise de dados e tirei os certificados da Alura que sustentam essa base. Foi onde aprendi como software de verdade se comporta fora do tutorial.",
         "highlights": [
           ".NET e C#",
           "APIs REST",
@@ -183,7 +183,7 @@
         "year": "Clic",
         "organization": "Clic",
         "role": "Desenvolvedor full-stack",
-        "description": "Ajudei na implementação da carimbação de arquivos PDF com .NET e AWS. No início, também ajudei no front-end de um site que depois foi descontinuado.",
+        "description": "Trabalhei na implementação da carimbação de arquivos PDF com .NET e AWS, mexendo com nuvem em problema real de documento. No início, também atuei no front-end de um site que depois foi descontinuado. Experiência dos dois lados, do servidor à tela.",
         "highlights": [
           "Integração com AWS",
           "Carimbação de PDF",
@@ -196,7 +196,7 @@
         "year": "2026",
         "organization": "Orques",
         "role": "Freela PJ, front-end e integração",
-        "description": "Landing page responsiva a partir do Figma, fiel ao design e feita com componentes reutilizáveis. Também integrei a API de Nota Fiscal e corrigi bugs no site.",
+        "description": "Freela com entrega completa: landing page responsiva a partir do Figma, fiel ao design, com componentes reutilizáveis em Next.js e React. Integrei a API de Nota Fiscal e corrigi bugs no front e no back. Cliente, prazo e site no ar em orques.com.br.",
         "highlights": [
           "Next.js e React",
           "Figma para código",
@@ -209,7 +209,7 @@
         "year": "Evre",
         "organization": "Evre",
         "role": "Software house em parceria",
-        "description": "Software house que criei com um amigo próximo. Ajudei bastante no front-end no início do site, em evre.com.br.",
+        "description": "Software house que criei com um amigo próximo, com site próprio no ar em evre.com.br. Atuei forte no front-end no início e participei da construção da presença profissional da Evre. Não é projeto de estudo: é negócio apresentado para o mercado.",
         "highlights": [
           "Front-end",
           "Site no ar",
@@ -253,7 +253,7 @@
   "projects": {
     "orques": {
       "title": "Orques",
-      "tagline": "Landing page fiel ao Figma, com integração e correções no site.",
+      "tagline": "Landing page fiel ao Figma, integração com Nota Fiscal e correções no site. Entrega completa, do design ao ar.",
       "description": "Freela PJ em 2026: landing page a partir do Figma, integração com a API de Nota Fiscal e correções no site.",
       "category": "Freela PJ / Landing page SaaS",
       "imageAlt": "Identidade visual da Orques, sistema de gestão",
@@ -305,7 +305,7 @@
     },
     "evre": {
       "title": "Evre",
-      "tagline": "Software house em parceria, com site próprio.",
+      "tagline": "Software house em parceria, com site próprio no ar e presença profissional de verdade.",
       "description": "Site da software house que criei com um amigo próximo. Ajudei bastante no front-end no início.",
       "category": "Software house / Projeto próprio",
       "imageAlt": "Preview do site da Evre, software house",
@@ -340,7 +340,7 @@
     }
   },
   "contact": {
-    "description": "Você pode me chamar por e-mail, WhatsApp, LinkedIn ou GitHub.",
+    "description": "E-mail, WhatsApp, LinkedIn ou GitHub. Você fala direto comigo, sem enrolação.",
     "emailLabel": "E-MAIL",
     "whatsappLabel": "WHATSAPP",
     "whatsappAction": "Chamar no WhatsApp",
@@ -372,7 +372,7 @@
     "emptyText": "Esse conteúdo ainda está sendo preparado."
   },
   "seo": {
-    "homeTitle": "Enzo Augusto | Desenvolvedor Full-Stack Júnior",
-    "homeDescription": "Enzo Augusto, desenvolvedor full-stack júnior com foco em front-end. React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Busca vaga remota CLT ou PJ."
+    "homeTitle": "Enzo Augusto | Desenvolvedor Full-Stack",
+    "homeDescription": "Enzo Augusto, desenvolvedor full-stack com foco em front-end. React, Next.js, TypeScript, Node.js, NestJS e C#/.NET. Aberto a vaga remota, CLT ou PJ."
   }
 }

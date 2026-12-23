@@ -27,9 +27,9 @@
   },
   "hero": {
     "eyebrow": "DEVELOPMENT · PRODUCT",
-    "status": "Open to junior remote roles",
+    "status": "Open to remote roles · CLT or contract",
     "title": "I build digital products, from design to code.",
-    "description": "Junior full-stack developer with a front-end focus. React, Next.js, and TypeScript up front; Node.js, NestJS, and C#/.NET on the back end.",
+    "description": "Full-stack developer with a front-end focus. Interfaces with React, Next.js, and TypeScript. APIs and integration with Node.js, NestJS, and C#/.NET. From Figma to a live site, with the back end covered too.",
     "primaryCta": "View my work",
     "secondaryCta": "About me",
     "signals": {
@@ -55,7 +55,7 @@
       "index": "01",
       "label": "SELECTED WORK",
       "title": "Work that shows how I build.",
-      "description": "What was built, why, and the calls I made along the way."
+      "description": "A landing page delivered for a client, my own software studio live on the web, and technical decisions explained straight. That's how I work: true to the design, clean code, full delivery."
     },
     "about": {
       "index": "02",
@@ -66,32 +66,32 @@
     "experience": {
       "index": "03",
       "label": "EXPERIENCE",
-      "title": "I learned by building real projects.",
-      "description": "An internship, freelance work, and a project of my own. Each one taught me a different part of the job."
+      "title": "Real product experience.",
+      "description": "Production systems, freelance work shipped live, and a software studio of my own."
     },
     "capabilities": {
       "index": "04",
       "label": "SKILLS",
       "title": "What I reach for day to day.",
-      "description": "I would rather know my tools well than skim everything."
+      "description": "A modern stack, picked for what it delivers: fast interfaces, well-built APIs, and deploys without drama. I would rather know my tools well than skim everything."
     },
     "more": {
       "index": "05",
       "label": "MORE PROJECTS",
       "title": "Not everything makes the highlights.",
-      "description": "Smaller projects that still show what I like to build."
+      "description": "Smaller projects, built with the same care."
     },
     "contact": {
       "index": "06",
       "label": "CONTACT",
-      "title": "Looking for a remote junior developer role.",
-      "description": "CLT or contract, fully remote. If I look like a fit for your team, let's talk."
+      "title": "Let's get your product built.",
+      "description": "I'm looking for a remote role, CLT or contract, building real product: interface, integration, and APIs. You've seen the work. Now email or WhatsApp me and we'll talk directly."
     }
   },
   "about": {
     "paragraphs": [
-      "I'm a junior full-stack developer. I started out working on the back end at Bit Tech and, over time, started working on the front end too, which became my focus. Today I work on both sides: interface, integration, and APIs.",
-      "Day to day, I take a design, turn it into an interface, and connect it to the back end. I like thinking about the person who will use what I'm building, not just whether the feature works. I'm early in my career, and I learn best by building real projects.",
+      "I'm a full-stack developer. I started out working on the back end at Bit Tech and, over time, started working on the front end too, which became my focus. Today I work on both sides: interface, integration, and APIs.",
+      "Day to day, I take a design, turn it into an interface, and connect it to the back end. I think about the person using it, how it behaves on every screen, and who maintains the code next. Real projects, clean code, and problems solved all the way through, whether they live on screen, in the API, or on the server.",
       "I've been studying Information Systems at Uniaraxá since January 2024 and expect to graduate in December 2027. My English is advanced, and I have Alura certificates in .NET, C#, clean code, testing, and Docker."
     ],
     "principlesLabel": "HOW I WORK",
@@ -170,7 +170,7 @@
         "year": "2024 to 2025",
         "organization": "Bit Tech",
         "role": "Back-end development intern",
-        "description": "I worked on back-end systems and APIs in production, fixing bugs and adjusting responses. That's where I built my foundation in .NET and C#.",
+        "description": "A year of back-end work on real systems with .NET and C#: APIs, bug fixes, and response adjustments in production. I also built my own data analysis API and earned the Alura certificates behind that foundation. That's where I learned how real software behaves outside a tutorial.",
         "highlights": [
           ".NET and C#",
           "REST APIs",
@@ -183,7 +183,7 @@
         "year": "Clic",
         "organization": "Clic",
         "role": "Full-stack developer",
-        "description": "I helped implement PDF stamping with .NET and AWS. Early on, I also helped with the front end of a site that was later shut down.",
+        "description": "I worked on PDF stamping with .NET and AWS, using the cloud on a real document problem. Early on, I also worked on the front end of a site that was later shut down. Experience on both sides, from server to screen.",
         "highlights": [
           "AWS integration",
           "PDF stamping",
@@ -196,7 +196,7 @@
         "year": "2026",
         "organization": "Orques",
         "role": "Freelance contractor, front end and integration",
-        "description": "A responsive landing page from Figma, true to the design and built with reusable components. I also integrated the e-invoicing API and fixed bugs across the site.",
+        "description": "Freelance work delivered end to end: a responsive landing page from Figma, true to the design, built with reusable Next.js and React components. I integrated the e-invoicing API and fixed bugs on the front and back end. A real client, a real deadline, live at orques.com.br.",
         "highlights": [
           "Next.js and React",
           "Figma to code",
@@ -209,7 +209,7 @@
         "year": "Evre",
         "organization": "Evre",
         "role": "Software house in partnership",
-        "description": "A software studio I started with a close friend. I helped a lot with the front end early on; the site is at evre.com.br.",
+        "description": "A software studio I started with a close friend, with its own site live at evre.com.br. I worked heavily on the front end early on and helped build Evre's professional presence. Not a study project: a business presented to the market.",
         "highlights": [
           "Front end",
           "Live website",
@@ -253,7 +253,7 @@
   "projects": {
     "orques": {
       "title": "Orques",
-      "tagline": "A landing page built faithfully from Figma, plus integration work and bug fixes.",
+      "tagline": "A landing page true to Figma, e-invoicing integration, and bug fixes across the site. Delivered end to end, from design to live.",
       "description": "Freelance work in 2026: a landing page from Figma, e-invoicing API integration, and bug fixes across the site.",
       "category": "Freelance work / SaaS landing page",
       "imageAlt": "Orques visual identity, management system",
@@ -305,7 +305,7 @@
     },
     "evre": {
       "title": "Evre",
-      "tagline": "A software studio built with a partner, with its own website.",
+      "tagline": "A software studio built with a partner, live on the web with a real professional presence.",
       "description": "Website for the software studio I started with a close friend. I helped a lot with the front end early on.",
       "category": "Software house / Personal project",
       "imageAlt": "Preview of the Evre software house website",
@@ -340,7 +340,7 @@
     }
   },
   "contact": {
-    "description": "You can reach me by email, WhatsApp, LinkedIn, or GitHub.",
+    "description": "Email, WhatsApp, LinkedIn, or GitHub. You talk to me directly, no runaround.",
     "emailLabel": "EMAIL",
     "whatsappLabel": "WHATSAPP",
     "whatsappAction": "Message on WhatsApp",
@@ -372,7 +372,7 @@
     "emptyText": "This content is still being prepared."
   },
   "seo": {
-    "homeTitle": "Enzo Augusto | Junior Full-Stack Developer",
-    "homeDescription": "Enzo Augusto, junior full-stack developer with a front-end focus. React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. Open to remote CLT or contract roles."
+    "homeTitle": "Enzo Augusto | Full-Stack Developer",
+    "homeDescription": "Enzo Augusto, full-stack developer with a front-end focus. React, Next.js, TypeScript, Node.js, NestJS, and C#/.NET. Open to remote roles, CLT or contract."
   }
 }
