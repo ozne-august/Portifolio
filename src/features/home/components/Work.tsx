@@ -18,7 +18,7 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
   const [preview, setPreview] = useState<string | null>(null);
 
   return (
-    <div className="relative mt-14">
+    <div className="relative mt-10">
       <ol className="border-b border-border">
         {projects.map((project) => {
           const image = project.images?.[0];
@@ -107,7 +107,7 @@ export function SelectedWork() {
 
       {all.length === 0 ? <EmptyState /> : <ProjectIndex projects={all} />}
 
-      <div className="mt-20 space-y-16">
+      <div className="mt-14 space-y-12">
         {featured.map((project) => (
           <Reveal key={project.slug}>
             <ProjectCard project={project} variant="featured" />

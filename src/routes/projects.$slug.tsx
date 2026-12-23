@@ -8,11 +8,7 @@ import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/features/projects/components/ProjectCard";
 import { ProjectPreview } from "@/features/projects/components/ProjectPreview";
 import { ProjectTelemetry } from "@/features/projects/components/ProjectTelemetry";
-import {
-  ProjectAnnotations,
-  ProjectGallery,
-  ProjectProcess,
-} from "@/features/projects/components/ProjectVisuals";
+import { ProjectProcess } from "@/features/projects/components/ProjectVisuals";
 import { getAllProjects, getProjectBySlug } from "@/features/projects/services/projects.service";
 import type { Project } from "@/features/projects/types";
 import i18n from "@/lib/i18n";
@@ -96,7 +92,7 @@ function CaseStudy() {
       </Container>
 
       <header className="border-b border-border">
-        <Container className="py-12 md:py-16">
+        <Container className="py-10 md:py-12">
           <p className="type-label text-muted-foreground">
             <span className="text-accent">
               {t("project.telemetry.project")} {project.index}
@@ -122,11 +118,9 @@ function CaseStudy() {
         </Container>
       </header>
 
-      <Container className="py-12 md:py-16">
+      <Container className="py-10 md:py-12">
         <ProjectPreview project={project} className="group" />
-        <ProjectTelemetry project={project} className="mt-12 lg:grid-cols-4" />
-        <ProjectAnnotations project={project} />
-        <ProjectGallery project={project} />
+        <ProjectTelemetry project={project} className="mt-10 lg:grid-cols-4" />
         <ProjectProcess project={project} />
       </Container>
 
@@ -134,7 +128,7 @@ function CaseStudy() {
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-8">
             {sections.map((section, i) => (
-              <section key={section.id} className="border-t border-border py-10">
+              <section key={section.id} className="border-t border-border py-8">
                 <p className="type-label text-muted-foreground">{String(i + 1).padStart(2, "0")}</p>
                 <h2 className="type-h2 mt-4">{t(section.title)}</h2>
                 <div className="mt-5 max-w-content space-y-4">

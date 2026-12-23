@@ -154,7 +154,7 @@ function RootComponent() {
           </a>
           <Header />
           <HomeScrollRestoration />
-          <div className="page-content pb-20 pt-16 xl:pb-0 xl:pt-0">
+          <div className="page-content pb-20 pt-14 xl:pb-0 xl:pt-0">
             <main id="conteudo">
               {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
               <Outlet />

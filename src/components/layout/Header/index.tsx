@@ -117,9 +117,9 @@ export function Header() {
 
   return (
     <>
-      <div className="fixed inset-x-0 top-0 z-60 flex min-h-16 items-center justify-between px-5 sm:px-8 xl:hidden">
+      <div className="fixed inset-x-0 top-0 z-60 flex min-h-14 items-center justify-between border-b border-border/60 bg-background/90 px-5 backdrop-blur sm:px-8 xl:hidden">
         <BrandName />
-        <div className="flex items-center gap-1 rounded-full border border-border bg-background/90 px-1 backdrop-blur">
+        <div className="flex items-center gap-1">
           <LanguageSwitcher />
           <ThemeButton />
         </div>

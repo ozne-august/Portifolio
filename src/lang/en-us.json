@@ -247,9 +247,6 @@
     "notFoundTitle": "Project not found",
     "notFoundText": "Looks like this project no longer exists here or has been moved.",
     "otherProjects": "More projects",
-    "galleryLabel": "Project gallery",
-    "galleryTitle": "Project screens",
-    "galleryHint": "Scroll sideways",
     "processLabel": "PROCESS",
     "processTitle": "From design to code"
   },
@@ -324,36 +321,6 @@
           "body1": "Reading a Figma file is as much a design task as an engineering one: the value is in identifying the system, not copying pixels.",
           "body2": "And when the front-end understands the back-end, the whole product moves faster."
         }
-      },
-      "gallery": {
-        "siteHeroAlt": "Published Orques home screen",
-        "siteHeroCaption": "Published landing page with the main offer and demo call to action.",
-        "heroAlt": "Orques home screen in Figma",
-        "heroCaption": "Hero designed in Figma before implementation.",
-        "featuresAlt": "Orques features section in Figma",
-        "featuresCaption": "Sales, stock and finance organized into reusable blocks.",
-        "futureAlt": "Orques future features section in Figma",
-        "futureCaption": "Future features, including e-invoicing and notifications, presented with clear hierarchy.",
-        "mobileAlt": "Orques mobile version in Figma",
-        "mobileCaption": "Mobile hero designed for reading and touch.",
-        "segmentsAlt": "Orques customer segments section in Figma",
-        "segmentsCaption": "Customer segments presented with tags and a direct call to action.",
-        "controlAlt": "Orques control and demo section in Figma",
-        "controlCaption": "Landing page closing section with the control offer and demo call to action.",
-        "mobileSegmentsAlt": "Orques mobile customer segments section in Figma",
-        "mobileSegmentsCaption": "Customer segments in the mobile version.",
-        "mobileFutureAlt": "Orques mobile future features section in Figma",
-        "mobileFutureCaption": "Future features stacked for reading on a phone.",
-        "mobileControlAlt": "Orques mobile control and demo section in Figma",
-        "mobileControlCaption": "Business control and demo call to action on mobile."
-      },
-      "annotations": {
-        "fidelityTitle": "Figma fidelity",
-        "fidelityText": "Spacing, typography and hierarchy followed the approved design.",
-        "componentsTitle": "Reusable components",
-        "componentsText": "Repeated blocks became pieces with predictable variations.",
-        "responsiveTitle": "Responsive layout",
-        "responsiveText": "The interface was adjusted for desktop and mobile without losing readability."
       },
       "process": {
         "designTitle": "Design",

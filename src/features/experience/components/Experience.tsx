@@ -16,6 +16,8 @@ export function Experience() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isVertical, setIsVertical] = useState(true);
   const touchStart = useRef<{ x: number; y: number } | null>(null);
+  const cardRefs = useRef<Array<HTMLLIElement | null>>([]);
+  const [mobileHeight, setMobileHeight] = useState<number>();
   const activeItem = items[activeIndex];
 
   useEffect(() => {
@@ -25,6 +27,18 @@ export function Experience() {
     media.addEventListener("change", update);
     return () => media.removeEventListener("change", update);
   }, []);
+
+  // No mobile a altura acompanha o card atual, sem forçar o maior card.
+  useEffect(() => {
+    if (isVertical) return;
+    const card = cardRefs.current[activeIndex];
+    if (!card) return;
+    const measure = () => setMobileHeight(card.offsetHeight);
+    measure();
+    const observer = new ResizeObserver(measure);
+    observer.observe(card);
+    return () => observer.disconnect();
+  }, [activeIndex, isVertical]);
 
   const goTo = (index: number) => {
     setActiveIndex(Math.min(Math.max(index, 0), items.length - 1));
@@ -79,7 +93,7 @@ export function Experience() {
         aria-label={t("experience.carousel.label")}
         tabIndex={0}
         onKeyDown={onKeyDown}
-        className="mt-10 flex flex-col gap-4 outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background lg:grid lg:grid-cols-[minmax(0,1fr)_3.5rem] lg:items-center lg:gap-5"
+        className="mt-8 flex flex-col gap-4 outline-none focus-visible:ring-1 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-background lg:grid lg:grid-cols-[minmax(0,1fr)_3.5rem] lg:items-center lg:gap-5"
       >
         <div
           onPointerDown={onPointerDown}
@@ -88,11 +102,12 @@ export function Experience() {
             touchStart.current = null;
           }}
           className={cn(
-            "relative overflow-hidden touch-pan-y",
+            "relative overflow-hidden touch-pan-y transition-[height] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none",
             isVertical
-              ? "h-[calc(var(--experience-card-height)*1.52)] [--experience-card-height:20rem]"
-              : "h-[25rem] sm:h-[23rem]",
+              ? "h-[calc(var(--experience-card-height)*1.52)] [--experience-card-height:16.5rem]"
+              : "h-[22rem]",
           )}
+          style={isVertical ? undefined : { height: mobileHeight }}
         >
           <ol className="absolute inset-0">
             {items.map((item, index) => {
@@ -106,18 +121,21 @@ export function Experience() {
               return (
                 <li
                   key={item.id}
+                  ref={(el) => {
+                    cardRefs.current[index] = el;
+                  }}
                   aria-current={isActive ? "true" : undefined}
                   className={cn(
-                    "absolute rounded-lg border bg-surface p-6 shadow-sm transition-[transform,opacity,border-color] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none sm:p-8",
+                    "absolute rounded-lg border bg-surface p-6 shadow-sm transition-[transform,opacity,border-color] duration-(--dur-slow) ease-(--ease-emphasized) motion-reduce:transition-none lg:p-8",
                     isVertical
                       ? "inset-x-0 top-1/2 h-[var(--experience-card-height)]"
-                      : "left-1/2 top-0 h-full w-[78%] max-w-xl",
+                      : "left-1/2 top-0 w-[78%] max-w-xl",
                     isActive ? "z-10 border-border opacity-100" : "border-border/70 opacity-35",
                     !isActive && !isNeighbor && "pointer-events-none opacity-0",
                   )}
                   style={{ transform }}
                 >
-                  <article className="grid h-full content-between gap-5 lg:grid-cols-12 lg:gap-8">
+                  <article className="grid gap-4 lg:h-full lg:grid-cols-12 lg:gap-8">
                     <div className="lg:col-span-3">
                       <p className="type-label text-accent">
                         {String(index + 1).padStart(2, "0")} /{" "}

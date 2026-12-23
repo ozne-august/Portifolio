@@ -15,7 +15,7 @@ export function Hero() {
   return (
     <section
       id={SECTION_IDS.home}
-      className="relative flex min-h-[calc(100dvh-4rem)] items-center overflow-hidden border-b border-border xl:min-h-dvh"
+      className="relative flex items-center overflow-hidden border-b border-border xl:min-h-dvh"
     >
       <div className="absolute inset-0" aria-hidden="true">
         <Plasma
@@ -31,8 +31,8 @@ export function Hero() {
           maxDpr={1.5}
         />
       </div>
-      <Container className="relative w-full py-10 md:py-14 lg:py-16">
-        <div className="grid min-w-0 gap-14 lg:grid-cols-12 lg:gap-12">
+      <Container className="relative w-full py-12 sm:py-14 lg:py-16">
+        <div className="grid min-w-0 gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="min-w-0 lg:col-span-8">
             <p className="type-label flex items-center gap-3 text-muted-foreground">
               <span className="text-accent" aria-hidden="true">

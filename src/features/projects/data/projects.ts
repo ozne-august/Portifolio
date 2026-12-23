@@ -33,63 +33,6 @@ export const projects: Project[] = [
         aspect: "16/9",
       },
     ],
-    annotationImage: {
-      src: "/images/projects/orques-figma-mobile.webp",
-      alt: "projects.orques.gallery.mobileAlt",
-      aspect: "4/3",
-    },
-    gallery: [
-      {
-        src: "/images/projects/orques-site-hero.webp",
-        alt: "projects.orques.gallery.siteHeroAlt",
-        caption: "projects.orques.gallery.siteHeroCaption",
-        aspect: "16/10",
-      },
-      {
-        src: "/images/projects/orques-figma-features.webp",
-        alt: "projects.orques.gallery.featuresAlt",
-        caption: "projects.orques.gallery.featuresCaption",
-        aspect: "16/9",
-      },
-      {
-        src: "/images/projects/orques-figma-mobile-segments.webp",
-        alt: "projects.orques.gallery.mobileSegmentsAlt",
-        caption: "projects.orques.gallery.mobileSegmentsCaption",
-        aspect: "4/3",
-      },
-      {
-        src: "/images/projects/orques-figma-mobile-future.webp",
-        alt: "projects.orques.gallery.mobileFutureAlt",
-        caption: "projects.orques.gallery.mobileFutureCaption",
-        aspect: "4/3",
-      },
-      {
-        src: "/images/projects/orques-figma-mobile-control.webp",
-        alt: "projects.orques.gallery.mobileControlAlt",
-        caption: "projects.orques.gallery.mobileControlCaption",
-        aspect: "4/3",
-      },
-    ],
-    annotations: [
-      {
-        title: "projects.orques.annotations.fidelityTitle",
-        text: "projects.orques.annotations.fidelityText",
-        x: 18,
-        y: 28,
-      },
-      {
-        title: "projects.orques.annotations.componentsTitle",
-        text: "projects.orques.annotations.componentsText",
-        x: 58,
-        y: 62,
-      },
-      {
-        title: "projects.orques.annotations.responsiveTitle",
-        text: "projects.orques.annotations.responsiveText",
-        x: 82,
-        y: 34,
-      },
-    ],
     process: [
       {
         title: "projects.orques.process.designTitle",

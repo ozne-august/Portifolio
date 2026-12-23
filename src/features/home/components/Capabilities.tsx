@@ -19,7 +19,7 @@ export function Capabilities() {
         description={t("sections.capabilities.description")}
       />
 
-      <div className="mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-5 lg:gap-10">
         {groups.map((group) => (
           <div key={group.label} className="border-t border-border pt-5">
             <h3 className="type-label text-muted-foreground">{group.label}</h3>

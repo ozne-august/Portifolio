@@ -247,9 +247,6 @@
     "notFoundTitle": "Projeto não encontrado",
     "notFoundText": "Parece que esse projeto não existe mais aqui ou foi movido.",
     "otherProjects": "Mais projetos",
-    "galleryLabel": "Galeria do projeto",
-    "galleryTitle": "Telas do projeto",
-    "galleryHint": "Role para o lado",
     "processLabel": "PROCESSO",
     "processTitle": "Do design ao código"
   },
@@ -324,36 +321,6 @@
           "body1": "Ler um Figma é uma atividade de design tanto quanto de engenharia: o valor está em identificar o sistema, não em copiar pixels.",
           "body2": "E quando o front-end entende o back-end, o produto inteiro anda mais rápido."
         }
-      },
-      "gallery": {
-        "siteHeroAlt": "Tela inicial publicada da Orques",
-        "siteHeroCaption": "Landing page publicada, com a proposta principal e chamada para demonstração.",
-        "heroAlt": "Tela inicial da Orques no Figma",
-        "heroCaption": "Hero desenhada no Figma, antes da implementação.",
-        "featuresAlt": "Seção de funcionalidades da Orques no Figma",
-        "featuresCaption": "Vendas, estoque e financeiro organizados em blocos reutilizáveis.",
-        "futureAlt": "Seção de recursos futuros da Orques no Figma",
-        "futureCaption": "Recursos futuros, incluindo NFC-e e notificações, apresentados com hierarquia clara.",
-        "mobileAlt": "Versão mobile da Orques no Figma",
-        "mobileCaption": "Hero mobile pensada para leitura e toque.",
-        "segmentsAlt": "Seção de segmentos atendidos pela Orques no Figma",
-        "segmentsCaption": "Segmentos atendidos apresentados com etiquetas e chamada direta.",
-        "controlAlt": "Seção de controle e demonstração da Orques no Figma",
-        "controlCaption": "Fechamento da landing page com proposta de controle e chamada para demonstração.",
-        "mobileSegmentsAlt": "Seção mobile de segmentos atendidos pela Orques no Figma",
-        "mobileSegmentsCaption": "Segmentos atendidos na versão mobile.",
-        "mobileFutureAlt": "Seção mobile de recursos futuros da Orques no Figma",
-        "mobileFutureCaption": "Recursos futuros empilhados para leitura no celular.",
-        "mobileControlAlt": "Seção mobile de controle e demonstração da Orques no Figma",
-        "mobileControlCaption": "Controle do negócio e chamada para demonstração no celular."
-      },
-      "annotations": {
-        "fidelityTitle": "Fidelidade ao Figma",
-        "fidelityText": "Espaçamento, tipografia e hierarquia seguiram o design aprovado.",
-        "componentsTitle": "Componentes reutilizáveis",
-        "componentsText": "Blocos repetidos viraram peças com variações previsíveis.",
-        "responsiveTitle": "Responsividade",
-        "responsiveText": "A interface foi ajustada para desktop e celular sem perder leitura."
       },
       "process": {
         "designTitle": "Design",

@@ -10,7 +10,7 @@ export function Contact() {
   const { t } = useTranslation();
 
   return (
-    <Section id={SECTION_IDS.contact} className="pb-24">
+    <Section id={SECTION_IDS.contact} className="pb-16">
       <Reveal>
         <SectionHeader
           index={t("sections.contact.index")}
@@ -20,7 +20,7 @@ export function Contact() {
         />
       </Reveal>
 
-      <div className="mt-14 grid gap-10 lg:grid-cols-12 lg:gap-12">
+      <div className="mt-10 grid gap-10 lg:grid-cols-12 lg:gap-12">
         <div className="max-w-content lg:col-span-7">
           <p className="type-body-lg text-secondary-foreground">{t("contact.description")}</p>
 
