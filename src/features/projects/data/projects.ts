@@ -28,16 +28,21 @@ export const projects: Project[] = [
     },
     images: [
       {
-        src: "/images/projects/orques-figma-hero.webp",
+        src: "/images/projects/orques-og.webp",
         alt: "projects.orques.imageAlt",
-        aspect: "16/10",
+        aspect: "16/9",
       },
     ],
+    annotationImage: {
+      src: "/images/projects/orques-figma-mobile.webp",
+      alt: "projects.orques.gallery.mobileAlt",
+      aspect: "4/3",
+    },
     gallery: [
       {
-        src: "/images/projects/orques-figma-hero.webp",
-        alt: "projects.orques.gallery.heroAlt",
-        caption: "projects.orques.gallery.heroCaption",
+        src: "/images/projects/orques-site-hero.webp",
+        alt: "projects.orques.gallery.siteHeroAlt",
+        caption: "projects.orques.gallery.siteHeroCaption",
         aspect: "16/10",
       },
       {
@@ -47,34 +52,22 @@ export const projects: Project[] = [
         aspect: "16/9",
       },
       {
-        src: "/images/projects/orques-figma-future.webp",
-        alt: "projects.orques.gallery.futureAlt",
-        caption: "projects.orques.gallery.futureCaption",
-        aspect: "16/9",
-      },
-      {
-        src: "/images/projects/orques-figma-mobile.webp",
-        alt: "projects.orques.gallery.mobileAlt",
-        caption: "projects.orques.gallery.mobileCaption",
+        src: "/images/projects/orques-figma-mobile-segments.webp",
+        alt: "projects.orques.gallery.mobileSegmentsAlt",
+        caption: "projects.orques.gallery.mobileSegmentsCaption",
         aspect: "4/3",
       },
       {
-        src: "/images/projects/orques-site-vendas.webp",
-        alt: "projects.orques.gallery.salesAlt",
-        caption: "projects.orques.gallery.salesCaption",
-        aspect: "16/9",
+        src: "/images/projects/orques-figma-mobile-future.webp",
+        alt: "projects.orques.gallery.mobileFutureAlt",
+        caption: "projects.orques.gallery.mobileFutureCaption",
+        aspect: "4/3",
       },
       {
-        src: "/images/projects/orques-site-estoque.webp",
-        alt: "projects.orques.gallery.stockAlt",
-        caption: "projects.orques.gallery.stockCaption",
-        aspect: "16/9",
-      },
-      {
-        src: "/images/projects/orques-site-financeira.webp",
-        alt: "projects.orques.gallery.financeAlt",
-        caption: "projects.orques.gallery.financeCaption",
-        aspect: "16/9",
+        src: "/images/projects/orques-figma-mobile-control.webp",
+        alt: "projects.orques.gallery.mobileControlAlt",
+        caption: "projects.orques.gallery.mobileControlCaption",
+        aspect: "4/3",
       },
     ],
     annotations: [
@@ -101,38 +94,18 @@ export const projects: Project[] = [
       {
         title: "projects.orques.process.designTitle",
         text: "projects.orques.process.designText",
-        image: {
-          src: "/images/projects/orques-figma-hero.webp",
-          alt: "projects.orques.gallery.heroAlt",
-          aspect: "16/9",
-        },
       },
       {
         title: "projects.orques.process.componentsTitle",
         text: "projects.orques.process.componentsText",
-        image: {
-          src: "/images/projects/orques-figma-features.webp",
-          alt: "projects.orques.gallery.featuresAlt",
-          aspect: "16/9",
-        },
       },
       {
         title: "projects.orques.process.interfaceTitle",
         text: "projects.orques.process.interfaceText",
-        image: {
-          src: "/images/projects/orques-figma-future.webp",
-          alt: "projects.orques.gallery.futureAlt",
-          aspect: "16/9",
-        },
       },
       {
         title: "projects.orques.process.integrationTitle",
         text: "projects.orques.process.integrationText",
-        image: {
-          src: "/images/projects/orques-figma-mobile.webp",
-          alt: "projects.orques.gallery.mobileAlt",
-          aspect: "4/3",
-        },
       },
     ],
     sections: [
@@ -237,34 +210,6 @@ export const projects: Project[] = [
         src: "/images/projects/evre-site.webp",
         alt: "projects.evre.imageAlt",
         aspect: "16/9",
-      },
-    ],
-    gallery: [
-      {
-        src: "/images/projects/evre-site.webp",
-        alt: "projects.evre.imageAlt",
-        caption: "projects.evre.gallery.siteCaption",
-        aspect: "16/9",
-      },
-    ],
-    annotations: [
-      {
-        title: "projects.evre.annotations.positioningTitle",
-        text: "projects.evre.annotations.positioningText",
-        x: 24,
-        y: 30,
-      },
-      {
-        title: "projects.evre.annotations.frontendTitle",
-        text: "projects.evre.annotations.frontendText",
-        x: 62,
-        y: 58,
-      },
-      {
-        title: "projects.evre.annotations.responsiveTitle",
-        text: "projects.evre.annotations.responsiveText",
-        x: 84,
-        y: 36,
       },
     ],
     sections: [

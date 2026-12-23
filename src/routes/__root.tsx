@@ -123,6 +123,11 @@ function RootShell({ children }: { children: ReactNode }) {
   return (
     <html lang="pt-BR" suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{var t=JSON.parse(localStorage.getItem("ozne-theme")||"{}").state?.mode;var d=t==="dark"||((!t||t==="system")&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.classList.toggle("dark",d);document.documentElement.style.colorScheme=d?"dark":"light";var l=localStorage.getItem("preferred-language")||navigator.languages?.find(function(x){return /^(pt|en)/i.test(x)})||navigator.language;document.documentElement.lang=/^en/i.test(l)?"en-US":"pt-BR"}catch(e){}`,
+          }}
+        />
         <HeadContent />
       </head>
       <body>
@@ -149,7 +154,7 @@ function RootComponent() {
           </a>
           <Header />
           <HomeScrollRestoration />
-          <div className="page-content pb-16 pt-16 xl:pb-0">
+          <div className="page-content pb-20 pt-16 xl:pb-0 xl:pt-0">
             <main id="conteudo">
               {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
               <Outlet />

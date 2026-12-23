@@ -216,7 +216,15 @@
           "Responsive layout"
         ]
       }
-    ]
+    ],
+    "carousel": {
+      "roleDescription": "carousel",
+      "label": "Experience",
+      "previous": "Previous experience",
+      "next": "Next experience",
+      "show": "Show {{organization}} experience",
+      "status": "Experience {{current}} of {{total}}: {{organization}}"
+    }
   },
   "project": {
     "featured": "FEATURED",
@@ -251,7 +259,7 @@
       "tagline": "From Figma to product: landing page, components, and integration.",
       "description": "Freelance work between February and March 2026, approximate dates. I built the Orques landing page from Figma with reusable components, responsive layout and invoice API integration. Beyond the landing page, I fixed several bugs inside the website.",
       "category": "Freelance work / SaaS landing page",
-      "imageAlt": "Preview of the Orques landing page",
+      "imageAlt": "Orques visual identity, management system",
       "role": {
         "frontendArchitecture": "Front-end architecture",
         "uiImplementation": "UI implementation",
@@ -318,20 +326,26 @@
         }
       },
       "gallery": {
+        "siteHeroAlt": "Published Orques home screen",
+        "siteHeroCaption": "Published landing page with the main offer and demo call to action.",
         "heroAlt": "Orques home screen in Figma",
-        "heroCaption": "Hero designed in Figma and built with visual fidelity.",
+        "heroCaption": "Hero designed in Figma before implementation.",
         "featuresAlt": "Orques features section in Figma",
-        "featuresCaption": "Features organized into reusable blocks.",
+        "featuresCaption": "Sales, stock and finance organized into reusable blocks.",
         "futureAlt": "Orques future features section in Figma",
-        "futureCaption": "Product features presented with clear hierarchy.",
+        "futureCaption": "Future features, including e-invoicing and notifications, presented with clear hierarchy.",
         "mobileAlt": "Orques mobile version in Figma",
-        "mobileCaption": "Mobile version designed for reading and touch.",
-        "salesAlt": "Orques sales control image",
-        "salesCaption": "Visual material from the published sales section.",
-        "stockAlt": "Orques stock management image",
-        "stockCaption": "Visual material from the published stock section.",
-        "financeAlt": "Orques financial management image",
-        "financeCaption": "Visual material from the published finance section."
+        "mobileCaption": "Mobile hero designed for reading and touch.",
+        "segmentsAlt": "Orques customer segments section in Figma",
+        "segmentsCaption": "Customer segments presented with tags and a direct call to action.",
+        "controlAlt": "Orques control and demo section in Figma",
+        "controlCaption": "Landing page closing section with the control offer and demo call to action.",
+        "mobileSegmentsAlt": "Orques mobile customer segments section in Figma",
+        "mobileSegmentsCaption": "Customer segments in the mobile version.",
+        "mobileFutureAlt": "Orques mobile future features section in Figma",
+        "mobileFutureCaption": "Future features stacked for reading on a phone.",
+        "mobileControlAlt": "Orques mobile control and demo section in Figma",
+        "mobileControlCaption": "Business control and demo call to action on mobile."
       },
       "annotations": {
         "fidelityTitle": "Figma fidelity",
@@ -391,18 +405,7 @@
           "body2": "In my portfolio, it shows another layer of the work: not only building a screen, but helping turn an idea into a professional presence."
         }
       },
-      "yearLabel": "Current",
-      "gallery": {
-        "siteCaption": "Public Evre website at evre.com.br."
-      },
-      "annotations": {
-        "positioningTitle": "Clear positioning",
-        "positioningText": "The software house offer appears right at the start of the website.",
-        "frontendTitle": "Front end",
-        "frontendText": "I helped a lot with the initial interface build.",
-        "responsiveTitle": "Simple reading",
-        "responsiveText": "Services organized for people looking for custom development."
-      }
+      "yearLabel": "Current"
     }
   },
   "contact": {

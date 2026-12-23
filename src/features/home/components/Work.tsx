@@ -51,7 +51,7 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
                       src={image.src}
                       alt=""
                       loading="lazy"
-                      className="h-14 w-20 rounded-sm border border-border object-cover lg:hidden"
+                      className="aspect-video w-20 rounded-sm border border-border object-cover lg:hidden"
                     />
                   ) : null}
                   <ArrowUpRight
@@ -79,7 +79,7 @@ function ProjectIndex({ projects }: { projects: Project[] }) {
               alt=""
               loading="lazy"
               className={cn(
-                "absolute right-0 top-1/2 aspect-[16/10] w-72 shadow-lg -translate-y-1/2 rounded-md border border-border object-cover object-top transition duration-(--dur-normal) motion-reduce:transition-none",
+                "absolute right-0 top-1/2 aspect-video w-72 shadow-lg -translate-y-1/2 rounded-md border border-border object-cover object-top transition duration-(--dur-normal) motion-reduce:transition-none",
                 preview === project.slug ? "translate-x-0 opacity-100" : "translate-x-4 opacity-0",
               )}
             />

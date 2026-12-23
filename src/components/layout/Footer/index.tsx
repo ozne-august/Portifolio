@@ -10,14 +10,11 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="overflow-hidden border-t border-border pb-10 pt-12">
-      <Container className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between">
-        <div className="min-w-0">
-          <p className="type-h3 font-(family-name:--font-display) font-normal">{t("brand.name")}</p>
-          <p className="type-body-sm mt-2 text-secondary-foreground">{t("brand.role")}</p>
-        </div>
-
-        <nav aria-label={t("footer.navAria")} className="flex items-center gap-4">
+    <footer className="border-t border-border py-8">
+      <Container className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+        <p className="type-caption text-muted-foreground">{t("footer.rights", { year })}</p>
+        <p className="type-caption text-muted-foreground">{t("footer.builtWith")}</p>
+        <nav aria-label={t("footer.navAria")} className="flex items-center gap-2">
           <Button
             variant="ghost"
             size="icon"
@@ -30,7 +27,6 @@ export function Footer() {
               <span className="sr-only">{t("footer.github")}</span>
             </a>
           </Button>
-
           <Button
             variant="ghost"
             size="icon"
@@ -43,7 +39,6 @@ export function Footer() {
               <span className="sr-only">{t("footer.linkedin")}</span>
             </a>
           </Button>
-
           <Button
             variant="ghost"
             size="icon"
@@ -57,15 +52,6 @@ export function Footer() {
             </a>
           </Button>
         </nav>
-      </Container>
-      <Container className="mt-16">
-        <p className="font-display whitespace-nowrap text-[clamp(2.35rem,9.5vw,7rem)] leading-[0.9] tracking-tight">
-          {t("brand.name")}
-        </p>
-      </Container>
-      <Container className="mt-10 flex flex-col gap-2 border-t border-border pt-6 md:flex-row md:justify-between">
-        <p className="type-caption text-muted-foreground">{t("footer.rights", { year })}</p>
-        <p className="type-caption text-muted-foreground">{t("footer.builtWith")}</p>
       </Container>
     </footer>
   );

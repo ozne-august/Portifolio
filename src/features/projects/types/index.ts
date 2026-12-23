@@ -25,7 +25,6 @@ export type ProjectAnnotation = {
 export type ProjectProcessStep = {
   title: string;
   text: string;
-  image: ProjectImage;
 };
 
 export interface Project {
@@ -49,6 +48,7 @@ export interface Project {
   };
   sections?: ProjectSection[];
   gallery?: ProjectImage[];
+  annotationImage?: ProjectImage;
   annotations?: ProjectAnnotation[];
   process?: ProjectProcessStep[];
 }

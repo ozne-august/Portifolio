@@ -8,13 +8,7 @@
  * Single source of truth for colors, type, spacing, radius, shadows, motion.
  */
 
-/*
- * Contrast block (.theme-inverted): a section that inverts against the
- * current theme on purpose. Dark tokens on the light theme, light tokens
- * on the dark theme, reusing the same token blocks below.
- */
-:root,
-.dark .theme-inverted {
+:root {
   /* color — light */
   --background: #f7f7f5;
   --surface: #ffffff;
@@ -49,8 +43,7 @@
   --ease-emphasized: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-.dark,
-.theme-inverted {
+.dark {
   --background: #101010;
   --surface: #171717;
   --surface-elevated: #202020;
@@ -124,6 +117,16 @@
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+  }
+
+  section[id] {
+    scroll-margin-top: 4rem;
+  }
+
+  @media (min-width: 1280px) {
+    section[id] {
+      scroll-margin-top: 0;
+    }
   }
 
   body {
@@ -367,15 +370,12 @@
 
 /* Expanded line sidebar pushes the page guide instead of covering content. */
 @media (min-width: 1280px) {
-  .page-content,
-  .site-header {
+  .page-content {
     transition: padding-left var(--dur-normal) var(--ease-standard);
   }
 
   body:has(.line-sidebar:hover) .page-content,
-  body:has(.line-sidebar:focus-within) .page-content,
-  body:has(.line-sidebar:hover) .site-header,
-  body:has(.line-sidebar:focus-within) .site-header {
+  body:has(.line-sidebar:focus-within) .page-content {
     padding-left: 11rem;
   }
 }

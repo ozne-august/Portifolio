@@ -1,19 +1,36 @@
 import { ArrowRight } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
+import { useTheme } from "@/app/providers/ThemeProvider";
 import { Container } from "@/components/layout/Container";
+import Plasma from "@/components/Plasma";
 import { Button } from "@/components/ui/button";
 import { SECTION_IDS } from "@/lib/constants";
 
 export function Hero() {
   const { t } = useTranslation();
+  const { resolved } = useTheme();
   const signals = t("hero.signals.items", { returnObjects: true }) as string[];
 
   return (
     <section
       id={SECTION_IDS.home}
-      className="relative flex min-h-[calc(100dvh-4rem)] scroll-mt-16 items-center overflow-hidden border-b border-border"
+      className="relative flex min-h-[calc(100dvh-4rem)] items-center overflow-hidden border-b border-border xl:min-h-dvh"
     >
+      <div className="absolute inset-0" aria-hidden="true">
+        <Plasma
+          color={resolved === "dark" ? "#f5f5f0" : "#ffffff"}
+          speed={1}
+          direction="forward"
+          scale={1}
+          opacity={1}
+          mouseInteractive={false}
+          iterations={80}
+          renderScale={0.55}
+          targetFps={30}
+          maxDpr={1.5}
+        />
+      </div>
       <Container className="relative w-full py-10 md:py-14 lg:py-16">
         <div className="grid min-w-0 gap-14 lg:grid-cols-12 lg:gap-12">
           <div className="min-w-0 lg:col-span-8">

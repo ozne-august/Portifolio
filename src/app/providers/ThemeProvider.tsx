@@ -27,7 +27,7 @@ function systemPrefersDark() {
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const mode = useThemeStore((s) => s.mode);
   const setMode = useThemeStore((s) => s.setMode);
-  const [systemDark, setSystemDark] = useState(false);
+  const [systemDark, setSystemDark] = useState(systemPrefersDark);
 
   useEffect(() => {
     const mq = window.matchMedia("(prefers-color-scheme: dark)");

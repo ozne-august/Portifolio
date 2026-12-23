@@ -5,7 +5,7 @@ import type { Project } from "../types";
 
 export function ProjectAnnotations({ project }: { project: Project }) {
   const { t } = useTranslation();
-  const image = project.images?.[0];
+  const image = project.annotationImage ?? project.images?.[0];
   if (!image || !project.annotations?.length) return null;
 
   return (
@@ -81,24 +81,27 @@ export function ProjectProcess({ project }: { project: Project }) {
 
   return (
     <section className="mt-16" aria-label={t("project.processLabel")}>
-      <div className="border-t border-border pt-6">
-        <p className="type-label text-muted-foreground">{t("project.processLabel")}</p>
-        <h2 className="type-h2 mt-4">{t("project.processTitle")}</h2>
+      <div className="flex flex-wrap items-end justify-between gap-4 border-t border-border pt-6">
+        <div>
+          <p className="type-label text-muted-foreground">{t("project.processLabel")}</p>
+          <h2 className="type-h2 mt-4">{t("project.processTitle")}</h2>
+        </div>
+        <p className="type-label text-muted-foreground">
+          {String(project.process.length).padStart(2, "0")} /{" "}
+          {String(project.process.length).padStart(2, "0")}
+        </p>
       </div>
-      <ol className="mt-8 grid gap-8 sm:grid-cols-2 xl:grid-cols-4">
+      <ol className="mt-8 grid border-t border-border sm:grid-cols-2 xl:grid-cols-4">
         {project.process.map((step, index) => (
-          <Reveal as="li" key={step.title} delay={index * 70}>
-            <div className="overflow-hidden rounded-lg border border-border">
-              <img
-                src={step.image.src}
-                alt={t(step.image.alt)}
-                loading="lazy"
-                className="aspect-[4/3] w-full object-cover object-top"
-              />
-            </div>
-            <p className="type-label mt-5 text-accent">{String(index + 1).padStart(2, "0")}</p>
-            <h3 className="mt-2 font-semibold">{t(step.title)}</h3>
-            <p className="type-body-sm mt-1 text-secondary-foreground">{t(step.text)}</p>
+          <Reveal
+            as="li"
+            key={step.title}
+            delay={index * 70}
+            className="border-b border-border py-6 sm:px-6 sm:odd:border-r xl:border-r xl:last:border-r-0"
+          >
+            <p className="type-label text-accent">{String(index + 1).padStart(2, "0")}</p>
+            <h3 className="type-h3 mt-8">{t(step.title)}</h3>
+            <p className="type-body-sm mt-3 text-secondary-foreground">{t(step.text)}</p>
           </Reveal>
         ))}
       </ol>

@@ -1,5 +1,14 @@
-import { Link, useRouterState } from "@tanstack/react-router";
-import { BriefcaseBusiness, FolderOpen, House, Mail, Moon, Sun, UserRound } from "lucide-react";
+import { Link, useNavigate, useRouterState } from "@tanstack/react-router";
+import {
+  ArrowRight,
+  BriefcaseBusiness,
+  FolderOpen,
+  House,
+  Mail,
+  Moon,
+  Sun,
+  UserRound,
+} from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -26,126 +35,176 @@ function useActiveSection(isProject: boolean) {
       setActive(SECTION_IDS.work);
       return;
     }
-    const sections = NAV.map((item) => document.getElementById(item.hash)).filter(Boolean);
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (visible) setActive(visible.target.id);
-      },
-      { rootMargin: "-28% 0px -58% 0px", threshold: [0, 0.15, 0.4] },
-    );
-    sections.forEach((section) => section && observer.observe(section));
-    return () => observer.disconnect();
+
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const marker = window.innerHeight * 0.45;
+      let current: string = SECTION_IDS.home;
+      for (const item of NAV) {
+        const section = document.getElementById(item.hash);
+        if (section && section.getBoundingClientRect().top <= marker) current = item.hash;
+      }
+      setActive(current);
+    };
+    const onScroll = () => {
+      if (!frame) frame = window.requestAnimationFrame(update);
+    };
+
+    update();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      if (frame) window.cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
   }, [isProject]);
 
   return active;
 }
 
-export function Header() {
+function ThemeButton() {
   const { t } = useTranslation();
   const { resolved, toggle } = useTheme();
+  return (
+    <Button
+      variant="ghost"
+      size="icon"
+      className="min-h-11 min-w-11 hover:bg-transparent hover:text-accent"
+      onClick={toggle}
+      aria-label={t("navigation.theme")}
+      aria-pressed={resolved === "dark"}
+    >
+      {resolved === "dark" ? <Sun className="size-4" /> : <Moon className="size-4" />}
+    </Button>
+  );
+}
+
+function BrandName({ className }: { className?: string }) {
+  const { t } = useTranslation();
+  return (
+    <Link
+      to="/"
+      hash={SECTION_IDS.home}
+      className={cn(
+        "group relative inline-flex min-h-11 items-center whitespace-nowrap",
+        className,
+      )}
+      aria-label={t("navigation.home")}
+    >
+      <span className="font-display text-[1.12rem] leading-none tracking-tight transition-colors group-hover:text-accent md:text-[1.3rem]">
+        {t("brand.name")}
+      </span>
+      <span
+        aria-hidden="true"
+        className="absolute bottom-1 left-0 h-0.5 w-full origin-left scale-x-80 bg-accent transition-transform duration-(--dur-normal) group-hover:scale-x-100 group-focus-visible:scale-x-100 motion-reduce:transition-none"
+      />
+    </Link>
+  );
+}
+
+export function Header() {
+  const { t } = useTranslation();
   const pathname = useRouterState({ select: (state) => state.location.pathname });
   const active = useActiveSection(pathname.startsWith("/projects/"));
   const [hovered, setHovered] = useState<number | null>(null);
+  const navigate = useNavigate();
+  const goToSection = (hash: string) => (event: React.MouseEvent<HTMLAnchorElement>) => {
+    event.preventDefault();
+    void navigate({ to: "/", hash });
+  };
 
   return (
     <>
-      <header className="site-header fixed inset-x-0 top-0 z-60 border-b border-border bg-background">
-        <div className="mx-auto flex min-h-16 w-full max-w-[1200px] items-center justify-between gap-4 px-5 sm:px-8 lg:px-10 2xl:max-w-[1320px]">
-          <Link
-            to="/"
-            hash={SECTION_IDS.home}
-            className="group relative inline-flex min-h-11 items-center"
-            aria-label={t("navigation.home")}
+      <div className="fixed inset-x-0 top-0 z-60 flex min-h-16 items-center justify-between px-5 sm:px-8 xl:hidden">
+        <BrandName />
+        <div className="flex items-center gap-1 rounded-full border border-border bg-background/90 px-1 backdrop-blur">
+          <LanguageSwitcher />
+          <ThemeButton />
+        </div>
+      </div>
+
+      <aside className="line-sidebar group fixed bottom-0 left-0 top-0 z-50 hidden w-14 overflow-visible border-r border-transparent transition-[width,background-color,border-color] duration-(--dur-normal) hover:w-52 hover:border-border hover:bg-background focus-within:w-52 focus-within:border-border focus-within:bg-background motion-reduce:transition-none xl:block">
+        <div className="flex h-full w-52 flex-col px-5 py-5">
+          <BrandName className="self-start" />
+          <nav
+            aria-label={t("navigation.primary")}
+            className="flex flex-1 flex-col justify-center"
+            onMouseLeave={() => setHovered(null)}
           >
-            <span className="font-display text-[1.12rem] leading-none tracking-tight transition-colors group-hover:text-accent md:text-[1.3rem]">
-              {t("brand.name")}
-            </span>
-            <span
-              aria-hidden="true"
-              className="absolute bottom-1 left-0 h-0.5 w-full origin-left scale-x-80 bg-accent transition-transform duration-(--dur-normal) group-hover:scale-x-100 group-focus-visible:scale-x-100 motion-reduce:transition-none"
-            />
-          </Link>
-          <div className="flex items-center gap-1">
+            <p className="type-label mb-8 flex items-center gap-2 whitespace-nowrap text-muted-foreground">
+              {t("navigation.index")}
+              <ArrowRight
+                aria-hidden="true"
+                className="size-3.5 text-accent transition-opacity duration-(--dur-normal) group-hover:opacity-0 group-focus-within:opacity-0 motion-reduce:transition-none"
+              />
+            </p>
+            <ol className="space-y-1">
+              {NAV.map((item, index) => {
+                const current = active === item.hash;
+                const distance = hovered === null ? 99 : Math.abs(hovered - index);
+                const shift = distance === 0 ? 10 : distance === 1 ? 5 : 0;
+                const lineWidth = distance === 0 ? 40 : distance === 1 ? 30 : current ? 32 : 16;
+                return (
+                  <li key={item.key}>
+                    <a
+                      href={`/#${item.hash}`}
+                      onClick={goToSection(item.hash)}
+                      aria-current={current ? "true" : undefined}
+                      onMouseEnter={() => setHovered(index)}
+                      onFocus={() => setHovered(index)}
+                      onBlur={() => setHovered(null)}
+                      aria-label={t(`navigation.${item.key}`)}
+                      className={cn(
+                        "group/item flex min-h-11 items-center gap-3 py-2 transition-[transform,color] duration-(--dur-normal) motion-reduce:transform-none motion-reduce:transition-none",
+                        current ? "text-foreground" : "text-muted-foreground hover:text-foreground",
+                      )}
+                      style={{ transform: `translateX(${shift}px)` }}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className={cn(
+                          "type-label w-6 shrink-0 transition-opacity duration-(--dur-normal) motion-reduce:transition-none",
+                          current
+                            ? "text-accent opacity-100"
+                            : "opacity-0 group-hover:opacity-100 group-focus-within:opacity-100",
+                        )}
+                      >
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <span
+                        aria-hidden="true"
+                        className={cn(
+                          "h-px shrink-0 transition-[width,background-color] duration-(--dur-normal) motion-reduce:transition-none",
+                          current
+                            ? "bg-accent"
+                            : distance <= 1
+                              ? "bg-foreground"
+                              : "bg-muted-foreground/50",
+                        )}
+                        style={{ width: lineWidth }}
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="type-body-sm whitespace-nowrap font-medium opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none"
+                      >
+                        {t(`navigation.${item.key}`)}
+                      </span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ol>
+            <p className="type-caption mt-10 max-w-32 whitespace-nowrap text-muted-foreground opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none">
+              {t("brand.role")}
+            </p>
+          </nav>
+          <div className="pointer-events-none flex items-center gap-1 opacity-0 transition-opacity duration-(--dur-normal) group-hover:pointer-events-auto group-hover:opacity-100 group-focus-within:pointer-events-auto group-focus-within:opacity-100 motion-reduce:transition-none">
             <LanguageSwitcher />
-            <Button
-              variant="ghost"
-              size="icon"
-              className="min-h-11 min-w-11 hover:bg-transparent hover:text-accent"
-              onClick={toggle}
-              aria-label={t("navigation.theme")}
-              aria-pressed={resolved === "dark"}
-            >
-              {resolved === "dark" ? <Sun className="size-4" /> : <Moon className="size-4" />}
-            </Button>
+            <ThemeButton />
           </div>
         </div>
-      </header>
-
-      <aside className="line-sidebar group fixed bottom-0 left-0 top-16 z-50 hidden w-14 overflow-hidden border-r border-transparent transition-[width,background-color,border-color] duration-(--dur-normal) hover:w-52 hover:border-border hover:bg-background focus-within:w-52 focus-within:border-border focus-within:bg-background motion-reduce:transition-none xl:block">
-        <nav
-          aria-label={t("navigation.primary")}
-          className="flex h-full w-52 flex-col justify-center px-5"
-          onMouseLeave={() => setHovered(null)}
-        >
-          <p className="type-label mb-8 whitespace-nowrap text-muted-foreground opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none">
-            {t("navigation.index")}
-          </p>
-          <ol className="space-y-1">
-            {NAV.map((item, index) => {
-              const current = active === item.hash;
-              const distance = hovered === null ? 99 : Math.abs(hovered - index);
-              const shift = distance === 0 ? 10 : distance === 1 ? 5 : 0;
-              return (
-                <li key={item.key}>
-                  <a
-                    href={`/#${item.hash}`}
-                    aria-current={current ? "true" : undefined}
-                    onMouseEnter={() => setHovered(index)}
-                    onFocus={() => setHovered(index)}
-                    onBlur={() => setHovered(null)}
-                    aria-label={t(`navigation.${item.key}`)}
-                    className={cn(
-                      "group/item flex min-h-11 items-center gap-3 py-2 transition-[transform,color] duration-(--dur-normal) motion-reduce:transform-none motion-reduce:transition-none",
-                      current ? "text-foreground" : "text-muted-foreground hover:text-foreground",
-                    )}
-                    style={{ transform: `translateX(${shift}px)` }}
-                  >
-                    <span
-                      aria-hidden="true"
-                      className={cn(
-                        "type-label w-0 shrink-0 overflow-hidden opacity-0 transition-all duration-(--dur-normal) group-hover:w-6 group-hover:opacity-100 group-focus-within:w-6 group-focus-within:opacity-100 motion-reduce:transition-none",
-                        current && "text-accent",
-                      )}
-                    >
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <span
-                      aria-hidden="true"
-                      className={cn(
-                        "h-px shrink-0 transition-all duration-(--dur-normal) motion-reduce:transition-none",
-                        current
-                          ? "w-6 bg-accent group-hover:w-10 group-focus-within:w-10"
-                          : "w-4 bg-muted-foreground/50 group-hover:w-5 group-hover:bg-border group-focus-within:w-5 group-focus-within:bg-border group-hover/item:w-8 group-hover/item:bg-foreground",
-                      )}
-                    />
-                    <span
-                      aria-hidden="true"
-                      className="type-body-sm whitespace-nowrap font-medium opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none"
-                    >
-                      {t(`navigation.${item.key}`)}
-                    </span>
-                  </a>
-                </li>
-              );
-            })}
-          </ol>
-          <p className="type-caption mt-10 max-w-32 whitespace-nowrap text-muted-foreground opacity-0 transition-opacity duration-(--dur-normal) group-hover:opacity-100 group-focus-within:opacity-100 motion-reduce:transition-none">
-            {t("brand.role")}
-          </p>
-        </nav>
       </aside>
 
       <nav
@@ -160,6 +219,7 @@ export function Header() {
               <li key={item.key}>
                 <a
                   href={`/#${item.hash}`}
+                  onClick={goToSection(item.hash)}
                   aria-current={current ? "true" : undefined}
                   className={cn(
                     "relative flex min-h-16 flex-col items-center justify-center gap-1 px-1 text-center transition-colors",

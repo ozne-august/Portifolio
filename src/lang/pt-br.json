@@ -216,7 +216,15 @@
           "Responsividade"
         ]
       }
-    ]
+    ],
+    "carousel": {
+      "roleDescription": "carrossel",
+      "label": "Experiências",
+      "previous": "Experiência anterior",
+      "next": "Próxima experiência",
+      "show": "Mostrar experiência {{organization}}",
+      "status": "Experiência {{current}} de {{total}}: {{organization}}"
+    }
   },
   "project": {
     "featured": "DESTAQUE",
@@ -251,7 +259,7 @@
       "tagline": "Do Figma ao produto: landing page, componentes e integração.",
       "description": "Freela PJ entre fevereiro e março de 2026, em datas aproximadas. Implementei a landing page da Orques a partir do Figma, com componentes reutilizáveis, responsividade e integração com a API de Nota Fiscal. Além da landing page, corrigi vários bugs dentro do site.",
       "category": "Freela PJ / Landing page SaaS",
-      "imageAlt": "Preview da landing page da Orques",
+      "imageAlt": "Identidade visual da Orques, sistema de gestão",
       "role": {
         "frontendArchitecture": "Arquitetura de front-end",
         "uiImplementation": "Implementação de UI",
@@ -318,20 +326,26 @@
         }
       },
       "gallery": {
+        "siteHeroAlt": "Tela inicial publicada da Orques",
+        "siteHeroCaption": "Landing page publicada, com a proposta principal e chamada para demonstração.",
         "heroAlt": "Tela inicial da Orques no Figma",
-        "heroCaption": "Hero desenhada no Figma e implementada com fidelidade visual.",
+        "heroCaption": "Hero desenhada no Figma, antes da implementação.",
         "featuresAlt": "Seção de funcionalidades da Orques no Figma",
-        "featuresCaption": "Funcionalidades organizadas em blocos reutilizáveis.",
+        "featuresCaption": "Vendas, estoque e financeiro organizados em blocos reutilizáveis.",
         "futureAlt": "Seção de recursos futuros da Orques no Figma",
-        "futureCaption": "Recursos do produto apresentados com hierarquia clara.",
+        "futureCaption": "Recursos futuros, incluindo NFC-e e notificações, apresentados com hierarquia clara.",
         "mobileAlt": "Versão mobile da Orques no Figma",
-        "mobileCaption": "Versão mobile pensada para leitura e toque.",
-        "salesAlt": "Imagem de controle de vendas da Orques",
-        "salesCaption": "Material visual da seção de vendas do site publicado.",
-        "stockAlt": "Imagem de gestão de estoque da Orques",
-        "stockCaption": "Material visual da seção de estoque do site publicado.",
-        "financeAlt": "Imagem de gestão financeira da Orques",
-        "financeCaption": "Material visual da seção financeira do site publicado."
+        "mobileCaption": "Hero mobile pensada para leitura e toque.",
+        "segmentsAlt": "Seção de segmentos atendidos pela Orques no Figma",
+        "segmentsCaption": "Segmentos atendidos apresentados com etiquetas e chamada direta.",
+        "controlAlt": "Seção de controle e demonstração da Orques no Figma",
+        "controlCaption": "Fechamento da landing page com proposta de controle e chamada para demonstração.",
+        "mobileSegmentsAlt": "Seção mobile de segmentos atendidos pela Orques no Figma",
+        "mobileSegmentsCaption": "Segmentos atendidos na versão mobile.",
+        "mobileFutureAlt": "Seção mobile de recursos futuros da Orques no Figma",
+        "mobileFutureCaption": "Recursos futuros empilhados para leitura no celular.",
+        "mobileControlAlt": "Seção mobile de controle e demonstração da Orques no Figma",
+        "mobileControlCaption": "Controle do negócio e chamada para demonstração no celular."
       },
       "annotations": {
         "fidelityTitle": "Fidelidade ao Figma",
@@ -391,18 +405,7 @@
           "body2": "Para o meu portfólio, ela mostra outra camada do trabalho: não só implementar uma tela, mas ajudar a transformar uma ideia em presença profissional."
         }
       },
-      "yearLabel": "Atual",
-      "gallery": {
-        "siteCaption": "Site público da Evre em evre.com.br."
-      },
-      "annotations": {
-        "positioningTitle": "Posicionamento claro",
-        "positioningText": "A proposta de software house aparece logo na entrada do site.",
-        "frontendTitle": "Front-end",
-        "frontendText": "Ajudei bastante na construção inicial da interface.",
-        "responsiveTitle": "Leitura simples",
-        "responsiveText": "Serviços organizados para quem chega procurando desenvolvimento sob medida."
-      }
+      "yearLabel": "Atual"
     }
   },
   "contact": {
